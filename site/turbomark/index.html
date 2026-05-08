@@ -71,7 +71,14 @@
   <li><a href="https://github.com/jadnohra/turbomark-releases/releases/download/v1.0.0/TurboMark-1.0.0-macos-arm64.dmg">TurboMark-1.0.0-macos-arm64.dmg</a> — drag-to-install</li>
   <li><a href="https://github.com/jadnohra/turbomark-releases/releases/download/v1.0.0/TurboMark">TurboMark</a> — raw binary</li>
 </ul>
-<p>First launch: right-click &rarr; Open, or <code>xattr -d com.apple.quarantine TurboMark.app</code></p>
+<p>First launch: macOS will block the app since it's not notarized. To open it:</p>
+<ol>
+  <li>Try to open TurboMark (let it fail)</li>
+  <li>Go to <b>System Settings &rarr; Privacy &amp; Security</b></li>
+  <li>Scroll down &mdash; you'll see a message about TurboMark being blocked</li>
+  <li>Click <b>Open Anyway</b></li>
+</ol>
+<p>Or from terminal: <code>xattr -cr /Applications/TurboMark.app && open /Applications/TurboMark.app</code></p>
 </div>
 
 <div class="platform">
