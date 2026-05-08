@@ -9,6 +9,7 @@
     { name: 'math-quotes', href: '/quotes/' },
     { name: 'learn-rust', href: '/learn-rust/' },
     { name: 'music', href: '/music/' },
+    { name: 'turbomark', href: '/turbomark/' },
     { name: 'cv', href: '/cv/' }
   ];
 
