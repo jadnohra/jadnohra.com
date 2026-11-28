@@ -1,0 +1,104 @@
+{
+ "sortie": {
+  "fr": "faire une sortie",
+  "de": "einen Ausflug machen",
+  "note": "<i>faire</i> heißt hier »machen«: einen Ausflug <b>machen</b>, genau wie im Deutschen.",
+  "a": "lyon/ph/sortie"
+ },
+ "ilya": {
+  "fr": "il y a",
+  "de": "es gibt",
+  "note": "Fester Ausdruck, Wort für Wort »er dort hat«. Merke ihn als Ganzes: <b>il y a</b> = es gibt. Gehört klingt es wie ein Wort: »ilja«.",
+  "a": "lyon/ph/ilya"
+ },
+ "passer": {
+  "fr": "passer d'une rue à l'autre",
+  "de": "von einer Straße zur anderen gehen",
+  "note": "<i>passer</i> = vorbeigehen, durchgehen. <i>d'une … à l'autre</i> = von einer … zur anderen.",
+  "a": "lyon/ph/passer"
+ },
+ "sombre": {
+  "fr": "il fait sombre",
+  "de": "es ist dunkel",
+  "note": "Bei Licht und Wetter sagt man <i>il fait …</i> (»es macht«): <i>il fait sombre</i>, <i>il fait beau</i>, <i>il fait froid</i>. Im Deutschen: »es ist«.",
+  "a": "lyon/ph/sombre"
+ },
+ "pasde": {
+  "fr": "il n'y a pas de …",
+  "de": "es gibt kein …",
+  "note": "<i>il y a</i> + Verneinung. Nach <i>pas</i> steht <b>de</b>, nicht <i>la</i>: <i>pas <b>de</b> lumière</i> = <b>kein</b> Licht.",
+  "a": "lyon/ph/pasde"
+ },
+ "peur": {
+  "fr": "avoir peur",
+  "de": "Angst haben",
+  "note": "Wie im Deutschen mit <b>haben</b>: <i>j'ai peur</i> = ich habe Angst. Nicht <i>je suis peur</i>!",
+  "a": "lyon/ph/peur"
+ },
+ "trespeur": {
+  "fr": "avoir très peur",
+  "de": "große Angst haben",
+  "note": "Wörtlich »sehr Angst haben«. Im Deutschen sagt man »große Angst«.",
+  "a": "lyon/ph/trespeur"
+ },
+ "pensque": {
+  "fr": "penser que …",
+  "de": "denken, dass …",
+  "note": "<i>que</i> = dass. Vor einem Vokal: <i>qu'</i>. Hier: <i>qu'elle</i> = dass sie (die Grille).",
+  "a": "lyon/ph/pensque"
+ },
+ "coup": {
+  "fr": "tout à coup",
+  "de": "plötzlich",
+  "note": "Ein Erzählwort: Jetzt passiert etwas Unerwartetes! Beim Hören ein wichtiges Signal.",
+  "a": "lyon/ph/coup"
+ },
+ "cheveux": {
+  "fr": "aux cheveux longs",
+  "de": "mit langen Haaren",
+  "note": "<i>aux</i> = <i>à les</i>. So beschreibt man Aussehen: <i>un homme aux cheveux longs</i>. Englisch ähnlich: <i>a man with long hair</i>.",
+  "a": "lyon/ph/cheveux"
+ },
+ "nepas": {
+  "fr": "ne … pas",
+  "de": "nicht",
+  "note": "Zwei Teile um das Verb: <i>il <b>n'</b>est <b>pas</b> seul</i>. Vor Vokal wird <i>ne</i> zu <i>n'</i>. Beim Hören: auf <b>pas</b> achten.",
+  "a": "lyon/ph/nepas"
+ },
+ "poche": {
+  "fr": "connaître comme sa poche",
+  "de": "kennen wie seine Westentasche",
+  "note": "Fast wie im Deutschen. Deutsch: Westentasche, Französisch: Tasche (<i>poche</i>).",
+  "a": "lyon/ph/poche"
+ },
+ "onyva": {
+  "fr": "On y va !",
+  "de": "Los geht's!",
+  "note": "Wörtlich »Man geht dorthin«. Im Alltag: Los geht's! Gesprochen wie ein Wort: »õ-ni-wa« (das n wird gebunden).",
+  "a": "lyon/ph/onyva"
+ },
+ "moment": {
+  "fr": "à ce moment-là",
+  "de": "in diesem Augenblick",
+  "note": "Ein Erzählwort: genau dann passiert etwas.",
+  "a": "lyon/ph/moment"
+ },
+ "dejulien": {
+  "fr": "le bras de Julien",
+  "de": "Juliens Arm",
+  "note": "Französisch hat kein »s« für Besitz wie »Juliens«. Man sagt »der Arm <b>von</b> Julien«: <i>le bras <b>de</b> Julien</i>.",
+  "a": "lyon/ph/dejulien"
+ },
+ "penses": {
+  "fr": "Qu'est-ce que tu en penses ?",
+  "de": "Was hältst du davon?",
+  "note": "Wörtlich »Was ist es, das du davon denkst?«. <i>Qu'est-ce que</i> = was. <i>en</i> = davon. Ganz wichtig für Gespräche!",
+  "a": "lyon/ph/penses"
+ },
+ "trouve": {
+  "fr": "Je trouve que …",
+  "de": "Ich finde, dass …",
+  "note": "Genau wie im Deutschen: So sagt man seine Meinung.",
+  "a": "lyon/ph/trouve"
+ }
+}

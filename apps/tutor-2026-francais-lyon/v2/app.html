@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Une sortie à Lyon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf6,#11151c);--card:light-dark(#ffffff,#1a1f28);--ink:light-dark(#1c2230,#e7ecf3);--mute:light-dark(#5b6575,#9ba7b7);
+--line:light-dark(#e4dfd4,#2b3340);--blue:light-dark(#1f4fbf,#8db4ff);--soft:light-dark(#e9f0ff,#1b2741);--red:light-dark(#c42a36,#ff8a92);
+--green:light-dark(#0f7a5c,#5fd3a8);--greenbg:light-dark(#e6f6ef,#14302a);--purple:light-dark(#7b3fc4,#c7a2ff);--purplebg:light-dark(#f2eafd,#2a2140);
+--yellow:light-dark(#c98a00,#ffcf5c);--yellowbg:light-dark(#fff5d6,#352c12);--hi:light-dark(#fff1b8,#3d3415)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+body.noscroll{overflow:hidden}
+h1,h2,h3{font-family:Lexend,sans-serif;line-height:1.2}
+button{font:600 15px Lexend,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:999px;min-height:40px;padding:4px 14px;cursor:pointer}
+button:hover{border-color:var(--blue);color:var(--blue)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+/* top bar */
+.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:8px max(3vw,12px)}
+#pt{flex:1;font:600 15px Lexend,sans-serif;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cnt{font:600 14px Lexend,sans-serif;color:var(--mute);white-space:nowrap}
+.top .q{color:var(--purple)}.top .s{color:var(--yellow)}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:3px}.prog div{height:3px;background:var(--blue);width:0;transition:width .3s}
+/* page */
+main{max-width:780px;margin:0 auto;padding:0 16px}
+.phead{display:flex;align-items:center;gap:10px;margin-top:22px;flex-wrap:wrap}
+.teil{font:700 13px Lexend,sans-serif;color:#fff;background:var(--blue);border-radius:999px;padding:2px 10px}
+.snum{font:600 14px Lexend,sans-serif;color:var(--mute);flex:1}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);margin:8px 0 6px}
+.intro{color:var(--mute);margin:0 0 14px}
+.blk{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 14px;margin:12px 0}
+.blk.isdone{border-color:var(--green);box-shadow:inset 4px 0 0 var(--green)}
+.bhead{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.bnum{font:700 13px Lexend,sans-serif;color:var(--mute);flex:1}
+.marks{display:flex;gap:4px}
+.mk{min-height:34px;min-width:38px;padding:0 8px;font-size:15px}
+.mk.d.on{background:var(--green);border-color:var(--green);color:#fff}
+.mk.q.on{background:var(--purple);border-color:var(--purple);color:#fff}
+.mk.s.on{background:var(--yellow);border-color:var(--yellow);color:#fff}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pl{min-width:44px;padding:4px 10px}
+.pl.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.fr{font-size:1.12rem}
+.de{color:var(--mute)}
+.lab{font:700 12px Lexend,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin-top:10px}
+.big{font:700 1.15rem Lexend,sans-serif}
+.t{border-radius:4px;transition:background .08s}
+.w{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--mute) 60%,transparent) 1.5px;text-underline-offset:4px}
+.w:hover,.w.sel{background:var(--hi)}
+.reading{background:var(--soft);border-radius:8px;box-shadow:0 0 0 6px var(--soft)}
+.t.now{background:var(--blue);color:#fff;box-shadow:0 0 0 2px var(--blue)}
+.chip{min-height:32px;padding:2px 12px;font:600 14px Lexend,sans-serif;margin:3px 2px;background:var(--soft);border-color:transparent;color:var(--blue)}
+.chip.on{background:var(--blue);color:#fff}
+.ok{color:var(--green);font-weight:700}.no{color:var(--red);font-weight:700}
+.tip{background:var(--yellowbg);border-radius:10px;padding:8px 12px;margin-top:8px}
+.opt.right{background:var(--green);border-color:var(--green);color:#fff}.opt.wrong{background:var(--red);border-color:var(--red);color:#fff}
+.gapin{font:700 1.05rem "Atkinson Hyperlegible",sans-serif;width:9em;border:0;border-bottom:2px solid var(--blue);background:transparent;color:var(--ink);text-align:center;padding:2px}
+.nextlink{display:block;margin:26px 0 8px;font:600 17px Lexend,sans-serif;color:var(--blue);text-decoration:none}
+.bottom{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:12px;justify-content:space-between;padding:10px max(3vw,12px);background:linear-gradient(transparent,var(--bg) 30%)}
+.bottom button{min-height:48px;padding:6px 22px;font-size:16px}
+#next{background:var(--blue);border-color:var(--blue);color:#fff}
+/* panels */
+.panel{position:fixed;inset:0;z-index:20;background:var(--bg);overflow:auto;padding:0 max(3vw,16px) 40px}
+.panel .ph{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);z-index:1;flex-wrap:wrap}
+.panel h2{flex:1;margin:0;font-size:1.3rem}
+.vbtn.on,.fchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#ks{flex:1 1 220px;font:16px "Atkinson Hyperlegible",sans-serif;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.fil{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.fchip{min-height:34px;font-size:14px}
+#kprog{color:var(--mute);font-size:15px;margin:4px 0 10px}
+.lteil h3{margin:18px 0 6px;font-size:1.05rem}
+.lrows{display:flex;flex-direction:column}
+.lrow{display:flex;align-items:center;gap:10px;padding:9px 10px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;border-radius:8px}
+.lrow:hover{background:var(--card)}
+.lrow.here{background:var(--yellowbg)}
+.lnum{font:700 14px Lexend,sans-serif;color:var(--mute);min-width:1.8em;text-align:right}
+.lt{flex:1}
+.ic{display:none;font-size:15px}
+.lrow.st .ic.s{display:inline;color:var(--yellow)}.lrow.qq .ic.q{display:inline;color:var(--purple)}
+.lrow.seen .ic.e{display:inline;color:var(--blue);cursor:pointer;padding:4px 8px;margin:-4px -4px;font-size:20px;line-height:1}
+.lrow.dn .ic.d{display:inline;color:#fff;background:var(--green);border-radius:999px;width:22px;height:22px;text-align:center;line-height:22px;font-size:13px}
+.cards .lrows{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.cards .lrow{flex-wrap:wrap;border:1px solid var(--line);background:var(--card);min-height:96px;align-content:space-between}
+.cards .lt{flex:1 1 100%;font:600 16px Lexend,sans-serif;order:-1}
+.cards .lnum{text-align:left}
+.litem{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.litem a{flex:1;color:var(--ink);text-decoration:none}
+.empty{color:var(--mute);padding:20px 0}
+#pop{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(560px,calc(100% - 20px));max-height:72vh;overflow:auto;background:var(--card);border:2px solid var(--blue);border-radius:16px;padding:14px 16px;box-shadow:0 12px 32px #0004;z-index:30}
+#pop .x{position:absolute;right:8px;top:8px}
+#pop .ww{font:700 1.6rem Lexend,sans-serif}
+#pop .meta{color:var(--mute)}
+#pop .sec{margin-top:10px}
+#pop .ph{background:var(--soft);border-radius:10px;padding:8px 12px;margin-top:10px}
+.cav{display:inline-block;font-size:13px;background:var(--purplebg);color:var(--purple);border-radius:999px;padding:1px 9px;margin:2px}
+.testbadge{position:fixed;left:50%;top:2px;transform:translateX(-50%);z-index:40;background:var(--red);color:#fff;font:700 13px Lexend,sans-serif;padding:4px 10px;border-radius:999px;pointer-events:none}
+@media (max-width:560px){.top .lbl{display:none}#cnt{font-size:13px}.bottom button{padding:6px 16px}
+  .blk>.row{flex-wrap:wrap!important}.blk>.row>div[style*="flex:1"]{flex:1 1 100%!important}}
+</style></head><body>
+<div class="top">
+  <button id="lbtn" title="Übersicht">☰<span class="lbl"> Liste</span></button>
+  <span id="pt"></span>
+  <button id="qbtn" class="q" title="Offene Fragen">? <span id="qn">0</span></button>
+  <button id="sbtn" class="s" title="Meine Sterne">★ <span id="sn">0</span></button>
+  <span id="cnt"></span>
+  <div class="prog"><div id="bar"></div></div>
+</div>
+<main id="page"></main>
+<div class="bottom"><button id="prev">← Zurück</button><button id="next">Weiter →</button></div>
+
+<div id="liste" class="panel" hidden role="dialog" aria-label="Übersicht">
+  <div class="ph"><h2>Une sortie à Lyon</h2>
+    <button class="vbtn" data-v="liste">☰ Liste</button><button class="vbtn" data-v="karte">▦ Karte</button>
+    <button class="pclose" aria-label="Schließen">✕</button></div>
+  <div class="row" style="margin-top:10px"><input id="ks" type="search" placeholder="Suchen: Seite, Wort, Satz …"></div>
+  <div class="fil">
+    <button class="fchip on" data-f="all">Alle</button><button class="fchip" data-f="star">★ Markiert</button>
+    <button class="fchip" data-f="q">? Offene Fragen</button><button class="fchip" data-f="done">✓ Erledigt</button>
+    <button class="fchip" data-f="todo">Noch nicht erledigt</button><button class="fchip" data-f="new">Noch nicht gesehen</button>
+  </div>
+  <div id="kprog"></div>
+  <div id="lbody"></div>
+</div>
+<div id="sterne" class="panel" hidden role="dialog" aria-label="Meine Sterne">
+  <div class="ph"><h2>★ Meine Sterne</h2><button class="pclose" aria-label="Schließen">✕</button></div><div id="slist"></div></div>
+<div id="fragen" class="panel" hidden role="dialog" aria-label="Offene Fragen">
+  <div class="ph"><h2>? Offene Fragen</h2><button class="pclose" aria-label="Schließen">✕</button></div>
+  <p class="de">Alles, was du mit ? markiert hast. Frag Papa oder schau nochmal nach, dann tippe auf »✓ Geklärt«.</p><div id="flist"></div></div>
+<div id="pop" hidden></div>
+
+<script>window.CFG = /*CFG*/{}; window.DATA = /*DATA*/{};</script>
+<script>
+{
+const D = window.DATA, C = window.CFG, P = D.pages, N = P.length, CL = D.clips, DICT = D.dict, PH = D.phrases;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const now = () => Date.now();
+const sid = n => 'lyon/s' + String(n).padStart(2, '0');
+
+/* ---------- state: this device + server, merged per item (newest wins) ---------- */
+const KEY = C.key, blank = () => ({stars: {}, qs: {}, done: {}, seen: {}, pos: {i: 0, ts: 0}});
+const readLS = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+const writeLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+let st = Object.assign(blank(), readLS(KEY) || {}), rev = '', timer = null, syncing = false, again = false;
+function merge(a, b) {
+  const o = blank();
+  o.pos = ((a.pos && a.pos.ts) || 0) >= ((b.pos && b.pos.ts) || 0) ? a.pos : b.pos;
+  for (const m of ['stars', 'qs', 'done', 'seen']) {
+    o[m] = Object.assign({}, a[m] || {});
+    for (const [k, v] of Object.entries(b[m] || {})) { const c = o[m][k]; if (!c || (v && (v.ts || 0) > (c.ts || 0))) o[m][k] = v; }
+  }
+  return o;
+}
+const on = (m, k) => !!(st[m][k] && st[m][k].on);
+const seenOn = k => !!(st.seen[k] && st.seen[k].on !== false);
+const api = () => C.base + '/api/state?user=default';
+async function pull() {
+  const r = await fetch(api(), {cache: 'no-store'}); if (!r.ok) throw new Error('http ' + r.status);
+  const j = await r.json(); rev = j.rev || '';
+  if (j.state) { st = merge(st, j.state); writeLS(KEY, st); paintAll(); }
+}
+async function push(tries) {
+  const r = await fetch(api(), {method: 'PUT', headers: {'Content-Type': 'application/json', 'If-Match': rev}, body: JSON.stringify(st)});
+  if (r.status === 409 && tries < 3) { await pull(); return push(tries + 1); }
+  if (!r.ok) throw new Error('http ' + r.status);
+  rev = (await r.json()).rev || '';
+}
+async function sync() {
+  if (syncing) { again = true; return; } syncing = true;
+  try { await pull(); await push(0); } catch (e) {}
+  syncing = false; if (again) { again = false; sync(); }
+}
+function changed() { writeLS(KEY, st); clearTimeout(timer); timer = setTimeout(sync, 1200); }
+addEventListener('online', sync);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync(); else if (timer) { clearTimeout(timer); sync(); } });
+
+/* ---------- audio + read-along ---------- */
+const au = new Audio(); au.preload = 'auto';
+let curBtn = null, track = [], hlOn = null, hlBox = null, raf = 0;
+const src = (f, slow) => C.audio + f + (slow ? '-slow' : '') + '.mp3';
+const norm = s => s.toLowerCase().replace(/’/g, "'").replace(/[^a-zà-ÿœ'\-]/g, '');
+function clearHL() { cancelAnimationFrame(raf); if (hlOn) hlOn.classList.remove('now'); if (hlBox) hlBox.classList.remove('reading'); hlOn = hlBox = null; track = []; }
+function targets(f) {
+  const pg = $('page');
+  if (/^lyon\/p\d$/.test(f)) return [...pg.querySelectorAll('.fr[data-clip^="lyon/s"]')];
+  return [...pg.querySelectorAll('[data-clip="' + f + '"]')].filter(e => !e.closest('[hidden]'));
+}
+async function startHL(f, slow) {
+  clearHL();
+  const spans = targets(f).flatMap(el => [...el.querySelectorAll('.t')]); if (!spans.length) return;
+  let words; try { words = await (await fetch(src(f, slow).replace(/\.mp3$/, '.json'))).json(); } catch (e) { return; }
+  let k = 0; const tr = [];
+  for (const [a, b, w] of words) { const n = norm(w);
+    for (let j = k; j < Math.min(k + 5, spans.length); j++) if (norm(spans[j].textContent) === n) { tr.push([a, spans[j]]); k = j + 1; break; } }
+  track = tr; loop();
+}
+function tick() {
+  const ms = au.currentTime * 1000; let span = null;
+  for (const t of track) { if (t[0] <= ms + 40) span = t[1]; else break; }
+  if (span !== hlOn) {
+    if (hlOn) hlOn.classList.remove('now'); hlOn = span; if (span) span.classList.add('now');
+    const box = span && span.closest('.blk');
+    if (box !== hlBox) { if (hlBox) hlBox.classList.remove('reading'); hlBox = box;
+      if (box) { box.classList.add('reading'); const r = box.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 90) box.scrollIntoView({behavior: 'smooth', block: 'center'}); } }
+  }
+  if (!au.paused && !au.ended) raf = requestAnimationFrame(tick);
+}
+function loop() { cancelAnimationFrame(raf); if (track.length && !au.paused) raf = requestAnimationFrame(tick); }
+au.addEventListener('playing', loop);
+au.addEventListener('ended', () => { if (curBtn) curBtn.classList.remove('on'); curBtn = null; clearHL(); });
+au.addEventListener('pause', () => { if (curBtn) curBtn.classList.remove('on'); cancelAnimationFrame(raf); });
+function play(f, slow, btn, hl) {
+  if (curBtn && curBtn === btn && !au.paused) { au.pause(); return; }
+  document.querySelectorAll('.pl.on,.chip.on').forEach(b => b.classList.remove('on'));
+  au.src = src(f, slow); au.play().catch(() => {});
+  curBtn = btn; if (btn) btn.classList.add('on');
+  if (hl) startHL(f, slow); else clearHL();
+}
+const pb = (f, slow, hl = true) => `<button class="pl" data-f="${f}"${slow ? ' data-slow="1"' : ''}${hl ? '' : ' data-nohl="1"'} aria-label="${slow ? 'langsam' : 'abspielen'}">${slow ? '🐢' : '▶'}</button>`;
+const both = (f, hl = true) => pb(f, 0, hl) + pb(f, 1, hl);
+const chip = (f, label) => `<button class="chip" data-f="${f}" data-nohl="1">▶ ${label}</button>`;
+const chips = html => html.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (m, f, l) => chip(f, l));
+const tok = (t, click) => esc(t).replace(/[A-Za-zÀ-ÿœŒ]+(?:['’\-][A-Za-zÀ-ÿœŒ]+)*/g, m => {
+  const k = m.toLowerCase().replace('’', "'");
+  return click && DICT[k] ? `<span class="t w" data-k="${esc(k)}">${m}</span>` : `<span class="t">${m}</span>`;
+});
+const txt = (f, click, cls = 'fr') => `<div class="${cls}" data-clip="${f}">${tok(CL[f].fr, click)}</div>`;
+const refs = ns => ns.map(n => chip(sid(n), 'Satz ' + n + ': ' + esc(CL[sid(n)].fr.replace(/[«»]/g, '').trim()))).join('');
+
+/* ---------- blocks ---------- */
+function blockHTML(b, i, j) {
+  const k = 'p' + (i + 1) + '.' + (j + 1);
+  let body = '';
+  switch (b.type) {
+    case 'listen': body = `<div class="row"><b style="flex:1">${esc(b.label)}</b>${both(b.clip, false)}</div>`; break;
+    case 'sent': { const f = sid(b.n);
+      body = `<div class="row"><span class="big" style="flex:1">Satz ${b.n}</span>${both(f)}<button class="rv" data-w="fr">Text</button><button class="rv" data-w="de">DE</button></div>
+        <div class="sfr" hidden>${txt(f, true)}</div><div class="sde de" hidden>${esc(CL[f].de)}</div>`; break; }
+    case 'para': body = `<div class="row"><b style="flex:1">Absatz ${b.p} vorlesen lassen und mitlesen</b>${both('lyon/p' + b.p)}</div>`; break;
+    case 'read': { const f = sid(b.n);
+      body = `<div class="row" style="align-items:flex-start;flex-wrap:nowrap"><div style="flex:1">${txt(f, true)}<div class="sde de" hidden>${esc(CL[f].de)}</div></div>
+        <div class="row" style="flex:none">${both(f)}<button class="rv" data-w="de">DE</button></div></div>`; break; }
+    case 'q': { const q = CL[b.q], a = CL[b.a];
+      body = `<div class="row" style="flex-wrap:nowrap;align-items:flex-start"><div style="flex:1">${txt(b.q, false)}<div class="sde de" hidden>${esc(q.de)}</div></div>
+        <div class="row" style="flex:none">${both(b.q)}<button class="rv" data-w="de">DE</button></div></div>
+        <button class="show" style="margin-top:8px">Antwort zeigen</button>
+        <div class="ans" hidden><div class="lab">Antwort</div><div class="row"><div style="flex:1"><b>${txt(b.a, false)}</b><div class="de">${esc(a.de)}</div></div>${both(b.a)}</div>
+        <div class="lab">Im Text</div><div>${refs(b.refs)}</div><div class="tip">💡 ${b.tip}</div></div>`; break; }
+    case 'vf':
+      body = `<div class="row">${both(b.clip)}<span style="flex:1"></span><button class="opt" data-v="vrai">vrai</button><button class="opt" data-v="faux">faux</button></div>
+        <div class="res"></div><div class="ans" hidden>${txt(b.clip, false)}<div class="tip">${b.ans === 'vrai' ? '✓ vrai' : '✗ faux'}: ${b.why}</div><div class="lab">Im Text</div><div>${refs(b.refs)}</div></div>`; break;
+    case 'who':
+      body = `<div class="row">${both(b.clip)}<span style="flex:1"></span>${['le guide', 'Léa', 'Julien', 'le dessinateur'].map(o => `<button class="opt" data-v="${o}">${o}</button>`).join('')}</div>
+        <div class="res"></div><div class="ans" hidden>${txt(b.clip, false)}<div class="de">${esc(CL[b.clip].de)}</div><div class="lab">Im Text</div><div>${refs(b.refs)}</div></div>`; break;
+    case 'gap': { const f = sid(b.n), parts = CL[f].fr.split(b.word);
+      body = `<div class="row" style="margin-bottom:6px">${both(f)}<span class="de">Satz ${b.n}</span></div>
+        <div class="fr">${esc(parts[0])}<input class="gapin" data-ans="${esc(b.word)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="fehlendes Wort">${esc(parts.slice(1).join(b.word))}</div>
+        <div class="row" style="margin-top:8px"><button class="check">Prüfen</button><button class="sol">Lösung</button><span class="res"></span></div>`; break; }
+    case 'sound': { const c = CL[b.clip];
+      body = `<div class="row" style="flex-wrap:nowrap"><div style="flex:1">${txt(b.clip, false)}<div class="de">${esc(c.de)}</div></div>${both(b.clip)}</div>`; break; }
+    case 'item': { const c = CL[b.clip];
+      body = `<div class="row" style="flex-wrap:nowrap;align-items:flex-start"><div style="flex:1">${txt(b.clip, false)}<div class="de">${esc(c.de)}</div>${b.note ? `<div class="tip">${b.note}</div>` : ''}</div><div class="row" style="flex:none">${both(b.clip)}</div></div>`; break; }
+    case 'info': body = `<div class="big" style="margin-bottom:4px">${esc(b.title)}</div><div>${chips(b.html)}</div>`; break;
+  }
+  return `<div class="blk" id="b${i + 1}-${j + 1}" data-k="${k}"><div class="bhead"><span class="bnum">${i + 1}.${j + 1}</span>${marks(k)}</div>${body}</div>`;
+}
+const marks = k => `<span class="marks" data-k="${k}"><button class="mk d" data-m="done" title="Erledigt / verstanden">✓</button><button class="mk q" data-m="qs" title="Frage: das verstehe ich nicht">?</button><button class="mk s" data-m="stars" title="Stern: merken">☆</button></span>`;
+
+/* ---------- pages ---------- */
+let cur = 0;
+function show(i, opts = {}) {
+  i = Math.max(0, Math.min(N - 1, i)); cur = i; au.pause(); clearHL(); closePop();
+  const p = P[i], k = 'p' + (i + 1);
+  $('page').innerHTML = `<section><div class="phead"><span class="teil">${esc(p.teil)}</span><span class="snum">Seite ${i + 1} von ${N}</span>${marks(k)}</div>
+    <h1>${esc(p.title)}</h1><p class="intro">${esc(p.intro)}</p>${p.blocks.map((b, j) => blockHTML(b, i, j)).join('')}
+    ${i < N - 1 ? `<a class="nextlink" href="#s${i + 2}">Weiter zu Seite ${i + 2}: ${esc(P[i + 1].title)} →</a>` : '<p class="nextlink">Fertig! Bravo 🎉</p>'}</section>`;
+  $('pt').textContent = 'Seite ' + (i + 1) + ' · ' + p.title; $('cnt').textContent = (i + 1) + ' / ' + N;
+  $('bar').style.width = ((i + 1) / N * 100) + '%';
+  $('prev').disabled = i === 0; $('next').disabled = i === N - 1;
+  if (!opts.noHash && location.hash !== '#s' + (i + 1)) history.replaceState(null, '', '#s' + (i + 1));
+  st.pos = {i, ts: now()};
+  if (!opts.quiet && !seenOn(k)) st.seen[k] = {ts: now()};
+  changed(); paintAll(); if (!opts.keepScroll) scrollTo(0, 0);
+}
+function fromHash() { const m = /^#s(\d+)$/.exec(location.hash); if (m) show(+m[1] - 1, {noHash: true}); }
+addEventListener('hashchange', fromHash);
+$('prev').onclick = () => show(cur - 1); $('next').onclick = () => show(cur + 1);
+
+/* ---------- paint marks, counters, lists ---------- */
+const pageStar = i => on('stars', 'p' + (i + 1)) || P[i].blocks.some((b, j) => on('stars', 'p' + (i + 1) + '.' + (j + 1)));
+const pageQ = i => on('qs', 'p' + (i + 1)) || P[i].blocks.some((b, j) => on('qs', 'p' + (i + 1) + '.' + (j + 1)));
+function paintAll() {
+  document.querySelectorAll('.marks').forEach(m => { const k = m.dataset.k;
+    m.querySelector('.d').classList.toggle('on', on('done', k)); m.querySelector('.q').classList.toggle('on', on('qs', k));
+    const s = m.querySelector('.s'); s.classList.toggle('on', on('stars', k)); s.textContent = on('stars', k) ? '★' : '☆';
+    const blk = m.closest('.blk'); if (blk) blk.classList.toggle('isdone', on('done', k)); });
+  const qn = Object.keys(st.qs).filter(k => on('qs', k)).length, sn = Object.keys(st.stars).filter(k => on('stars', k)).length;
+  $('qn').textContent = qn; $('sn').textContent = sn;
+  if (!$('liste').hidden) renderListe(); if (!$('sterne').hidden) renderSterne(); if (!$('fragen').hidden) renderFragen();
+}
+function label(k) {
+  const m = /^p(\d+)(?:\.(\d+))?$/.exec(k); if (!m) return k;
+  const i = +m[1] - 1, p = P[i]; if (!p) return k;
+  if (!m[2]) return `Seite ${i + 1} · ${p.title}`;
+  const b = p.blocks[+m[2] - 1]; let t = '';
+  if (b) t = b.label || b.title || (b.clip && CL[b.clip] && CL[b.clip].fr) || (b.q && CL[b.q].fr) || (b.n && CL[sid(b.n)].fr) || (b.p && 'Absatz ' + b.p) || '';
+  return `${i + 1}.${m[2]} · ${p.title}${t ? ' · ' + t : ''}`;
+}
+const go = k => { const m = /^p(\d+)(?:\.(\d+))?$/.exec(k); closePanels(); show(+m[1] - 1);
+  if (m[2]) setTimeout(() => { const el = $('b' + m[1] + '-' + m[2]); if (el) el.scrollIntoView({block: 'center', behavior: 'smooth'}); }, 60); };
+let filt = 'all', view = readLS(C.key + '-view') || 'liste';
+function renderListe() {
+  const q = $('ks').value.trim().toLowerCase(); let html = '', last = '', any = false, fin = 0, seen = 0;
+  P.forEach((p, i) => { const k = 'p' + (i + 1); if (on('done', k)) fin++; if (seenOn(k)) seen++; });
+  $('kprog').textContent = `${fin} von ${N} Seiten erledigt · ${seen} gesehen`;
+  P.forEach((p, i) => {
+    const k = 'p' + (i + 1), st_ = pageStar(i), qq = pageQ(i), dn = on('done', k), se = seenOn(k);
+    let ok = filt === 'all' || (filt === 'star' && st_) || (filt === 'q' && qq) || (filt === 'done' && dn) || (filt === 'todo' && !dn) || (filt === 'new' && !se);
+    if (ok && q) ok = (p.title + ' ' + p.teil + ' ' + p.search).toLowerCase().includes(q);
+    if (!ok) return; any = true;
+    if (p.teil !== last) { html += (last ? '</div></section>' : '') + `<section class="lteil"><h3>${esc(p.teil)}</h3><div class="lrows">`; last = p.teil; }
+    html += `<a class="lrow${st_ ? ' st' : ''}${qq ? ' qq' : ''}${dn ? ' dn' : ''}${se ? ' seen' : ''}${i === cur ? ' here' : ''}" href="#s${i + 1}" data-i="${i}">
+      <span class="lnum">${i + 1}</span><span class="lt">${esc(p.title)}</span><span class="ic s">★</span><span class="ic q">?</span>
+      <span class="ic e" title="Gesehen (antippen zum Entfernen)">•</span><span class="ic d">✓</span></a>`;
+  });
+  $('lbody').innerHTML = any ? html + '</div></section>' : '<p class="empty">Nichts gefunden.</p>';
+  $('liste').classList.toggle('cards', view === 'karte');
+  document.querySelectorAll('.vbtn').forEach(b => b.classList.toggle('on', b.dataset.v === view));
+}
+function renderSterne() {
+  const ks = Object.keys(st.stars).filter(k => on('stars', k)).sort((a, b) => a.localeCompare(b, undefined, {numeric: true}));
+  $('slist').innerHTML = ks.length ? ks.map(k => `<div class="litem"><a href="#" data-go="${k}">★ ${esc(label(k))}</a></div>`).join('') : '<p class="empty">Noch keine Sterne. Tippe auf ☆ bei einer Seite oder einem Block.</p>';
+}
+function renderFragen() {
+  const ks = Object.keys(st.qs).filter(k => on('qs', k)).sort((a, b) => a.localeCompare(b, undefined, {numeric: true}));
+  $('flist').innerHTML = ks.length ? ks.map(k => `<div class="litem"><a href="#" data-go="${k}">? ${esc(label(k))}</a><button class="clr" data-k="${k}">✓ Geklärt</button></div>`).join('') : '<p class="empty">Keine offenen Fragen. 👍</p>';
+}
+function openPanel(id) { closePanels(); $(id).hidden = false; document.body.classList.add('noscroll');
+  if (id === 'liste') { renderListe(); const h = $('lbody').querySelector('.here'); if (h) h.scrollIntoView({block: 'center'}); }
+  if (id === 'sterne') renderSterne(); if (id === 'fragen') renderFragen(); }
+function closePanels() { ['liste', 'sterne', 'fragen'].forEach(id => $(id).hidden = true); document.body.classList.remove('noscroll'); }
+$('lbtn').onclick = () => $('liste').hidden ? openPanel('liste') : closePanels();
+$('sbtn').onclick = () => openPanel('sterne'); $('qbtn').onclick = () => openPanel('fragen');
+$('ks').addEventListener('input', renderListe);
+
+/* ---------- word card ---------- */
+const pop = $('pop');
+function closePop() { pop.hidden = true; document.querySelectorAll('.w.sel').forEach(x => x.classList.remove('sel')); }
+function openPop(el) {
+  const w = DICT[el.dataset.k]; if (!w) return;
+  document.querySelectorAll('.w.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel');
+  // expressions that contain this word and (almost) all of whose other words are in the sentence
+  const sentW = ((el.closest('[data-clip]') || {}).textContent || '').toLowerCase().replace(/’/g, "'").split(/[\s,.!?:;«»]+/);
+  const phs = Object.values(PH).filter(p => {
+    const pw = p.fr.toLowerCase().replace(/[…?!]/g, '').trim().split(/\s+/);
+    return pw.includes(el.dataset.k) && pw.filter(x => sentW.includes(x)).length >= pw.length - 1;
+  });
+  pop.innerHTML = `<button class="x pclose2" aria-label="schließen">✕</button><div class="ww">${esc(el.textContent)}</div>
+    <div class="meta">${esc(w.typ || '')}${w.ipa ? ' · [' + esc(w.ipa) + ']' : ''}</div>
+    <div class="row" style="margin-top:6px">${pb(w.a, 0, false)}${pb(w.a, 1, false)}<b style="font-size:1.1rem">${w.de}</b></div>
+    ${w.hint ? `<div class="sec"><span class="lab">So sagt man es</span><div>${w.hint}</div></div>` : ''}
+    ${w.note ? `<div class="sec"><span class="lab">Warum so?</span><div>${w.note}</div></div>` : ''}
+    ${phs.map(p => `<div class="ph"><div class="row"><b style="flex:1">${esc(p.fr)}</b>${pb(p.a, 0, false)}</div><div>${p.de}</div>${p.note ? `<div class="de">${p.note}</div>` : ''}</div>`).join('')}
+    ${(w.cav || []).length ? `<div class="sec"><span class="lab">Achtung beim Hören</span><div>${w.cav.map(c => `<span class="cav">${esc(c)}</span>`).join('')}</div></div>` : ''}`;
+  pop.hidden = false; play(w.a, false, pop.querySelector('.pl'), false);
+}
+
+/* ---------- clicks ---------- */
+document.addEventListener('click', e => {
+  const t = e.target;
+  const pl = t.closest('.pl[data-f], .chip[data-f]');
+  if (pl) { e.preventDefault(); play(pl.dataset.f, !!pl.dataset.slow, pl, !pl.dataset.nohl); return; }
+  const mk = t.closest('.mk');
+  if (mk) { const k = mk.closest('.marks').dataset.k, m = mk.dataset.m; st[m][k] = {on: !on(m, k), ts: now()}; changed(); paintAll(); return; }
+  const w = t.closest('.w'); if (w) { openPop(w); return; }
+  if (t.closest('.pclose2')) { closePop(); au.pause(); return; }
+  if (!pop.hidden && !t.closest('#pop')) closePop();
+  const rv = t.closest('.rv');
+  if (rv) { const blk = rv.closest('.blk'), box = blk.querySelector(rv.dataset.w === 'fr' ? '.sfr' : '.sde'); box.hidden = !box.hidden; rv.classList.toggle('on', !box.hidden); return; }
+  const sh = t.closest('.show');
+  if (sh) { const a = sh.closest('.blk').querySelector('.ans'); a.hidden = !a.hidden; sh.textContent = a.hidden ? 'Antwort zeigen' : 'Antwort verstecken'; return; }
+  const opt = t.closest('.opt');
+  if (opt) { const blk = opt.closest('.blk'), b = P[cur].blocks[+blk.id.split('-')[1] - 1], ok = opt.dataset.v === b.ans, r = blk.querySelector('.res');
+    opt.classList.add(ok ? 'right' : 'wrong'); r.innerHTML = ok ? '<span class="ok">✓ Richtig!</span>' : '<span class="no">✗ Nochmal hören</span>';
+    if (ok) blk.querySelector('.ans').hidden = false; return; }
+  const ck = t.closest('.check, .sol');
+  if (ck) { const blk = ck.closest('.blk'), inp = blk.querySelector('.gapin'), ans = inp.dataset.ans, r = blk.querySelector('.res');
+    const plain = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+    if (ck.classList.contains('sol')) { inp.value = ans; r.innerHTML = '<span class="de">Lösung: ' + esc(ans) + '</span>'; return; }
+    const v = inp.value.trim();
+    r.innerHTML = v.toLowerCase() === ans.toLowerCase() ? '<span class="ok">✓ Richtig!</span>'
+      : plain(v) === plain(ans) ? '<span class="no">Fast! Achte auf den Akzent.</span>' : '<span class="no">✗ Noch nicht. Hör nochmal 🐢</span>';
+    return; }
+  if (t.closest('.pclose')) { closePanels(); return; }
+  const vb = t.closest('.vbtn'); if (vb) { view = vb.dataset.v; writeLS(C.key + '-view', view); renderListe(); return; }
+  const fc = t.closest('.fchip'); if (fc) { filt = fc.dataset.f; document.querySelectorAll('.fchip').forEach(x => x.classList.toggle('on', x === fc)); renderListe(); return; }
+  const dot = t.closest('.lrow .ic.e');
+  if (dot) { e.preventDefault(); e.stopPropagation(); const k = 'p' + (+dot.closest('.lrow').dataset.i + 1); st.seen[k] = {on: false, ts: now()}; changed(); paintAll(); return; }
+  const lr = t.closest('.lrow'); if (lr) { e.preventDefault(); closePanels(); show(+lr.dataset.i); return; }
+  const g = t.closest('[data-go]'); if (g) { e.preventDefault(); go(g.dataset.go); return; }
+  const clr = t.closest('.clr'); if (clr) { st.qs[clr.dataset.k] = {on: false, ts: now()}; changed(); paintAll(); return; }
+});
+document.addEventListener('keydown', e => { if (e.target.matches('.gapin') && e.key === 'Enter') e.target.closest('.blk').querySelector('.check').click();
+  if (e.key === 'Escape') { closePop(); closePanels(); } });
+
+/* ---------- start: on the list, unless the link points at a page ---------- */
+if (C.test) document.body.insertAdjacentHTML('beforeend', '<div class="testbadge">TEST</div>');
+if (/^#s\d+$/.test(location.hash)) fromHash();
+else { show(st.pos && st.pos.i ? st.pos.i : 0, {quiet: true, noHash: true}); openPanel('liste'); }
+sync();
+}
+</script>
+</body></html>

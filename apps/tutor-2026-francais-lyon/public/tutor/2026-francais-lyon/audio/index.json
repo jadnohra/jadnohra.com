@@ -1596,6 +1596,36 @@
   "de": "klingen verschieden"
  },
  {
+  "file": "lyon/who/w1",
+  "kind": "Wer sagt das?",
+  "fr": "Lyon est une ville mystérieuse.",
+  "de": "Lyon ist eine geheimnisvolle Stadt."
+ },
+ {
+  "file": "lyon/who/w2",
+  "kind": "Wer sagt das?",
+  "fr": "C'est casse-gueule, mais c'est intéressant !",
+  "de": "Das ist gefährlich, aber es ist interessant!"
+ },
+ {
+  "file": "lyon/who/w3",
+  "kind": "Wer sagt das?",
+  "fr": "Vous êtes prêts ? On y va !",
+  "de": "Seid ihr bereit? Los geht's!"
+ },
+ {
+  "file": "lyon/who/w4",
+  "kind": "Wer sagt das?",
+  "fr": "Qu'est-ce que tu en penses, Julien ?",
+  "de": "Was hältst du davon, Julien?"
+ },
+ {
+  "file": "lyon/who/w5",
+  "kind": "Wer sagt das?",
+  "fr": "Je trouve que c'est génial !",
+  "de": "Ich finde, dass es genial ist!"
+ },
+ {
   "file": "lyon/title",
   "kind": "Text",
   "fr": "Une sortie à Lyon",

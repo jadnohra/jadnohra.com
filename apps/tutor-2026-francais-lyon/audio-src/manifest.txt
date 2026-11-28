@@ -1,7 +1,7 @@
 # Audio list for "Une sortie à Lyon" (from the workbook design). One line per clip:
 #   file (under audio/lyon/, without .mp3) | kind | French (spoken) | German (caption only, never spoken)
 # kinds: S Satz, W Wort, A Ausdruck, HF/HA Hörfrage Frage/Antwort, DF/DA Detailfrage Frage/Antwort,
-#        VF Vrai ou faux, VOC Vokabel (Buch), H Hören: was man nicht hört
+#        VF Vrai ou faux, VOC Vokabel (Buch), H Hören: was man nicht hört, WHO Wer sagt das? (Zitat allein)
 s01|S|Julien et sa classe font une sortie à Lyon.|Julien und seine Klasse machen einen Ausflug nach Lyon.
 s02|S|Hier, le professeur a organisé un voyage.|Gestern hat der Lehrer eine Reise organisiert.
 s03|S|Le guide dit : « Lyon est une ville mystérieuse.|Der Führer sagt: „Lyon ist eine geheimnisvolle Stadt.
@@ -268,3 +268,8 @@ hoeren/h10|H|on y va|Bindung: on_y va
 hoeren/h11|H|il passe / ils passent|klingen gleich
 hoeren/h12|H|fermé / fermée|klingen gleich
 hoeren/h13|H|dangereux / dangereuse|klingen verschieden
+who/w1|WHO|Lyon est une ville mystérieuse.|Lyon ist eine geheimnisvolle Stadt.
+who/w2|WHO|C'est casse-gueule, mais c'est intéressant !|Das ist gefährlich, aber es ist interessant!
+who/w3|WHO|Vous êtes prêts ? On y va !|Seid ihr bereit? Los geht's!
+who/w4|WHO|Qu'est-ce que tu en penses, Julien ?|Was hältst du davon, Julien?
+who/w5|WHO|Je trouve que c'est génial !|Ich finde, dass es genial ist!

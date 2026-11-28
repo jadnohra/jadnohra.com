@@ -12,3 +12,6 @@
 
 /tutor/2026-francais-lyon/audio/index.json
   Cache-Control: no-cache
+
+/tutor/2026-francais-lyon-v2-test/
+  Cache-Control: no-cache

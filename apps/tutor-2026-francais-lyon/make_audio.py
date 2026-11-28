@@ -21,7 +21,8 @@ ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "public/tutor/2026-francais-lyon/audio"
 KINDS = {"S": "Satz", "W": "Wort", "A": "Ausdruck", "HF": "Hörfrage (Frage)", "HA": "Hörfrage (Antwort)",
          "DF": "Detailfrage (Frage)", "DA": "Detailfrage (Antwort)", "VF": "Vrai ou faux",
-         "VOC": "Vokabel (Buch)", "H": "Hören: was man nicht hört", "T": "Text"}
+         "VOC": "Vokabel (Buch)", "H": "Hören: was man nicht hört", "T": "Text",
+         "WHO": "Wer sagt das?"}
 # single words that a speech engine misreads when they stand alone
 SAY_AS = {"y": "i", "n'y": "ni", "est": "ai"}
 

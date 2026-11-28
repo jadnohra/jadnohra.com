@@ -1,0 +1,1158 @@
+{
+ "julien": {
+  "de": "Julien (Name)",
+  "ipa": "ʒyljɛ̃",
+  "typ": "Name",
+  "hint": "»Schü-li-äng«: das J wie in »Journal«, das -en ist nasal.",
+  "a": "lyon/w/julien",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un",
+   "ou = u und u = ü",
+   "j und g (vor e/i) = »sch« (weich)"
+  ]
+ },
+ "et": {
+  "de": "und",
+  "ipa": "e",
+  "typ": "Bindewort",
+  "hint": "Nur »e«. Das t ist stumm, und es wird <b>nie</b> gebunden.",
+  "a": "lyon/w/et",
+  "cav": [
+   "Stumme Buchstaben am Wortende"
+  ]
+ },
+ "sa": {
+  "de": "sein/ihr (bei weiblichen Wörtern)",
+  "ipa": "sa",
+  "typ": "Begleiter",
+  "note": "<b>sa</b> classe, weil <i>la classe</i> weiblich ist. Bei männlichen Wörtern: <b>son</b> (son bras). Ob es »sein« oder »ihr« heißt, sieht man nur am Besitzer, nicht an <i>sa</i>.",
+  "a": "lyon/w/sa",
+  "cav": []
+ },
+ "classe": {
+  "de": "die Klasse",
+  "ipa": "klas",
+  "typ": "Nomen (f.)",
+  "hint": "Das -e am Ende ist stumm: »klass«.",
+  "a": "lyon/w/classe",
+  "cav": [
+   "Das -e am Ende ist stumm"
+  ]
+ },
+ "font": {
+  "de": "(sie) machen",
+  "ipa": "fɔ̃",
+  "typ": "Verb: faire",
+  "hint": "Nur »fõ«: das t ist stumm, o durch die Nase.",
+  "note": "Von <b>faire</b> (machen, tun). <i>ils font</i> = sie machen. Unregelmäßig wie im Englischen <i>they do</i>. Merke die Reihe: je fais, tu fais, il fait, nous faisons, vous faites, <b>ils font</b>.",
+  "a": "lyon/w/font",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "une": {
+  "de": "eine",
+  "ipa": "yn",
+  "typ": "Begleiter (f.)",
+  "hint": "»ün«: das u wie das deutsche ü.",
+  "a": "lyon/w/une",
+  "cav": [
+   "ou = u und u = ü"
+  ]
+ },
+ "sortie": {
+  "de": "ein Ausgang; ein Ausflug",
+  "ipa": "sɔʀti",
+  "typ": "Nomen (f.)",
+  "note": "Kommt von <i>sortir</i> (hinausgehen). Hier: Ausflug. Achtung: nicht »Sorte«!",
+  "a": "lyon/w/sortie",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "une sortie = Ausflug, nicht Sorte"
+  ]
+ },
+ "à": {
+  "de": "in, nach, an, zu",
+  "ipa": "a",
+  "typ": "Präposition",
+  "note": "Bei Städten heißt <b>à</b> sowohl »in« als auch »nach«: <i>à Lyon</i> = in Lyon / nach Lyon. Mit Akzent! Ohne Akzent ist <b>a</b> = »hat«.",
+  "a": "lyon/w/a-g",
+  "cav": []
+ },
+ "lyon": {
+  "de": "Lyon (Stadt in Frankreich)",
+  "ipa": "ljɔ̃",
+  "typ": "Name",
+  "hint": "»li-õ«, fast einsilbig: »ljõ«. Das n ist nasal, nicht gesprochen.",
+  "a": "lyon/w/lyon",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "hier": {
+  "de": "gestern",
+  "ipa": "jɛʀ",
+  "typ": "Zeitwort",
+  "hint": "»jär«: das h ist stumm.",
+  "note": "<b>Falscher Freund!</b> <i>hier</i> heißt <b>gestern</b>, nicht »hier«. »Hier« heißt auf Französisch <i>ici</i>.",
+  "a": "lyon/w/hier",
+  "cav": [
+   "Das h ist stumm",
+   "hier = gestern"
+  ]
+ },
+ "le": {
+  "de": "der/das (männlich)",
+  "ipa": "lə",
+  "typ": "Begleiter (m.)",
+  "a": "lyon/w/le",
+  "cav": [
+   "é, è und e ohne Akzent"
+  ]
+ },
+ "professeur": {
+  "de": "der Lehrer / die Lehrerin",
+  "ipa": "pʀɔfesœʀ",
+  "typ": "Nomen (m.)",
+  "note": "Wie Englisch <i>professor</i>, aber im Französischen ist jeder Lehrer »professeur«.",
+  "a": "lyon/w/professeur",
+  "cav": [
+   "ou = u und u = ü",
+   "eu = ö",
+   "Betonung am Ende"
+  ]
+ },
+ "a": {
+  "de": "hat",
+  "ipa": "a",
+  "typ": "Verb: avoir",
+  "note": "Von <b>avoir</b> (haben). <i>il a</i> = er hat. Ohne Akzent! (<i>à</i> mit Akzent = in/nach). Hier ist <i>a</i> auch ein Hilfsverb: <i>a organisé</i> = hat organisiert, genau wie im Deutschen.",
+  "a": "lyon/w/a",
+  "cav": []
+ },
+ "organisé": {
+  "de": "organisiert",
+  "ipa": "ɔʀganize",
+  "typ": "Verb: organiser (Partizip)",
+  "hint": "Das -é klingt wie ein geschlossenes »e«.",
+  "note": "<b>Passé composé</b>: <i>a organisé</i> = hat organisiert. Gebaut wie im Deutschen: <i>haben</i> + Partizip. Die Partizipien auf <b>-é</b> kommen von Verben auf <b>-er</b> (organiser → organisé).",
+  "a": "lyon/w/organise-a",
+  "cav": [
+   "é, è und e ohne Akzent"
+  ]
+ },
+ "un": {
+  "de": "ein",
+  "ipa": "ɛ̃",
+  "typ": "Begleiter (m.)",
+  "hint": "Ein nasales »ä«: »äng« ohne das g.",
+  "a": "lyon/w/un",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un",
+   "ou = u und u = ü",
+   "Bindung (liaison)"
+  ]
+ },
+ "voyage": {
+  "de": "eine Reise",
+  "ipa": "vwajaʒ",
+  "typ": "Nomen (m.)",
+  "hint": "»wo-ajasch«. Englisch: <i>voyage</i>.",
+  "a": "lyon/w/voyage",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "oi = oa",
+   "v = w",
+   "j und g (vor e/i) = »sch« (weich)"
+  ]
+ },
+ "guide": {
+  "de": "der Führer, der Reiseleiter",
+  "ipa": "gid",
+  "typ": "Nomen (m.)",
+  "hint": "»gid«: das u ist stumm, es macht nur das g hart.",
+  "note": "Englisch: <i>guide</i>.",
+  "a": "lyon/w/guide",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "qu = k, gu = hartes g"
+  ]
+ },
+ "dit": {
+  "de": "sagt",
+  "ipa": "di",
+  "typ": "Verb: dire",
+  "hint": "»di«: das t ist stumm.",
+  "note": "Von <b>dire</b> (sagen). <i>il dit</i> = er sagt. Im Englischen: <i>he says</i>, in Deutsch: »er sagt«. Kurz und stumm am Ende: man hört nur »di«.",
+  "a": "lyon/w/dit",
+  "cav": [
+   "Stumme Buchstaben am Wortende"
+  ]
+ },
+ "est": {
+  "de": "ist",
+  "ipa": "ɛ",
+  "typ": "Verb: être",
+  "hint": "Nur »ä«. <b>s und t sind stumm!</b>",
+  "note": "Von <b>être</b> (sein). <i>il/elle est</i> = er/sie ist. Gehört nur als »ä«: darum ist es beim Hören leicht zu überhören.",
+  "a": "lyon/w/est",
+  "cav": [
+   "Stumme Buchstaben am Wortende"
+  ]
+ },
+ "ville": {
+  "de": "die Stadt",
+  "ipa": "vil",
+  "typ": "Nomen (f.)",
+  "hint": "»wil«: hier klingt -ll wie l (Ausnahme, sonst oft wie j).",
+  "a": "lyon/w/ville",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "v = w",
+   "ill = »ij«"
+  ]
+ },
+ "mystérieuse": {
+  "de": "geheimnisvoll",
+  "ipa": "misteʀjøz",
+  "typ": "Adjektiv (f.)",
+  "note": "Weiblich, weil <i>la ville</i> weiblich ist. Männlich: <i>mystérieux</i>. Muster: <b>-eux</b> wird zu <b>-euse</b>. Englisch: <i>mysterious</i>.",
+  "a": "lyon/w/myste-arieuse",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "eu = ö",
+   "é, è und e ohne Akzent",
+   "Betonung am Ende"
+  ]
+ },
+ "il": {
+  "de": "er; es",
+  "ipa": "il",
+  "typ": "Pronomen",
+  "note": "<i>il</i> heißt »er«, aber in festen Ausdrücken auch »es«: <i>il y a</i> (es gibt), <i>il fait sombre</i> (es ist dunkel).",
+  "a": "lyon/w/il",
+  "cav": []
+ },
+ "des": {
+  "de": "(Mehrzahl von un/une, oft nicht übersetzt)",
+  "ipa": "de",
+  "typ": "Begleiter (Pl.)",
+  "note": "<i>des tunnels</i> = Tunnel (ohne »ein«). Deutsch hat dafür kein eigenes Wort.",
+  "a": "lyon/w/des",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Bindung (liaison)"
+  ]
+ },
+ "tunnels": {
+  "de": "Tunnel (Mehrzahl)",
+  "ipa": "tynɛl",
+  "typ": "Nomen (m., Pl.)",
+  "hint": "»tü-nell«: das s der Mehrzahl ist stumm.",
+  "a": "lyon/w/tunnels",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü"
+  ]
+ },
+ "souterrains": {
+  "de": "unterirdisch",
+  "ipa": "sutɛʀɛ̃",
+  "typ": "Adjektiv (m., Pl.)",
+  "note": "<i>sous</i> (unter) + <i>terre</i> (Erde) = unter der Erde. Steht <b>nach</b> dem Nomen, wie die meisten Adjektive im Französischen.",
+  "a": "lyon/w/souterrains",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un",
+   "ou = u und u = ü",
+   "ai und è/ê = ä",
+   "Betonung am Ende"
+  ]
+ },
+ "traboules": {
+  "de": "Traboules (Durchgänge in der Altstadt von Lyon)",
+  "ipa": "tʀabul",
+  "typ": "Nomen (f., Pl.)",
+  "note": "Eine Besonderheit von Lyon: Gänge durch Häuser und Höfe, von einer Straße zur nächsten.",
+  "a": "lyon/w/traboules",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü"
+  ]
+ },
+ "traboule": {
+  "de": "eine Traboule (Durchgang in Lyon)",
+  "ipa": "tʀabul",
+  "typ": "Nomen (f.)",
+  "a": "lyon/w/traboule",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü"
+  ]
+ },
+ "d'abord": {
+  "de": "zuerst",
+  "ipa": "dabɔʀ",
+  "typ": "Erzählwort",
+  "hint": "»da-bor«: das d am Ende ist stumm.",
+  "note": "Das erste Wort einer Reihenfolge: <b>d'abord</b> → <b>puis</b> → <b>enfin</b>. Beim Hören: Wenn du <i>d'abord</i> hörst, fängt etwas Neues an.",
+  "a": "lyon/w/d_abord",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Apostroph: l', c', n', qu', d'"
+  ]
+ },
+ "ils": {
+  "de": "sie (Mehrzahl)",
+  "ipa": "il",
+  "typ": "Pronomen",
+  "hint": "Klingt genau wie <i>il</i>: »il«. Nur vor Vokal hört man das s: <i>ils_arrivent</i> = »il-sariw«.",
+  "note": "Beim Hören kannst du <i>il</i> und <i>ils</i> nicht unterscheiden. Achte auf das Verb oder auf die Bindung (<i>ils_arrivent</i>).",
+  "a": "lyon/w/ils",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Bindung (liaison)",
+   "Was gleich klingt: il/ils, tu penses/il pense, fermé/fermée"
+  ]
+ },
+ "passent": {
+  "de": "(sie) gehen vorbei / gehen durch",
+  "ipa": "pas",
+  "typ": "Verb: passer",
+  "hint": "»pass«: <b>-ent ist stumm!</b>",
+  "note": "Von <b>passer</b>. <i>ils passent</i> klingt genau wie <i>il passe</i>. Die Endung <b>-ent</b> schreibt man, aber man hört sie nie. Englisch: <i>to pass</i>.",
+  "a": "lyon/w/passent",
+  "cav": [
+   "-ent am Verb ist stumm"
+  ]
+ },
+ "d'une": {
+  "de": "von einer",
+  "ipa": "dyn",
+  "typ": "de + une",
+  "hint": "Zusammen: »dün«.",
+  "a": "lyon/w/d_une",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "Apostroph: l', c', n', qu', d'"
+  ]
+ },
+ "rue": {
+  "de": "die Straße",
+  "ipa": "ʀy",
+  "typ": "Nomen (f.)",
+  "hint": "»rü«: das e ist stumm.",
+  "a": "lyon/w/rue",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü"
+  ]
+ },
+ "l'autre": {
+  "de": "die/den andere(n)",
+  "ipa": "lotʀ",
+  "typ": "le/la + autre",
+  "hint": "»lotr«: <i>au</i> klingt wie »o«.",
+  "note": "<i>l'</i> ist <i>le</i> oder <i>la</i> vor einem Vokal. Das e/a fällt weg und wird durch ' ersetzt.",
+  "a": "lyon/w/l_autre",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "au und eau = o",
+   "Apostroph: l', c', n', qu', d'"
+  ]
+ },
+ "par": {
+  "de": "durch; über",
+  "ipa": "paʀ",
+  "typ": "Präposition",
+  "a": "lyon/w/par",
+  "cav": []
+ },
+ "fait": {
+  "de": "macht (hier: es ist)",
+  "ipa": "fɛ",
+  "typ": "Verb: faire",
+  "hint": "»fä«: das t ist stumm.",
+  "note": "Von <b>faire</b>. <i>il fait</i> heißt eigentlich »es macht«. Bei Wetter und Licht sagt man so: <i>il fait sombre</i> = es ist dunkel, <i>il fait beau</i> = es ist schön.",
+  "a": "lyon/w/fait",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ai und è/ê = ä"
+  ]
+ },
+ "sombre": {
+  "de": "dunkel",
+  "ipa": "sɔ̃bʀ",
+  "typ": "Adjektiv",
+  "hint": "»sõbr«: das o durch die Nase.",
+  "a": "lyon/w/sombre",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "n'y": {
+  "de": "(Teil von »il n'y a pas«: es gibt nicht)",
+  "ipa": "nj",
+  "typ": "ne + y",
+  "note": "<i>il y a</i> = es gibt. Verneint: <i>il <b>n'</b>y a <b>pas</b></i> = es gibt nicht. Das <i>ne</i> wird vor dem y zu <i>n'</i>.",
+  "a": "lyon/w/n_y",
+  "cav": [
+   "Apostroph: l', c', n', qu', d'",
+   "ne … pas: auf »pas« hören"
+  ]
+ },
+ "pas": {
+  "de": "nicht (Teil von ne … pas)",
+  "ipa": "pa",
+  "typ": "Verneinung",
+  "hint": "»pa«: das s ist stumm.",
+  "note": "Die Verneinung hat zwei Teile: <b>ne</b> vor dem Verb, <b>pas</b> danach. Beim Hören ist <i>pas</i> das Wort, auf das du achten musst: <i>ne</i> ist oft kaum zu hören.",
+  "a": "lyon/w/pas",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ne … pas: auf »pas« hören"
+  ]
+ },
+ "de": {
+  "de": "von; (nach Verneinung: kein)",
+  "ipa": "də",
+  "typ": "Präposition",
+  "note": "Viele Aufgaben: <i>le bras <b>de</b> Julien</i> = der Arm <b>von</b> Julien (Juliens Arm). Nach einer Verneinung steht <b>de</b> statt <i>un/une/des</i>: <i>pas de lumière</i> = kein Licht.",
+  "a": "lyon/w/de",
+  "cav": []
+ },
+ "lumière": {
+  "de": "das Licht",
+  "ipa": "lymjɛʀ",
+  "typ": "Nomen (f.)",
+  "hint": "»lü-mjär«.",
+  "note": "Bekannt von den Brüdern Lumière, die in Lyon das Kino erfunden haben.",
+  "a": "lyon/w/lumie-gre",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "ai und è/ê = ä"
+  ]
+ },
+ "peur": {
+  "de": "die Angst",
+  "ipa": "pœʀ",
+  "typ": "Nomen (f.)",
+  "hint": "»pör«, mit offenem ö.",
+  "a": "lyon/w/peur",
+  "cav": [
+   "ou = u und u = ü",
+   "eu = ö"
+  ]
+ },
+ "mais": {
+  "de": "aber",
+  "ipa": "mɛ",
+  "typ": "Bindewort",
+  "hint": "»mä«: s ist stumm.",
+  "a": "lyon/w/mais",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ai und è/ê = ä"
+  ]
+ },
+ "léa": {
+  "de": "Léa (Name)",
+  "ipa": "lea",
+  "typ": "Name",
+  "a": "lyon/w/le-aa",
+  "cav": [
+   "é, è und e ohne Akzent"
+  ]
+ },
+ "courageuse": {
+  "de": "mutig (weiblich)",
+  "ipa": "kuʀaʒøz",
+  "typ": "Adjektiv (f.)",
+  "hint": "»ku-ra-schöös«.",
+  "note": "Weiblich, weil Léa ein Mädchen ist. Männlich: <i>courageux</i>. Muster <b>-eux → -euse</b>. Englisch: <i>courageous</i>.",
+  "a": "lyon/w/courageuse",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "eu = ö",
+   "j und g (vor e/i) = »sch« (weich)",
+   "Betonung am Ende"
+  ]
+ },
+ "elle": {
+  "de": "sie (eine Person); es (bei weiblichen Wörtern)",
+  "ipa": "ɛl",
+  "typ": "Pronomen",
+  "note": "<i>elle</i> steht für ein weibliches Wort. Das kann eine Person sein (Léa) oder eine Sache: <i>la grille</i> → <i>elle</i>. Im Deutschen dann oft »es« (das Gitter).",
+  "a": "lyon/w/elle",
+  "cav": [
+   "Das -e am Ende ist stumm"
+  ]
+ },
+ "c'est": {
+  "de": "das ist; es ist",
+  "ipa": "sɛ",
+  "typ": "ce + est",
+  "hint": "»ßä«: beide Buchstaben am Ende stumm.",
+  "note": "<i>ce</i> (das) + <i>est</i> (ist). Sehr häufig: <i>c'est génial</i>, <i>c'est Léa</i>.",
+  "a": "lyon/w/c_est",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Apostroph: l', c', n', qu', d'"
+  ]
+ },
+ "casse-gueule": {
+  "de": "gefährlich, unfallträchtig (umgangssprachlich)",
+  "ipa": "kasgœl",
+  "typ": "Adjektiv (ugs.)",
+  "note": "Wörtlich: »bricht die Schnauze«, aus <i>casser</i> (kaputtmachen) und <i>la gueule</i> (das Maul). Etwa: »Da bricht man sich den Hals.« Nur unter Freunden sagen!",
+  "a": "lyon/w/casse-gueule",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "eu = ö",
+   "qu = k, gu = hartes g",
+   "Betonung am Ende"
+  ]
+ },
+ "intéressant": {
+  "de": "interessant",
+  "ipa": "ɛ̃teʀesɑ̃",
+  "typ": "Adjektiv",
+  "hint": "»äng-te-re-ßang«: am Ende stumm, -an durch die Nase.",
+  "a": "lyon/w/inte-aressant",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un",
+   "é, è und e ohne Akzent",
+   "Betonung am Ende"
+  ]
+ },
+ "puis": {
+  "de": "dann",
+  "ipa": "pɥi",
+  "typ": "Erzählwort",
+  "hint": "»püi«, schnell als ein Laut. Das s ist stumm.",
+  "note": "Zweites Wort der Reihenfolge: <b>d'abord</b> → <b>puis</b> → <b>enfin</b>.",
+  "a": "lyon/w/puis",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü"
+  ]
+ },
+ "arrivent": {
+  "de": "(sie) kommen an",
+  "ipa": "aʀiv",
+  "typ": "Verb: arriver",
+  "hint": "»a-riw«: <b>-ent stumm</b>. Mit <i>ils</i> gebunden: »il-sa-riw«.",
+  "note": "Von <b>arriver</b> (ankommen). <i>ils arrivent</i> klingt wie <i>il arrive</i>, aber man hört das Bindungs-s: »ilsariv«. Englisch: <i>to arrive</i>.",
+  "a": "lyon/w/arrivent",
+  "cav": [
+   "-ent am Verb ist stumm",
+   "v = w"
+  ]
+ },
+ "devant": {
+  "de": "vor (Ort)",
+  "ipa": "dəvɑ̃",
+  "typ": "Präposition",
+  "hint": "»dö-wang«, ohne das g.",
+  "a": "lyon/w/devant",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un",
+   "v = w"
+  ]
+ },
+ "grille": {
+  "de": "ein Gitter, eine Gittertür",
+  "ipa": "gʀij",
+  "typ": "Nomen (f.)",
+  "hint": "»grij«: -ille klingt wie »ij«.",
+  "a": "lyon/w/grille",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ill = »ij«"
+  ]
+ },
+ "la": {
+  "de": "die/das (weiblich)",
+  "ipa": "la",
+  "typ": "Begleiter (f.)",
+  "a": "lyon/w/la",
+  "cav": []
+ },
+ "fermée": {
+  "de": "geschlossen, verschlossen",
+  "ipa": "fɛʀme",
+  "typ": "Adjektiv (f.)",
+  "note": "Weiblich, weil <i>la grille</i> weiblich ist (das zweite -e). Man hört es nicht: <i>fermé</i> und <i>fermée</i> klingen gleich. Gegenteil: <i>ouvert/ouverte</i>.",
+  "a": "lyon/w/ferme-ae",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "é, è und e ohne Akzent",
+   "Was gleich klingt: il/ils, tu penses/il pense, fermé/fermée"
+  ]
+ },
+ "pense": {
+  "de": "denkt",
+  "ipa": "pɑ̃s",
+  "typ": "Verb: penser",
+  "hint": "»pangs« ohne g: -e stumm.",
+  "note": "Von <b>penser</b> (denken). <i>il pense que …</i> = er denkt, dass …",
+  "a": "lyon/w/pense",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "qu'elle": {
+  "de": "dass sie (dass es)",
+  "ipa": "kɛl",
+  "typ": "que + elle",
+  "hint": "»käl«.",
+  "note": "<i>que</i> (dass) + <i>elle</i> (sie). <i>elle</i> ist hier <b>die Grille</b> (das Gitter), nicht Léa!",
+  "a": "lyon/w/qu_elle",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "qu = k, gu = hartes g",
+   "Apostroph: l', c', n', qu', d'"
+  ]
+ },
+ "dangereuse": {
+  "de": "gefährlich (weiblich)",
+  "ipa": "dɑ̃ʒʀøz",
+  "typ": "Adjektiv (f.)",
+  "hint": "»dang-schröös«.",
+  "note": "Weiblich wegen <i>la grille</i>. Männlich: <i>dangereux</i>. Muster <b>-eux → -euse</b>. Englisch: <i>dangerous</i>.",
+  "a": "lyon/w/dangereuse",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "Nasale: on, an/en, in/ain, un",
+   "ou = u und u = ü",
+   "eu = ö",
+   "j und g (vor e/i) = »sch« (weich)"
+  ]
+ },
+ "tout": {
+  "de": "ganz, alles (hier: Teil von »tout à coup«)",
+  "ipa": "tu",
+  "typ": "Wort",
+  "hint": "»tu«: t am Ende stumm.",
+  "a": "lyon/w/tout",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü"
+  ]
+ },
+ "coup": {
+  "de": "Schlag (hier: Teil von »tout à coup«)",
+  "ipa": "ku",
+  "typ": "Nomen (m.)",
+  "hint": "»ku«: p stumm.",
+  "a": "lyon/w/coup",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü"
+  ]
+ },
+ "homme": {
+  "de": "Mann; Mensch",
+  "ipa": "ɔm",
+  "typ": "Nomen (m.)",
+  "hint": "»omm«: h stumm.",
+  "note": "<i>un homme</i> = »ä-nomm«: das n wird an <i>homme</i> gebunden.",
+  "a": "lyon/w/homme",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "Das h ist stumm"
+  ]
+ },
+ "aux": {
+  "de": "mit (hier); an den / zu den",
+  "ipa": "o",
+  "typ": "à + les",
+  "hint": "»o«: x stumm.",
+  "note": "<i>aux</i> = <i>à + les</i>. In <i>aux cheveux longs</i> heißt es »mit langen Haaren«.",
+  "a": "lyon/w/aux",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü",
+   "au und eau = o"
+  ]
+ },
+ "cheveux": {
+  "de": "die Haare",
+  "ipa": "ʃəvø",
+  "typ": "Nomen (m., Pl.)",
+  "hint": "»schö-wö«.",
+  "a": "lyon/w/cheveux",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü",
+   "eu = ö",
+   "v = w",
+   "ch = sch"
+  ]
+ },
+ "longs": {
+  "de": "lang (Mehrzahl)",
+  "ipa": "lɔ̃",
+  "typ": "Adjektiv (m., Pl.)",
+  "hint": "»lõ«: g und s stumm.",
+  "note": "Steht <b>nach</b> dem Nomen: <i>cheveux longs</i> = lange Haare.",
+  "a": "lyon/w/longs",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "ouvre": {
+  "de": "öffnet",
+  "ipa": "uvʀ",
+  "typ": "Verb: ouvrir",
+  "hint": "»uwr«.",
+  "note": "Von <b>ouvrir</b> (öffnen). Obwohl es auf -ir endet, geht es wie ein -er-Verb: <i>j'ouvre, tu ouvres, il ouvre</i>. Gegenteil: <i>fermer</i>.",
+  "a": "lyon/w/ouvre",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "v = w"
+  ]
+ },
+ "n'est": {
+  "de": "ist nicht (Teil von ne … pas)",
+  "ipa": "nɛ",
+  "typ": "ne + est",
+  "hint": "»nä«.",
+  "note": "<i>n'</i> ist <i>ne</i> vor einem Vokal. <i>il n'est pas</i> = er ist nicht.",
+  "a": "lyon/w/n_est",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Apostroph: l', c', n', qu', d'",
+   "ne … pas: auf »pas« hören"
+  ]
+ },
+ "seul": {
+  "de": "allein",
+  "ipa": "sœl",
+  "typ": "Adjektiv",
+  "hint": "»ßöl«.",
+  "note": "Weiblich: <i>seule</i>, klingt gleich.",
+  "a": "lyon/w/seul",
+  "cav": [
+   "ou = u und u = ü",
+   "eu = ö",
+   "Was gleich klingt: il/ils, tu penses/il pense, fermé/fermée"
+  ]
+ },
+ "dessinateur": {
+  "de": "Zeichner",
+  "ipa": "desinatœʀ",
+  "typ": "Nomen (m.)",
+  "hint": "»de-ssi-na-tör«.",
+  "note": "Kommt von <i>dessiner</i> (zeichnen) und <i>un dessin</i> (eine Zeichnung). Bei Berufen sagt man ohne <i>un</i>: <i>il est dessinateur</i> = er ist Zeichner. Wie im Deutschen!",
+  "a": "lyon/w/dessinateur",
+  "cav": [
+   "ou = u und u = ü",
+   "eu = ö",
+   "Betonung am Ende"
+  ]
+ },
+ "connaît": {
+  "de": "kennt",
+  "ipa": "kɔnɛ",
+  "typ": "Verb: connaître",
+  "hint": "»ko-nä«: t stumm.",
+  "note": "Von <b>connaître</b> (kennen). <i>il connaît</i> = er kennt. Englisch verwandt: <i>to know</i> hat auch ein stummes k.",
+  "a": "lyon/w/connai-ct",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ai und è/ê = ä"
+  ]
+ },
+ "cet": {
+  "de": "diesen / dieses",
+  "ipa": "sɛt",
+  "typ": "Begleiter (m.)",
+  "note": "<i>ce</i> wird vor einem Vokal zu <b>cet</b>: <i>cet endroit</i> (sonst: <i>ce moment</i>). Man hört das t: »ßä-tang-droa«.",
+  "a": "lyon/w/cet",
+  "cav": [
+   "Bindung (liaison)"
+  ]
+ },
+ "endroit": {
+  "de": "ein Ort, eine Stelle",
+  "ipa": "ɑ̃dʀwa",
+  "typ": "Nomen (m.)",
+  "hint": "»ang-droa«: t stumm.",
+  "a": "lyon/w/endroit",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un",
+   "oi = oa"
+  ]
+ },
+ "comme": {
+  "de": "wie",
+  "ipa": "kɔm",
+  "typ": "Vergleichswort",
+  "a": "lyon/w/comme",
+  "cav": [
+   "Das -e am Ende ist stumm"
+  ]
+ },
+ "poche": {
+  "de": "die Tasche, Hosentasche",
+  "ipa": "pɔʃ",
+  "typ": "Nomen (f.)",
+  "note": "Englisch: <i>pocket</i>.",
+  "a": "lyon/w/poche",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ch = sch"
+  ]
+ },
+ "vous": {
+  "de": "ihr; Sie",
+  "ipa": "vu",
+  "typ": "Pronomen",
+  "hint": "»wu«: s stumm, aber vor Vokal gebunden: <i>vous_êtes</i> = »wu-sät«.",
+  "a": "lyon/w/vous",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ou = u und u = ü",
+   "v = w",
+   "Bindung (liaison)"
+  ]
+ },
+ "êtes": {
+  "de": "(ihr) seid",
+  "ipa": "ɛt",
+  "typ": "Verb: être",
+  "hint": "»ät«.",
+  "note": "Von <b>être</b>. <i>vous êtes</i> = ihr seid / Sie sind. Unregelmäßig wie »sein« im Deutschen.",
+  "a": "lyon/w/e-ctes",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ai und è/ê = ä"
+  ]
+ },
+ "prêts": {
+  "de": "bereit, fertig (Mehrzahl)",
+  "ipa": "pʀɛ",
+  "typ": "Adjektiv (m., Pl.)",
+  "hint": "»prä«: t und s stumm.",
+  "a": "lyon/w/pre-cts",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ai und è/ê = ä"
+  ]
+ },
+ "on": {
+  "de": "man; wir (umgangssprachlich)",
+  "ipa": "ɔ̃",
+  "typ": "Pronomen",
+  "note": "<i>on</i> heißt »man«, aber im Alltag fast immer »wir«: <i>on y va</i> = wir gehen los.",
+  "a": "lyon/w/on",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un",
+   "Bindung (liaison)"
+  ]
+ },
+ "y": {
+  "de": "dort(hin)",
+  "ipa": "i",
+  "typ": "Wort",
+  "note": "<i>y</i> = dorthin. Kommt in festen Ausdrücken vor: <i>il y a</i> (es gibt), <i>on y va</i> (los geht's).",
+  "a": "lyon/w/y",
+  "cav": []
+ },
+ "va": {
+  "de": "geht",
+  "ipa": "va",
+  "typ": "Verb: aller",
+  "note": "Von <b>aller</b> (gehen). <i>on va</i> = wir gehen / man geht. Sehr unregelmäßig: je vais, tu vas, il <b>va</b>, nous allons.",
+  "a": "lyon/w/va",
+  "cav": [
+   "v = w"
+  ]
+ },
+ "montent": {
+  "de": "(sie) gehen hinauf, steigen",
+  "ipa": "mɔ̃t",
+  "typ": "Verb: monter",
+  "hint": "»mõt«: <b>-ent stumm!</b>",
+  "note": "Von <b>monter</b> (hinaufgehen). <i>ils montent</i> klingt genau wie <i>il monte</i>. Gegenteil: <i>descendre</i>.",
+  "a": "lyon/w/montent",
+  "cav": [
+   "-ent am Verb ist stumm"
+  ]
+ },
+ "escalier": {
+  "de": "eine Treppe",
+  "ipa": "ɛskalje",
+  "typ": "Nomen (m.)",
+  "hint": "»äs-ka-lje«: r stumm.",
+  "note": "<i>un escalier</i> = »ä-nes-ka-lje«: das n wird gebunden.",
+  "a": "lyon/w/escalier",
+  "cav": []
+ },
+ "à ce moment-là": {
+  "de": "in diesem Augenblick",
+  "ipa": "asəmɔmɑ̃la",
+  "typ": "Erzählwort",
+  "a": "lyon/ph/moment",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un",
+   "Betonung am Ende"
+  ]
+ },
+ "ce": {
+  "de": "dieser, dieses",
+  "ipa": "sə",
+  "typ": "Begleiter (m.)",
+  "a": "lyon/w/ce",
+  "cav": []
+ },
+ "moment-là": {
+  "de": "Augenblick dort (Teil von »à ce moment-là«)",
+  "ipa": "mɔmɑ̃la",
+  "typ": "Nomen + là",
+  "a": "lyon/w/moment-la-g",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "main": {
+  "de": "die Hand",
+  "ipa": "mɛ̃",
+  "typ": "Nomen (f.)",
+  "hint": "»mäng« ohne g, nasal.",
+  "a": "lyon/w/main",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un",
+   "ai und è/ê = ä"
+  ]
+ },
+ "prend": {
+  "de": "nimmt, packt",
+  "ipa": "pʀɑ̃",
+  "typ": "Verb: prendre",
+  "hint": "»prang« ohne g: d stumm.",
+  "note": "Von <b>prendre</b> (nehmen). <i>il prend</i> = er/sie nimmt. Englisch verwandt mit <i>apprehend</i> (ergreifen).",
+  "a": "lyon/w/prend",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "bras": {
+  "de": "der Arm",
+  "ipa": "bʀa",
+  "typ": "Nomen (m.)",
+  "hint": "»bra«: s stumm (auch in der Einzahl!).",
+  "a": "lyon/w/bras",
+  "cav": [
+   "Stumme Buchstaben am Wortende"
+  ]
+ },
+ "très": {
+  "de": "sehr",
+  "ipa": "tʀɛ",
+  "typ": "Wort",
+  "hint": "»trä«.",
+  "a": "lyon/w/tre-gs",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "ai und è/ê = ä",
+   "é, è und e ohne Akzent"
+  ]
+ },
+ "rit": {
+  "de": "lacht",
+  "ipa": "ʀi",
+  "typ": "Verb: rire",
+  "hint": "»ri«: t stumm.",
+  "note": "Von <b>rire</b> (lachen). <i>elle rit</i> = sie lacht. Kurz und leicht zu überhören!",
+  "a": "lyon/w/rit",
+  "cav": [
+   "Stumme Buchstaben am Wortende"
+  ]
+ },
+ "malheureux": {
+  "de": "unglücklich",
+  "ipa": "maløʀø",
+  "typ": "Adjektiv (m.)",
+  "hint": "»ma-lö-rö«: h und x stumm.",
+  "note": "<i>mal</i> (schlecht) + <i>heureux</i> (glücklich). Männlich, weil Julien ein Junge ist.",
+  "a": "lyon/w/malheureux",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Das h ist stumm",
+   "ou = u und u = ü",
+   "eu = ö",
+   "Betonung am Ende"
+  ]
+ },
+ "heureuse": {
+  "de": "glücklich (weiblich)",
+  "ipa": "øʀøz",
+  "typ": "Adjektiv (f.)",
+  "hint": "»ö-röös«: h stumm.",
+  "note": "Weiblich (Léa). Männlich: <i>heureux</i>. Muster <b>-eux → -euse</b>.",
+  "a": "lyon/w/heureuse",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "Das h ist stumm",
+   "ou = u und u = ü",
+   "eu = ö"
+  ]
+ },
+ "enfin": {
+  "de": "schließlich, endlich",
+  "ipa": "ɑ̃fɛ̃",
+  "typ": "Erzählwort",
+  "hint": "»ang-fäng« ohne g.",
+  "note": "Letztes Wort der Reihenfolge: d'abord → puis → <b>enfin</b>. Wenn du <i>enfin</i> hörst, kommt das Ende.",
+  "a": "lyon/w/enfin",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "voient": {
+  "de": "(sie) sehen",
+  "ipa": "vwa",
+  "typ": "Verb: voir",
+  "hint": "»woa«: <b>-ent stumm!</b>",
+  "note": "Von <b>voir</b> (sehen). <i>ils voient</i> klingt genau wie <i>il voit</i>: »woa«.",
+  "a": "lyon/w/voient",
+  "cav": [
+   "-ent am Verb ist stumm",
+   "oi = oa",
+   "v = w"
+  ]
+ },
+ "demande": {
+  "de": "fragt",
+  "ipa": "dəmɑ̃d",
+  "typ": "Verb: demander",
+  "note": "Von <b>demander</b> (fragen). <b>Falscher Freund:</b> nicht »verlangen« wie Englisch <i>demand</i>, sondern »fragen«.",
+  "a": "lyon/w/demande",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "Nasale: on, an/en, in/ain, un",
+   "demander = fragen, nicht verlangen"
+  ]
+ },
+ "qu'est-ce": {
+  "de": "was (Teil von »Qu'est-ce que«)",
+  "ipa": "kɛs",
+  "typ": "Fragewort",
+  "hint": "»käß«.",
+  "a": "lyon/w/qu_est-ce",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "qu = k, gu = hartes g",
+   "Apostroph: l', c', n', qu', d'"
+  ]
+ },
+ "que": {
+  "de": "dass; was",
+  "ipa": "kə",
+  "typ": "Bindewort",
+  "hint": "»kö«, sehr kurz.",
+  "a": "lyon/w/que",
+  "cav": [
+   "qu = k, gu = hartes g"
+  ]
+ },
+ "tu": {
+  "de": "du",
+  "ipa": "ty",
+  "typ": "Pronomen",
+  "hint": "»tü«.",
+  "a": "lyon/w/tu",
+  "cav": [
+   "ou = u und u = ü"
+  ]
+ },
+ "en": {
+  "de": "davon",
+  "ipa": "ɑ̃",
+  "typ": "Wort",
+  "note": "<i>en</i> ersetzt »davon«: <i>tu <b>en</b> penses</i> = du denkst <b>davon</b>.",
+  "a": "lyon/w/en",
+  "cav": [
+   "Nasale: on, an/en, in/ain, un"
+  ]
+ },
+ "penses": {
+  "de": "(du) denkst",
+  "ipa": "pɑ̃s",
+  "typ": "Verb: penser",
+  "hint": "»pangs« ohne g: -es stumm.",
+  "note": "<i>tu penses</i> klingt genau wie <i>il pense</i>. Das -s bei <i>tu</i> hört man nicht.",
+  "a": "lyon/w/penses",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un",
+   "Was gleich klingt: il/ils, tu penses/il pense, fermé/fermée"
+  ]
+ },
+ "répond": {
+  "de": "antwortet",
+  "ipa": "ʀepɔ̃",
+  "typ": "Verb: répondre",
+  "hint": "»re-põ«: d stumm.",
+  "note": "Von <b>répondre</b> (antworten). Englisch: <i>to respond</i>.",
+  "a": "lyon/w/re-apond",
+  "cav": [
+   "Stumme Buchstaben am Wortende",
+   "Nasale: on, an/en, in/ain, un",
+   "é, è und e ohne Akzent"
+  ]
+ },
+ "je": {
+  "de": "ich",
+  "ipa": "ʒə",
+  "typ": "Pronomen",
+  "hint": "»schö«, sehr kurz.",
+  "a": "lyon/w/je",
+  "cav": [
+   "é, è und e ohne Akzent",
+   "j und g (vor e/i) = »sch« (weich)"
+  ]
+ },
+ "trouve": {
+  "de": "finde",
+  "ipa": "tʀuv",
+  "typ": "Verb: trouver",
+  "hint": "»truw«.",
+  "note": "Von <b>trouver</b> (finden). <i>je trouve que …</i> = ich finde, dass … Genau wie im Deutschen: finden = Meinung haben.",
+  "a": "lyon/w/trouve",
+  "cav": [
+   "Das -e am Ende ist stumm",
+   "ou = u und u = ü",
+   "v = w"
+  ]
+ },
+ "génial": {
+  "de": "genial, super",
+  "ipa": "ʒenjal",
+  "typ": "Adjektiv",
+  "hint": "»sche-njal«.",
+  "a": "lyon/w/ge-anial",
+  "cav": [
+   "é, è und e ohne Akzent",
+   "j und g (vor e/i) = »sch« (weich)"
+  ]
+ }
+}
