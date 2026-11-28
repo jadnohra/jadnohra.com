@@ -1,3 +1,7 @@
 /tutor/2026-mathe-terme/*
   Cache-Control: no-cache
   X-Robots-Tag: noindex, nofollow
+
+/tutor/2026-mathe-terme-test/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex, nofollow

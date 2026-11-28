@@ -1,7 +1,17 @@
 # Terme verstehen (jadnohra.com/tutor/2026-mathe-terme/)
 
-Unlisted page for practice. Update: `./update.sh ~/Downloads/terme-site.zip`.
-Original setup notes below (KV namespace and route already configured in wrangler.toml).
+Unlisted workbook. Progress saves to Workers KV automatically (learner `default`), no settings.
+
+- Real page: https://jadnohra.com/tutor/2026-mathe-terme/
+- Test copy: https://jadnohra.com/tutor/2026-mathe-terme-test/ (red TEST badge; its own progress on
+  the server and in the browser, so trying things never touches the real one)
+
+Update:
+- `./update.sh --test ~/Downloads/terme-site.zip`  try a new version on the test copy only
+- `./update.sh ~/Downloads/terme-site.zip`         put it live (rebuilds real page and test copy)
+
+`patch_page.py` adapts the page from the zip (API path, auto-save, hidden settings, start on the list,
+tap-to-remove "gesehen" dot, test isolation). Original setup notes below.
 
 ---
 

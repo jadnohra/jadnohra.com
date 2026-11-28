@@ -10,13 +10,15 @@
 
 const MAX_BYTES = 256 * 1024;              // one learner's state is a few KB; this is a hard ceiling
 const USER_RE = /^[a-z0-9-]{1,32}$/;
-const BASE = "/tutor/2026-mathe-terme";     // the page lives at jadnohra.com/tutor/2026-mathe-terme/
+// The page lives at jadnohra.com/tutor/2026-mathe-terme/ ; the -test copy keeps its progress under separate keys.
+const BASES = { "/tutor/2026-mathe-terme": "state:", "/tutor/2026-mathe-terme-test": "test-state:" };
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === BASE + "/api/state") return handleState(request, env, url);
-    if (url.pathname.startsWith(BASE + "/api/")) return json({ error: "not found" }, 404);
+    const m = /^(\/tutor\/[^/]+)\/api\/(.*)$/.exec(url.pathname);
+    if (m && BASES[m[1]] && m[2] === "state") return handleState(request, env, url, BASES[m[1]]);
+    if (m) return json({ error: "not found" }, 404);
     const res = await env.ASSETS.fetch(request);
     const out = new Response(res.body, res);
     out.headers.set("X-Robots-Tag", "noindex, nofollow");   // unlisted: keep it out of search engines
@@ -24,7 +26,7 @@ export default {
   },
 };
 
-async function handleState(request, env, url) {
+async function handleState(request, env, url, prefix) {
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(request, env) });
 
   // Open by URL: no code needed unless a FAMILY_CODE secret is set (npx wrangler secret put FAMILY_CODE).
@@ -35,7 +37,7 @@ async function handleState(request, env, url) {
 
   const user = (url.searchParams.get("user") || "").toLowerCase();
   if (!USER_RE.test(user)) return json({ error: "bad user name" }, 400, request, env);
-  const key = "state:" + user;
+  const key = prefix + user;
 
   if (request.method === "GET") {
     const { value, metadata } = await env.STATE.getWithMetadata(key, { type: "json" });
