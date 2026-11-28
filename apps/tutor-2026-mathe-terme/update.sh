@@ -22,8 +22,10 @@ s = s.replace("'/api/state'", "'/tutor/2026-mathe-terme/api/state'")
 s = s.replace("placeholder=\"/api/state\"", "placeholder=\"/tutor/2026-mathe-terme/api/state\"")
 if '<meta name="robots"' not in s:
     s = s.replace("<head>", '<head><meta name="robots" content="noindex, nofollow">', 1)
-# No code needed: connect to the cloud automatically as learner "default".
-auto = "let cloud = readLS(CKEY) || {user: 'default', code: 'open', url: ''};"
+# No settings: always save to the server as learner "default" (the browser keeps a local copy too),
+# and hide the cloud button and its dialog.
+auto = "let cloud = {user: 'default', code: 'open', url: ''};"
+s = s.replace("</style></head>", "#cbtn,#cloud{display:none!important}</style></head>", 1)
 if "let cloud = readLS(CKEY);" in s:
     s = s.replace("let cloud = readLS(CKEY);", auto, 1)
 else:
