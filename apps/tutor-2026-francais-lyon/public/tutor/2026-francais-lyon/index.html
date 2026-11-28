@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Une sortie à Lyon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#12161d);--card:light-dark(#fff,#1a2029);--ink:light-dark(#1d2330,#e6ebf2);--mute:light-dark(#5d6776,#9aa6b6);
+--line:light-dark(#e2ddd3,#2c3442);--blue:light-dark(#1f4fbf,#8db4ff);--red:light-dark(#c62834,#ff8088);--soft:light-dark(#eef3ff,#1b2740);--ok:light-dark(#0f7a5c,#5fd3a8);--hi:light-dark(#fff3c4,#3a3216)}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;padding:0 16px 80px}
+main{max-width:760px;margin:0 auto}
+h1,h2{font-family:Lexend,sans-serif;line-height:1.2}
+h1{font-size:clamp(1.8rem,6vw,2.6rem);margin:28px 0 4px}
+h2{font-size:1.3rem;margin:36px 0 12px;padding-top:12px;border-top:2px solid var(--line)}
+.sub{color:var(--mute);margin:0 0 8px}
+.tag{display:inline-block;background:var(--red);color:#fff;font:700 12px Lexend,sans-serif;padding:2px 9px;border-radius:999px;vertical-align:middle}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line)}
+nav a{flex:none;color:var(--ink);text-decoration:none;border:1.5px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px;background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+button.p{font:700 15px Lexend,sans-serif;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:40px;min-width:44px;padding:4px 12px;cursor:pointer}
+button.p:hover{border-color:var(--blue);color:var(--blue)}
+button.p.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sent{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.sent:last-child{border-bottom:0}
+.sent .btns{display:flex;gap:6px;flex:none}
+.fr{font-size:1.1rem}
+.de{color:var(--mute);font-size:.95rem;margin-top:2px}
+.w{cursor:pointer;border-radius:4px;padding:0 1px;text-decoration:underline dotted var(--line) 1.5px;text-underline-offset:4px}
+.w:hover,.w.sel{background:var(--hi)}
+.t{border-radius:4px;transition:background .08s}
+.reading{background:var(--soft);border-radius:8px;box-shadow:0 0 0 6px var(--soft)}
+.t.now{background:var(--blue);color:#fff;box-shadow:0 0 0 2px var(--blue)}
+.num{color:var(--mute);font:700 13px Lexend,sans-serif;min-width:2.2em;padding-top:10px}
+#pop{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(520px,calc(100% - 24px));background:var(--card);border:2px solid var(--blue);border-radius:16px;padding:14px 16px;box-shadow:0 10px 30px #0003;z-index:20}
+#pop .big{font:700 1.5rem Lexend,sans-serif}
+#pop .x{position:absolute;right:8px;top:6px}
+details.q{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 16px}
+details.q summary{cursor:pointer;padding:12px 0;list-style:none;display:flex;gap:10px;align-items:center}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary .fr{flex:1}
+details.q[open] summary{border-bottom:1px dashed var(--line)}
+.ans{padding:10px 0 14px}
+.ans .lab{font:700 12px Lexend,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.vf .res{font-weight:700}.vf .res.ok{color:var(--ok)}.vf .res.no{color:var(--red)}
+.list .item{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.list .item .fr{flex:1}
+.hint{color:var(--mute);font-size:.95rem}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+</style></head><body><main>
+<h1>Une sortie à Lyon <span class="tag">Vorschau</span></h1>
+<p class="sub">Erst hören, dann lesen. Tippe auf ein Wort: es sagt dir, was es heißt. ▶ normal · 🐢 langsam</p>
+<nav><a href="#hoeren">Hören</a><a href="#text">Text</a><a href="#fragen">Fragen</a><a href="#vf">Vrai ou faux</a><a href="#nicht">Was man nicht hört</a><a href="#ausdruecke">Ausdrücke</a><a href="#voc">Vokabeln</a></nav>
+
+<h2 id="hoeren">1 · Nur hören</h2>
+<p class="hint">Hör dir den ganzen Text an, ohne zu lesen. Dann jeden Absatz einzeln.</p>
+<div id="hoerenBox"></div>
+
+<h2 id="text">2 · Text, Satz für Satz</h2>
+<p class="hint">Tippe auf ein Wort für die Bedeutung. „DE“ zeigt den ganzen Satz auf Deutsch.</p>
+<div id="textBox"></div>
+
+<h2 id="fragen">3 · Fragen</h2>
+<p class="hint">Hör die Frage, antworte laut, dann tippe für die Antwort.</p>
+<div id="fragenBox"></div>
+
+<h2 id="vf">4 · Vrai ou faux ?</h2>
+<p class="hint">Hör den Satz. Stimmt das (vrai) oder nicht (faux)?</p>
+<div id="vfBox" class="vf"></div>
+
+<h2 id="nicht">5 · Was man nicht hört</h2>
+<p class="hint">Im Französischen schreibt man viel, was man nicht spricht. Hör genau hin.</p>
+<div id="nichtBox" class="card list"></div>
+
+<h2 id="ausdruecke">6 · Ausdrücke aus dem Text</h2>
+<div id="ausBox" class="card list"></div>
+
+<h2 id="voc">7 · Vokabeln (Buch)</h2>
+<div id="vocBox" class="card list"></div>
+</main>
+<div id="pop" hidden></div>
+<script>
+const A = 'audio/';
+const player = new Audio();
+player.preload = 'auto';
+let current = null;
+
+/* ---------- read-along highlight: word timings come from audio/<clip>.json ---------- */
+const TARGETS = {};          // clip file -> elements whose .t words are read in that clip
+let track = [], hlOn = null, hlBox = null, raf = 0;
+const norm = s => s.toLowerCase().replace(/’/g, "'").replace(/[^a-zà-ÿœ'\-]/g, '');
+function clearHL() {
+  cancelAnimationFrame(raf);
+  if (hlOn) hlOn.classList.remove('now'); if (hlBox) hlBox.classList.remove('reading');
+  hlOn = hlBox = null; track = [];
+}
+async function startHL(file, slow) {
+  clearHL();
+  const els = TARGETS[file]; if (!els) return;
+  const spans = els.flatMap(el => [...el.querySelectorAll('.t')]);
+  let words;
+  try { words = await (await fetch(A + file + (slow ? '-slow' : '') + '.json')).json(); } catch (e) { return; }
+  let k = 0;
+  for (const [a, b, w] of words) {           // align spoken words to the words on screen, in order
+    const n = norm(w);
+    for (let j = k; j < Math.min(k + 5, spans.length); j++)
+      if (norm(spans[j].textContent) === n) { track.push([a, b, spans[j]]); k = j + 1; break; }
+  }
+  loop();
+}
+function tick() {
+  const ms = player.currentTime * 1000;
+  let hit = null;
+  for (const t of track) { if (t[0] <= ms + 40) hit = t; else break; }
+  const span = hit ? hit[2] : null;
+  if (span !== hlOn) {
+    if (hlOn) hlOn.classList.remove('now');
+    hlOn = span; if (span) span.classList.add('now');
+    const box = span && span.closest('.sent, .hlbox');
+    if (box !== hlBox) {
+      if (hlBox) hlBox.classList.remove('reading');
+      hlBox = box;
+      if (box) {
+        box.classList.add('reading');
+        const r = box.getBoundingClientRect();
+        if (r.top < 70 || r.bottom > innerHeight - 20) box.scrollIntoView({behavior: 'smooth', block: 'center'});
+      }
+    }
+  }
+  if (!player.paused && !player.ended) raf = requestAnimationFrame(tick);
+}
+function loop() { cancelAnimationFrame(raf); if (track.length) raf = requestAnimationFrame(tick); }
+player.addEventListener('playing', loop);
+
+function play(file, slow, btn) {
+  const src = A + file + (slow ? '-slow' : '') + '.mp3';
+  if (current === btn && !player.paused) { player.pause(); return; }
+  document.querySelectorAll('button.p.on').forEach(b => b.classList.remove('on'));
+  player.src = src; player.play().catch(() => {});
+  current = btn; if (btn) btn.classList.add('on');
+  if (btn && btn.dataset.nohl) clearHL(); else startHL(file, slow);
+}
+player.addEventListener('ended', () => { if (current) current.classList.remove('on'); current = null; clearHL(); });
+player.addEventListener('pause', () => { if (current) current.classList.remove('on'); cancelAnimationFrame(raf); });
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const pb = (file, slow, nohl) => `<button class="p" data-f="${file}" data-s="${slow?1:''}"${nohl?' data-nohl="1"':''} aria-label="${slow?'langsam':'abspielen'}">${slow?'🐢':'▶'}</button>`;
+const both = (f, nohl) => pb(f, 0, nohl) + pb(f, 1, nohl);
+// every word becomes a timed span; words with a German entry are also tappable
+let WORDS = {};
+const tok = (t, click) => esc(t).replace(/[A-Za-zÀ-ÿœŒ]+(?:['’\-][A-Za-zÀ-ÿœŒ]+)*/g, m => {
+  const c = click && WORDS[m.toLowerCase().replace('’', "'")];
+  return c ? `<span class="t w" data-w="${esc(c.file)}">${m}</span>` : `<span class="t">${m}</span>`;
+});
+const hl = (file, html, cls = 'fr') => `<span class="${cls} hlbox" data-clip="${file}">${html}</span>`;
+document.addEventListener('click', e => {
+  const b = e.target.closest('button.p[data-f]');
+  if (b) { e.preventDefault(); e.stopPropagation(); play(b.dataset.f, !!b.dataset.s, b); }
+}, true);
+
+const VF = {'vf/v01': ['faux', 'Nein: Er hat die Reise gestern (hier) organisiert, nicht heute.'],
+  'vf/v02': ['vrai', 'Ja: „Lyon est une ville mystérieuse“, sagt der Guide.'],
+  'vf/v03': ['faux', 'Nein: „il n’y a pas de lumière“, es gibt kein Licht.'],
+  'vf/v04': ['faux', 'Nein: Julien hat Angst. Léa ist mutig (courageuse).'],
+  'vf/v05': ['faux', 'Nein: „La grille est fermée“, das Gitter ist zu.'],
+  'vf/v06': ['vrai', 'Ja: Er kennt den Ort „comme sa poche“, wie seine Westentasche.'],
+  'vf/v07': ['faux', 'Nein: Es ist eine Hand, aber es ist Léa, kein Mann.'],
+  'vf/v08': ['vrai', 'Ja: „Je trouve que c’est génial !“']};
+
+fetch(A + 'index.json').then(r => r.json()).then(all => {
+  const by = k => all.filter(c => c.kind === k);
+  const f = c => c.file.replace(/^lyon\//, '');
+  by('Wort').forEach(c => { WORDS[c.fr.toLowerCase()] = c; });
+
+  // 1 Hören: listening only, so no highlighting here
+  const paras = all.filter(c => /^lyon\/p\d$/.test(c.file));
+  document.getElementById('hoerenBox').innerHTML =
+    `<div class="card row"><b style="flex:1">Der ganze Text</b>${both('lyon/all', true)}</div>` +
+    paras.map((c, i) => `<div class="card row"><span style="flex:1">Absatz ${i + 1}</span>${both(c.file, true)}</div>`).join('');
+
+  // 2 Text: sentences grouped by paragraph; every word is timed, words with an entry are tappable
+  const sents = by('Satz');
+  const counts = paras.map(p => sents.filter(s => p.fr.includes(s.fr.replace(/\s*»\s*$/, '').trim())).length);
+  let k = 0, html = `<div class="card row"><b style="flex:1">Der ganze Text, mitlesen</b>${both('lyon/all')}</div>`;
+  counts.forEach((n, pi) => {
+    html += `<div class="card" data-para="${paras[pi].file}"><div class="row" style="justify-content:space-between"><b>Absatz ${pi + 1}</b><span class="row">${both(paras[pi].file)}</span></div>`;
+    for (let j = 0; j < n && k < sents.length; j++, k++) {
+      const s = sents[k];
+      html += `<div class="sent"><span class="num">${k + 1}</span><div style="flex:1"><div class="fr" data-clip="${s.file}">${tok(s.fr, true)}</div><div class="de" hidden>${esc(s.de)}</div></div>
+        <div class="btns">${both(s.file)}<button class="p de-t" aria-label="Deutsch zeigen">DE</button></div></div>`;
+    }
+    html += '</div>';
+  });
+  document.getElementById('textBox').innerHTML = html;
+
+  // 3 Fragen (question + answer pairs)
+  const qs = all.filter(c => /^lyon\/q\/q\d+$/.test(c.file));
+  document.getElementById('fragenBox').innerHTML = qs.map((q, i) => {
+    const a = all.find(c => c.file === q.file.replace('/q/q', '/q/a'));
+    const tag = q.kind.startsWith('Hör') ? 'Überblick' : 'Detail';
+    return `<details class="q"><summary><span class="num" style="padding:0">${i + 1}</span><span class="fr" style="flex:1">${hl(q.file, tok(q.fr))}<br><span class="de">${tag} · tippen für die Antwort</span></span>${pb(q.file)}</summary>
+      <div class="ans"><div class="lab">Frage auf Deutsch</div><div>${esc(q.de)}</div>
+      <div class="lab" style="margin-top:8px">Antwort</div><div class="row"><b style="flex:1">${hl(a.file, tok(a.fr))}</b>${both(a.file)}</div>
+      <div class="de">${esc(a.de)}</div></div></details>`;
+  }).join('');
+
+  // 4 Vrai ou faux
+  document.getElementById('vfBox').innerHTML = by('Vrai ou faux').map((c, i) => {
+    const [ans, why] = VF[f(c)] || ['', ''];
+    return `<div class="card" data-ans="${ans}"><div class="row"><span class="num" style="padding:0">${i + 1}</span>${both(c.file)}
+      <button class="p vfb" data-v="vrai">vrai</button><button class="p vfb" data-v="faux">faux</button><span class="res"></span></div>
+      <div class="more" hidden><div style="margin-top:8px">${hl(c.file, tok(c.fr))}</div><div class="de">${esc(why)}</div></div></div>`;
+  }).join('');
+
+  const list = items => items.map(c => `<div class="item"><span style="flex:1">${hl(c.file, tok(c.fr))}<div class="de">${esc(c.de)}</div></span>${both(c.file)}</div>`).join('');
+  document.getElementById('nichtBox').innerHTML = list(by('Hören: was man nicht hört'));
+  document.getElementById('ausBox').innerHTML = list(by('Ausdruck'));
+  document.getElementById('vocBox').innerHTML = list(by('Vokabel (Buch)'));
+
+  // which words each clip reads: its own element, a paragraph's sentences, or all sentences
+  document.querySelectorAll('[data-clip]').forEach(el => (TARGETS[el.dataset.clip] ||= []).push(el));
+  document.querySelectorAll('[data-para]').forEach(card => { TARGETS[card.dataset.para] = [...card.querySelectorAll('.sent .fr')]; });
+  TARGETS['lyon/all'] = [...document.querySelectorAll('#textBox .sent .fr')];
+});
+
+const pop = document.getElementById('pop');
+let selW = null;
+document.addEventListener('click', e => {
+  const t = e.target.closest('.de-t');
+  if (t) { const d = t.closest('.sent').querySelector('.de'); d.hidden = !d.hidden; t.classList.toggle('on', !d.hidden); return; }
+  const v = e.target.closest('.vfb');
+  if (v) {
+    const card = v.closest('[data-ans]'), ok = v.dataset.v === card.dataset.ans, r = card.querySelector('.res');
+    r.textContent = ok ? '✓ Richtig!' : '✗ Nochmal hören'; r.className = 'res ' + (ok ? 'ok' : 'no');
+    if (ok) card.querySelector('.more').hidden = false;
+    return;
+  }
+  const w = e.target.closest('.w');
+  if (w) {
+    fetch(A + 'index.json').then(r => r.json()).then(all => {
+      const c = all.find(x => x.file === w.dataset.w); if (!c) return;
+      if (selW) selW.classList.remove('sel'); selW = w; w.classList.add('sel');
+      pop.innerHTML = `<button class="p x" aria-label="schließen">✕</button><div class="big">${esc(w.textContent)}</div><div style="margin:4px 0 10px">${esc(c.de)}</div><div class="row">${both(c.file)}</div>`;
+      pop.hidden = false; play(c.file, false, pop.querySelector('button.p[data-f]'));
+    });
+    return;
+  }
+  if (e.target.closest('#pop .x') || (!e.target.closest('#pop') && !pop.hidden && !e.target.closest('button.p'))) {
+    pop.hidden = true; if (selW) selW.classList.remove('sel'); selW = null;
+  }
+});
+</script>
+</body></html>

@@ -1,0 +1,16 @@
+name = "tutor-2026-francais-lyon"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = false
+
+# Only this path on jadnohra.com goes to this Worker; the rest of the site stays on Pages.
+routes = [
+  { pattern = "jadnohra.com/tutor/2026-francais-lyon*", zone_name = "jadnohra.com" }
+]
+
+# Static preview: the page and the audio files.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# audio goes through the Worker (byte ranges for Safari); everything else is served directly
+run_worker_first = ["/tutor/2026-francais-lyon/audio/*"]

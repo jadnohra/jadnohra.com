@@ -1,0 +1,270 @@
+# Audio list for "Une sortie à Lyon" (from the workbook design). One line per clip:
+#   file (under audio/lyon/, without .mp3) | kind | French (spoken) | German (caption only, never spoken)
+# kinds: S Satz, W Wort, A Ausdruck, HF/HA Hörfrage Frage/Antwort, DF/DA Detailfrage Frage/Antwort,
+#        VF Vrai ou faux, VOC Vokabel (Buch), H Hören: was man nicht hört
+s01|S|Julien et sa classe font une sortie à Lyon.|Julien und seine Klasse machen einen Ausflug nach Lyon.
+s02|S|Hier, le professeur a organisé un voyage.|Gestern hat der Lehrer eine Reise organisiert.
+s03|S|Le guide dit : « Lyon est une ville mystérieuse.|Der Führer sagt: „Lyon ist eine geheimnisvolle Stadt.
+s04|S|Il y a des tunnels souterrains et des traboules. »|Es gibt unterirdische Tunnel und Traboules.“
+s05|S|D'abord, ils passent d'une rue à l'autre par une traboule.|Zuerst gehen sie durch eine Traboule von einer Straße zur anderen.
+s06|S|Il fait sombre, il n'y a pas de lumière.|Es ist dunkel, es gibt kein Licht.
+s07|S|Julien a peur, mais Léa est courageuse.|Julien hat Angst, aber Léa ist mutig.
+s08|S|Elle dit : « C'est casse-gueule, mais c'est intéressant ! »|Sie sagt: „Das ist gefährlich, aber es ist interessant!“
+s09|S|Puis ils arrivent devant une grille.|Dann kommen sie vor einem Gitter an.
+s10|S|La grille est fermée.|Das Gitter ist verschlossen.
+s11|S|Julien pense qu'elle est dangereuse.|Julien denkt, dass es gefährlich ist.
+s12|S|Tout à coup, un homme aux cheveux longs ouvre la grille.|Plötzlich öffnet ein Mann mit langen Haaren das Gitter.
+s13|S|Il n'est pas seul.|Er ist nicht allein.
+s14|S|Il est dessinateur et il connaît cet endroit comme sa poche.|Er ist Zeichner und kennt diesen Ort wie seine Westentasche.
+s15|S|Il dit : « Vous êtes prêts ? On y va ! »|Er sagt: „Seid ihr bereit? Los geht's!“
+s16|S|Ils montent un escalier.|Sie gehen eine Treppe hinauf.
+s17|S|À ce moment-là, une main prend le bras de Julien.|In diesem Augenblick packt eine Hand Juliens Arm.
+s18|S|Julien a très peur !|Julien hat große Angst!
+s19|S|Mais c'est Léa.|Aber es ist Léa.
+s20|S|Elle rit.|Sie lacht.
+s21|S|Julien est malheureux, mais Léa est heureuse.|Julien ist unglücklich, aber Léa ist glücklich.
+s22|S|Enfin, ils voient la lumière.|Schließlich sehen sie das Licht.
+s23|S|Le dessinateur demande : « Qu'est-ce que tu en penses, Julien ? »|Der Zeichner fragt: „Was hältst du davon, Julien?“
+s24|S|Julien répond : « Je trouve que c'est génial ! »|Julien antwortet: „Ich finde, dass es genial ist!“
+w/julien|W|julien|Julien (Name)
+w/et|W|et|und
+w/sa|W|sa|sein/ihr (bei weiblichen Wörtern)
+w/classe|W|classe|die Klasse
+w/font|W|font|(sie) machen
+w/une|W|une|eine
+w/sortie|W|sortie|ein Ausgang; ein Ausflug
+w/a-g|W|à|in, nach, an, zu
+w/lyon|W|lyon|Lyon (Stadt in Frankreich)
+w/hier|W|hier|gestern
+w/le|W|le|der/das (männlich)
+w/professeur|W|professeur|der Lehrer / die Lehrerin
+w/a|W|a|hat
+w/organise-a|W|organisé|organisiert
+w/un|W|un|ein
+w/voyage|W|voyage|eine Reise
+w/guide|W|guide|der Führer, der Reiseleiter
+w/dit|W|dit|sagt
+w/est|W|est|ist
+w/ville|W|ville|die Stadt
+w/myste-arieuse|W|mystérieuse|geheimnisvoll
+w/il|W|il|er; es
+w/y|W|y|dort(hin)
+w/des|W|des|(Mehrzahl von un/une, oft nicht übersetzt)
+w/tunnels|W|tunnels|Tunnel (Mehrzahl)
+w/souterrains|W|souterrains|unterirdisch
+w/traboules|W|traboules|Traboules (Durchgänge in der Altstadt von Lyon)
+w/d_abord|W|d'abord|zuerst
+w/ils|W|ils|sie (Mehrzahl)
+w/passent|W|passent|(sie) gehen vorbei / gehen durch
+w/d_une|W|d'une|von einer
+w/rue|W|rue|die Straße
+w/l_autre|W|l'autre|die/den andere(n)
+w/par|W|par|durch; über
+w/traboule|W|traboule|eine Traboule (Durchgang in Lyon)
+w/fait|W|fait|macht (hier: es ist)
+w/sombre|W|sombre|dunkel
+w/n_y|W|n'y|(Teil von »il n'y a pas«: es gibt nicht)
+w/pas|W|pas|nicht (Teil von ne … pas)
+w/de|W|de|von; (nach Verneinung: kein)
+w/lumie-gre|W|lumière|das Licht
+w/peur|W|peur|die Angst
+w/mais|W|mais|aber
+w/le-aa|W|léa|Léa (Name)
+w/courageuse|W|courageuse|mutig (weiblich)
+w/elle|W|elle|sie (eine Person); es (bei weiblichen Wörtern)
+w/c_est|W|c'est|das ist; es ist
+w/casse-gueule|W|casse-gueule|gefährlich, unfallträchtig (umgangssprachlich)
+w/inte-aressant|W|intéressant|interessant
+w/puis|W|puis|dann
+w/arrivent|W|arrivent|(sie) kommen an
+w/devant|W|devant|vor (Ort)
+w/grille|W|grille|ein Gitter, eine Gittertür
+w/la|W|la|die/das (weiblich)
+w/ferme-ae|W|fermée|geschlossen, verschlossen
+w/pense|W|pense|denkt
+w/qu_elle|W|qu'elle|dass sie (dass es)
+w/dangereuse|W|dangereuse|gefährlich (weiblich)
+w/tout|W|tout|ganz, alles (hier: Teil von »tout à coup«)
+w/coup|W|coup|Schlag (hier: Teil von »tout à coup«)
+w/homme|W|homme|Mann; Mensch
+w/aux|W|aux|mit (hier); an den / zu den
+w/cheveux|W|cheveux|die Haare
+w/longs|W|longs|lang (Mehrzahl)
+w/ouvre|W|ouvre|öffnet
+w/n_est|W|n'est|ist nicht (Teil von ne … pas)
+w/seul|W|seul|allein
+w/dessinateur|W|dessinateur|Zeichner
+w/connai-ct|W|connaît|kennt
+w/cet|W|cet|diesen / dieses
+w/endroit|W|endroit|ein Ort, eine Stelle
+w/comme|W|comme|wie
+w/poche|W|poche|die Tasche, Hosentasche
+w/vous|W|vous|ihr; Sie
+w/e-ctes|W|êtes|(ihr) seid
+w/pre-cts|W|prêts|bereit, fertig (Mehrzahl)
+w/on|W|on|man; wir (umgangssprachlich)
+w/va|W|va|geht
+w/montent|W|montent|(sie) gehen hinauf, steigen
+w/escalier|W|escalier|eine Treppe
+w/ce|W|ce|dieser, dieses
+w/moment-la-g|W|moment-là|Augenblick dort (Teil von »à ce moment-là«)
+w/main|W|main|die Hand
+w/prend|W|prend|nimmt, packt
+w/bras|W|bras|der Arm
+w/tre-gs|W|très|sehr
+w/rit|W|rit|lacht
+w/malheureux|W|malheureux|unglücklich
+w/heureuse|W|heureuse|glücklich (weiblich)
+w/enfin|W|enfin|schließlich, endlich
+w/voient|W|voient|(sie) sehen
+w/demande|W|demande|fragt
+w/qu_est-ce|W|qu'est-ce|was (Teil von »Qu'est-ce que«)
+w/que|W|que|dass; was
+w/tu|W|tu|du
+w/en|W|en|davon
+w/penses|W|penses|(du) denkst
+w/re-apond|W|répond|antwortet
+w/je|W|je|ich
+w/trouve|W|trouve|finde
+w/ge-anial|W|génial|genial, super
+ph/sortie|A|faire une sortie|einen Ausflug machen
+ph/ilya|A|il y a|es gibt
+ph/passer|A|passer d'une rue à l'autre|von einer Straße zur anderen gehen
+ph/sombre|A|il fait sombre|es ist dunkel
+ph/pasde|A|il n'y a pas de …|es gibt kein …
+ph/peur|A|avoir peur|Angst haben
+ph/trespeur|A|avoir très peur|große Angst haben
+ph/pensque|A|penser que …|denken, dass …
+ph/coup|A|tout à coup|plötzlich
+ph/cheveux|A|aux cheveux longs|mit langen Haaren
+ph/nepas|A|ne … pas|nicht
+ph/poche|A|connaître comme sa poche|kennen wie seine Westentasche
+ph/onyva|A|On y va !|Los geht's!
+ph/moment|A|à ce moment-là|in diesem Augenblick
+ph/dejulien|A|le bras de Julien|Juliens Arm
+ph/penses|A|Qu'est-ce que tu en penses ?|Was hältst du davon?
+ph/trouve|A|Je trouve que …|Ich finde, dass …
+q/q01|HF|Où vont Julien et sa classe ?|Wohin fahren Julien und seine Klasse?
+q/a01|HA|Ils font une sortie à Lyon.|Sie machen einen Ausflug nach Lyon.
+q/q02|HF|Qui a peur ? Qui est courageux ?|Wer hat Angst, wer ist mutig?
+q/a02|HA|Julien a peur, Léa est courageuse.|Julien hat Angst, Léa ist mutig.
+q/q03|HF|Qui ouvre la grille ?|Wer öffnet das Gitter?
+q/a03|HA|Un homme aux cheveux longs. C'est un dessinateur.|Ein Mann mit langen Haaren. Er ist Zeichner.
+q/q04|HF|Qui prend le bras de Julien ?|Wer packt Juliens Arm?
+q/a04|HA|C'est Léa.|Es ist Léa.
+q/q05|HF|Qu'est-ce que Julien pense de la sortie ?|Wie findet Julien den Ausflug am Ende?
+q/a05|HA|Il trouve que c'est génial.|Er findet, dass es genial ist.
+q/q06|DF|Quand est-ce que le professeur a organisé le voyage ?|Wann hat der Lehrer die Reise organisiert?
+q/a06|DA|Hier.|Gestern.
+q/q07|DF|Qu'est-ce qu'il y a à Lyon ?|Was gibt es in Lyon?
+q/a07|DA|Il y a des tunnels souterrains et des traboules.|Es gibt unterirdische Tunnel und Traboules.
+q/q08|DF|Pourquoi est-ce qu'il fait sombre ?|Warum ist es dunkel?
+q/a08|DA|Parce qu'il n'y a pas de lumière.|Weil es kein Licht gibt.
+q/q09|DF|Qu'est-ce que Léa dit de la traboule ?|Was sagt Léa über die Traboule?
+q/a09|DA|C'est casse-gueule, mais c'est intéressant.|Das ist gefährlich, aber es ist interessant.
+q/q10|DF|Comment est la grille ?|Wie ist das Gitter?
+q/a10|DA|Elle est fermée.|Es ist verschlossen.
+q/q11|DF|Qu'est-ce que Julien pense de la grille ?|Was denkt Julien über das Gitter?
+q/a11|DA|Il pense qu'elle est dangereuse.|Er denkt, dass es gefährlich ist.
+q/q12|DF|Est-ce que l'homme est seul ?|Ist der Mann allein?
+q/a12|DA|Non, il n'est pas seul.|Nein, er ist nicht allein.
+q/q13|DF|Comment est-ce que le dessinateur connaît l'endroit ?|Warum kennt der Zeichner den Ort so gut?
+q/a13|DA|Il connaît cet endroit comme sa poche.|Er kennt diesen Ort wie seine Westentasche.
+q/q14|DF|Où est-ce qu'ils montent ?|Wohin gehen sie mit dem Zeichner?
+q/a14|DA|Ils montent un escalier.|Sie gehen eine Treppe hinauf.
+q/q15|DF|Qu'est-ce que Léa fait ?|Was macht Léa, als Julien Angst hat?
+q/a15|DA|Elle rit.|Sie lacht.
+q/q16|DF|Qui est heureux, qui est malheureux ?|Wer ist glücklich, wer unglücklich?
+q/a16|DA|Julien est malheureux, Léa est heureuse.|Julien ist unglücklich, Léa ist glücklich.
+vf/v01|VF|Le professeur organise le voyage aujourd'hui.|
+vf/v02|VF|Lyon est une ville mystérieuse.|
+vf/v03|VF|Dans la traboule, il y a beaucoup de lumière.|
+vf/v04|VF|Léa a peur.|
+vf/v05|VF|La grille est ouverte.|
+vf/v06|VF|Le dessinateur connaît bien l'endroit.|
+vf/v07|VF|Un homme prend le bras de Julien.|
+vf/v08|VF|À la fin, Julien trouve que c'est génial.|
+voc/v01|VOC|mystérieux / mystérieuse|geheimnisvoll; seltsam
+voc/v02|VOC|la lumière|das Licht
+voc/v03|VOC|un tunnel|ein Tunnel
+voc/v04|VOC|un souterrain|ein unterirdischer Gang
+voc/v05|VOC|une traboule|Verbindungsgang in der Altstadt von Lyon
+voc/v06|VOC|un couloir|ein Gang; ein Flur
+voc/v07|VOC|un escalier|eine Treppe
+voc/v08|VOC|passer|vorbeigehen; vorübergehen
+voc/v09|VOC|prêt / prête|fertig; bereit
+voc/v10|VOC|dernier / dernière|letzter; letzte; letztes
+voc/v11|VOC|organiser qc|etw. organisieren
+voc/v12|VOC|une information|eine Information
+voc/v13|VOC|hier|gestern
+voc/v14|VOC|une visite|ein Besuch; eine Besichtigung
+voc/v15|VOC|fermer qc|etw. schließen
+voc/v16|VOC|casse-gueule|gefährlich; unfallträchtig (ugs.)
+voc/v17|VOC|le passé|die Vergangenheit
+voc/v18|VOC|utiliser qc|etw. benutzen
+voc/v19|VOC|un dictionnaire|ein Wörterbuch
+voc/v20|VOC|souvent|oft
+voc/v21|VOC|chatter avec qn|mit jdm. chatten
+voc/v22|VOC|une discussion|eine Diskussion; ein Gespräch
+voc/v23|VOC|une sortie|ein Ausgang; ein Ausflug
+voc/v24|VOC|voir qc|etw. sehen
+voc/v25|VOC|la peur|die Angst
+voc/v26|VOC|faire peur à qn|jdm. Angst machen
+voc/v27|VOC|avoir peur de qn/qc|Angst haben vor jdm./etw.
+voc/v28|VOC|un vampire|ein Vampir
+voc/v29|VOC|sombre|dunkel
+voc/v30|VOC|presque|fast; beinahe
+voc/v31|VOC|un dragon|ein Drache
+voc/v32|VOC|contre|gegen
+voc/v33|VOC|des idées noires|düstere Gedanken
+voc/v34|VOC|une grille|eine Gittertür; ein Drahtzaun
+voc/v35|VOC|fermé / fermée|geschlossen; verschlossen
+voc/v36|VOC|un moment|ein Moment
+voc/v37|VOC|à ce moment-là|in diesem Augenblick
+voc/v38|VOC|le bras|der Arm
+voc/v39|VOC|heureux / heureuse|glücklich
+voc/v40|VOC|malheureux / malheureuse|unglücklich
+voc/v41|VOC|curieux / curieuse|neugierig; merkwürdig
+voc/v42|VOC|courageux / courageuse|mutig
+voc/v43|VOC|dangereux / dangereuse|gefährlich
+voc/v44|VOC|aux cheveux longs|mit langen Haaren
+voc/v45|VOC|ouvrir qc|etw. öffnen
+voc/v46|VOC|seul / seule|allein
+voc/v47|VOC|quelqu'un|jemand
+voc/v48|VOC|un dessinateur / une dessinatrice|ein Zeichner / eine Zeichnerin
+voc/v49|VOC|un dessin|eine Zeichnung
+voc/v50|VOC|prochain / prochaine|nächster / nächste / nächstes
+voc/v51|VOC|devoir faire qc|etw. tun müssen
+voc/v52|VOC|une page|eine Seite
+voc/v53|VOC|en avoir marre|die Nase voll haben (ugs.)
+voc/v54|VOC|respecter qn/qc|jdn./etw. respektieren
+voc/v55|VOC|une poche|eine Tasche; eine Hosentasche
+voc/v56|VOC|appeler qn|jdn. anrufen; jdn. rufen
+voc/v57|VOC|monter|hinaufgehen; einsteigen
+voc/v58|VOC|ouvert / ouverte|offen; geöffnet
+voc/v59|VOC|une porte|eine Tür
+voc/v60|VOC|la chance|das Glück, die Chance
+voc/v61|VOC|expliquer qc à qn|jdm. etw. erklären
+voc/v62|VOC|Qu'est-ce que tu en penses ?|Was hältst du davon?
+voc/v63|VOC|que|dass
+voc/v64|VOC|trouver que|finden, dass
+voc/v65|VOC|penser que|denken, dass
+voc/v66|VOC|d'abord|zuerst
+voc/v67|VOC|puis|dann
+voc/v68|VOC|tout à coup|plötzlich
+voc/v69|VOC|alors|nun, dann
+voc/v70|VOC|après|danach
+voc/v71|VOC|enfin|schließlich
+hoeren/h01|H|ils passent|-ent ist stumm
+hoeren/h02|H|il est|s und t stumm
+hoeren/h03|H|ils arrivent|Bindung: ils_arrivent
+hoeren/h04|H|vous êtes|Bindung: vous_êtes
+hoeren/h05|H|un homme|Bindung: un_homme
+hoeren/h06|H|c'est|nur »ßä«
+hoeren/h07|H|très peur|s stumm
+hoeren/h08|H|il n'y a pas de lumière|ne kaum hörbar, pas zählt
+hoeren/h09|H|il y a|wie ein Wort: »ilja«
+hoeren/h10|H|on y va|Bindung: on_y va
+hoeren/h11|H|il passe / ils passent|klingen gleich
+hoeren/h12|H|fermé / fermée|klingen gleich
+hoeren/h13|H|dangereux / dangereuse|klingen verschieden

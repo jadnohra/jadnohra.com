@@ -1,0 +1,1640 @@
+[
+ {
+  "file": "lyon/s01",
+  "kind": "Satz",
+  "fr": "Julien et sa classe font une sortie à Lyon.",
+  "de": "Julien und seine Klasse machen einen Ausflug nach Lyon."
+ },
+ {
+  "file": "lyon/s02",
+  "kind": "Satz",
+  "fr": "Hier, le professeur a organisé un voyage.",
+  "de": "Gestern hat der Lehrer eine Reise organisiert."
+ },
+ {
+  "file": "lyon/s03",
+  "kind": "Satz",
+  "fr": "Le guide dit : « Lyon est une ville mystérieuse.",
+  "de": "Der Führer sagt: „Lyon ist eine geheimnisvolle Stadt."
+ },
+ {
+  "file": "lyon/s04",
+  "kind": "Satz",
+  "fr": "Il y a des tunnels souterrains et des traboules. »",
+  "de": "Es gibt unterirdische Tunnel und Traboules.“"
+ },
+ {
+  "file": "lyon/s05",
+  "kind": "Satz",
+  "fr": "D'abord, ils passent d'une rue à l'autre par une traboule.",
+  "de": "Zuerst gehen sie durch eine Traboule von einer Straße zur anderen."
+ },
+ {
+  "file": "lyon/s06",
+  "kind": "Satz",
+  "fr": "Il fait sombre, il n'y a pas de lumière.",
+  "de": "Es ist dunkel, es gibt kein Licht."
+ },
+ {
+  "file": "lyon/s07",
+  "kind": "Satz",
+  "fr": "Julien a peur, mais Léa est courageuse.",
+  "de": "Julien hat Angst, aber Léa ist mutig."
+ },
+ {
+  "file": "lyon/s08",
+  "kind": "Satz",
+  "fr": "Elle dit : « C'est casse-gueule, mais c'est intéressant ! »",
+  "de": "Sie sagt: „Das ist gefährlich, aber es ist interessant!“"
+ },
+ {
+  "file": "lyon/s09",
+  "kind": "Satz",
+  "fr": "Puis ils arrivent devant une grille.",
+  "de": "Dann kommen sie vor einem Gitter an."
+ },
+ {
+  "file": "lyon/s10",
+  "kind": "Satz",
+  "fr": "La grille est fermée.",
+  "de": "Das Gitter ist verschlossen."
+ },
+ {
+  "file": "lyon/s11",
+  "kind": "Satz",
+  "fr": "Julien pense qu'elle est dangereuse.",
+  "de": "Julien denkt, dass es gefährlich ist."
+ },
+ {
+  "file": "lyon/s12",
+  "kind": "Satz",
+  "fr": "Tout à coup, un homme aux cheveux longs ouvre la grille.",
+  "de": "Plötzlich öffnet ein Mann mit langen Haaren das Gitter."
+ },
+ {
+  "file": "lyon/s13",
+  "kind": "Satz",
+  "fr": "Il n'est pas seul.",
+  "de": "Er ist nicht allein."
+ },
+ {
+  "file": "lyon/s14",
+  "kind": "Satz",
+  "fr": "Il est dessinateur et il connaît cet endroit comme sa poche.",
+  "de": "Er ist Zeichner und kennt diesen Ort wie seine Westentasche."
+ },
+ {
+  "file": "lyon/s15",
+  "kind": "Satz",
+  "fr": "Il dit : « Vous êtes prêts ? On y va ! »",
+  "de": "Er sagt: „Seid ihr bereit? Los geht's!“"
+ },
+ {
+  "file": "lyon/s16",
+  "kind": "Satz",
+  "fr": "Ils montent un escalier.",
+  "de": "Sie gehen eine Treppe hinauf."
+ },
+ {
+  "file": "lyon/s17",
+  "kind": "Satz",
+  "fr": "À ce moment-là, une main prend le bras de Julien.",
+  "de": "In diesem Augenblick packt eine Hand Juliens Arm."
+ },
+ {
+  "file": "lyon/s18",
+  "kind": "Satz",
+  "fr": "Julien a très peur !",
+  "de": "Julien hat große Angst!"
+ },
+ {
+  "file": "lyon/s19",
+  "kind": "Satz",
+  "fr": "Mais c'est Léa.",
+  "de": "Aber es ist Léa."
+ },
+ {
+  "file": "lyon/s20",
+  "kind": "Satz",
+  "fr": "Elle rit.",
+  "de": "Sie lacht."
+ },
+ {
+  "file": "lyon/s21",
+  "kind": "Satz",
+  "fr": "Julien est malheureux, mais Léa est heureuse.",
+  "de": "Julien ist unglücklich, aber Léa ist glücklich."
+ },
+ {
+  "file": "lyon/s22",
+  "kind": "Satz",
+  "fr": "Enfin, ils voient la lumière.",
+  "de": "Schließlich sehen sie das Licht."
+ },
+ {
+  "file": "lyon/s23",
+  "kind": "Satz",
+  "fr": "Le dessinateur demande : « Qu'est-ce que tu en penses, Julien ? »",
+  "de": "Der Zeichner fragt: „Was hältst du davon, Julien?“"
+ },
+ {
+  "file": "lyon/s24",
+  "kind": "Satz",
+  "fr": "Julien répond : « Je trouve que c'est génial ! »",
+  "de": "Julien antwortet: „Ich finde, dass es genial ist!“"
+ },
+ {
+  "file": "lyon/w/julien",
+  "kind": "Wort",
+  "fr": "julien",
+  "de": "Julien (Name)"
+ },
+ {
+  "file": "lyon/w/et",
+  "kind": "Wort",
+  "fr": "et",
+  "de": "und"
+ },
+ {
+  "file": "lyon/w/sa",
+  "kind": "Wort",
+  "fr": "sa",
+  "de": "sein/ihr (bei weiblichen Wörtern)"
+ },
+ {
+  "file": "lyon/w/classe",
+  "kind": "Wort",
+  "fr": "classe",
+  "de": "die Klasse"
+ },
+ {
+  "file": "lyon/w/font",
+  "kind": "Wort",
+  "fr": "font",
+  "de": "(sie) machen"
+ },
+ {
+  "file": "lyon/w/une",
+  "kind": "Wort",
+  "fr": "une",
+  "de": "eine"
+ },
+ {
+  "file": "lyon/w/sortie",
+  "kind": "Wort",
+  "fr": "sortie",
+  "de": "ein Ausgang; ein Ausflug"
+ },
+ {
+  "file": "lyon/w/a-g",
+  "kind": "Wort",
+  "fr": "à",
+  "de": "in, nach, an, zu"
+ },
+ {
+  "file": "lyon/w/lyon",
+  "kind": "Wort",
+  "fr": "lyon",
+  "de": "Lyon (Stadt in Frankreich)"
+ },
+ {
+  "file": "lyon/w/hier",
+  "kind": "Wort",
+  "fr": "hier",
+  "de": "gestern"
+ },
+ {
+  "file": "lyon/w/le",
+  "kind": "Wort",
+  "fr": "le",
+  "de": "der/das (männlich)"
+ },
+ {
+  "file": "lyon/w/professeur",
+  "kind": "Wort",
+  "fr": "professeur",
+  "de": "der Lehrer / die Lehrerin"
+ },
+ {
+  "file": "lyon/w/a",
+  "kind": "Wort",
+  "fr": "a",
+  "de": "hat"
+ },
+ {
+  "file": "lyon/w/organise-a",
+  "kind": "Wort",
+  "fr": "organisé",
+  "de": "organisiert"
+ },
+ {
+  "file": "lyon/w/un",
+  "kind": "Wort",
+  "fr": "un",
+  "de": "ein"
+ },
+ {
+  "file": "lyon/w/voyage",
+  "kind": "Wort",
+  "fr": "voyage",
+  "de": "eine Reise"
+ },
+ {
+  "file": "lyon/w/guide",
+  "kind": "Wort",
+  "fr": "guide",
+  "de": "der Führer, der Reiseleiter"
+ },
+ {
+  "file": "lyon/w/dit",
+  "kind": "Wort",
+  "fr": "dit",
+  "de": "sagt"
+ },
+ {
+  "file": "lyon/w/est",
+  "kind": "Wort",
+  "fr": "est",
+  "de": "ist"
+ },
+ {
+  "file": "lyon/w/ville",
+  "kind": "Wort",
+  "fr": "ville",
+  "de": "die Stadt"
+ },
+ {
+  "file": "lyon/w/myste-arieuse",
+  "kind": "Wort",
+  "fr": "mystérieuse",
+  "de": "geheimnisvoll"
+ },
+ {
+  "file": "lyon/w/il",
+  "kind": "Wort",
+  "fr": "il",
+  "de": "er; es"
+ },
+ {
+  "file": "lyon/w/y",
+  "kind": "Wort",
+  "fr": "y",
+  "de": "dort(hin)"
+ },
+ {
+  "file": "lyon/w/des",
+  "kind": "Wort",
+  "fr": "des",
+  "de": "(Mehrzahl von un/une, oft nicht übersetzt)"
+ },
+ {
+  "file": "lyon/w/tunnels",
+  "kind": "Wort",
+  "fr": "tunnels",
+  "de": "Tunnel (Mehrzahl)"
+ },
+ {
+  "file": "lyon/w/souterrains",
+  "kind": "Wort",
+  "fr": "souterrains",
+  "de": "unterirdisch"
+ },
+ {
+  "file": "lyon/w/traboules",
+  "kind": "Wort",
+  "fr": "traboules",
+  "de": "Traboules (Durchgänge in der Altstadt von Lyon)"
+ },
+ {
+  "file": "lyon/w/d_abord",
+  "kind": "Wort",
+  "fr": "d'abord",
+  "de": "zuerst"
+ },
+ {
+  "file": "lyon/w/ils",
+  "kind": "Wort",
+  "fr": "ils",
+  "de": "sie (Mehrzahl)"
+ },
+ {
+  "file": "lyon/w/passent",
+  "kind": "Wort",
+  "fr": "passent",
+  "de": "(sie) gehen vorbei / gehen durch"
+ },
+ {
+  "file": "lyon/w/d_une",
+  "kind": "Wort",
+  "fr": "d'une",
+  "de": "von einer"
+ },
+ {
+  "file": "lyon/w/rue",
+  "kind": "Wort",
+  "fr": "rue",
+  "de": "die Straße"
+ },
+ {
+  "file": "lyon/w/l_autre",
+  "kind": "Wort",
+  "fr": "l'autre",
+  "de": "die/den andere(n)"
+ },
+ {
+  "file": "lyon/w/par",
+  "kind": "Wort",
+  "fr": "par",
+  "de": "durch; über"
+ },
+ {
+  "file": "lyon/w/traboule",
+  "kind": "Wort",
+  "fr": "traboule",
+  "de": "eine Traboule (Durchgang in Lyon)"
+ },
+ {
+  "file": "lyon/w/fait",
+  "kind": "Wort",
+  "fr": "fait",
+  "de": "macht (hier: es ist)"
+ },
+ {
+  "file": "lyon/w/sombre",
+  "kind": "Wort",
+  "fr": "sombre",
+  "de": "dunkel"
+ },
+ {
+  "file": "lyon/w/n_y",
+  "kind": "Wort",
+  "fr": "n'y",
+  "de": "(Teil von »il n'y a pas«: es gibt nicht)"
+ },
+ {
+  "file": "lyon/w/pas",
+  "kind": "Wort",
+  "fr": "pas",
+  "de": "nicht (Teil von ne … pas)"
+ },
+ {
+  "file": "lyon/w/de",
+  "kind": "Wort",
+  "fr": "de",
+  "de": "von; (nach Verneinung: kein)"
+ },
+ {
+  "file": "lyon/w/lumie-gre",
+  "kind": "Wort",
+  "fr": "lumière",
+  "de": "das Licht"
+ },
+ {
+  "file": "lyon/w/peur",
+  "kind": "Wort",
+  "fr": "peur",
+  "de": "die Angst"
+ },
+ {
+  "file": "lyon/w/mais",
+  "kind": "Wort",
+  "fr": "mais",
+  "de": "aber"
+ },
+ {
+  "file": "lyon/w/le-aa",
+  "kind": "Wort",
+  "fr": "léa",
+  "de": "Léa (Name)"
+ },
+ {
+  "file": "lyon/w/courageuse",
+  "kind": "Wort",
+  "fr": "courageuse",
+  "de": "mutig (weiblich)"
+ },
+ {
+  "file": "lyon/w/elle",
+  "kind": "Wort",
+  "fr": "elle",
+  "de": "sie (eine Person); es (bei weiblichen Wörtern)"
+ },
+ {
+  "file": "lyon/w/c_est",
+  "kind": "Wort",
+  "fr": "c'est",
+  "de": "das ist; es ist"
+ },
+ {
+  "file": "lyon/w/casse-gueule",
+  "kind": "Wort",
+  "fr": "casse-gueule",
+  "de": "gefährlich, unfallträchtig (umgangssprachlich)"
+ },
+ {
+  "file": "lyon/w/inte-aressant",
+  "kind": "Wort",
+  "fr": "intéressant",
+  "de": "interessant"
+ },
+ {
+  "file": "lyon/w/puis",
+  "kind": "Wort",
+  "fr": "puis",
+  "de": "dann"
+ },
+ {
+  "file": "lyon/w/arrivent",
+  "kind": "Wort",
+  "fr": "arrivent",
+  "de": "(sie) kommen an"
+ },
+ {
+  "file": "lyon/w/devant",
+  "kind": "Wort",
+  "fr": "devant",
+  "de": "vor (Ort)"
+ },
+ {
+  "file": "lyon/w/grille",
+  "kind": "Wort",
+  "fr": "grille",
+  "de": "ein Gitter, eine Gittertür"
+ },
+ {
+  "file": "lyon/w/la",
+  "kind": "Wort",
+  "fr": "la",
+  "de": "die/das (weiblich)"
+ },
+ {
+  "file": "lyon/w/ferme-ae",
+  "kind": "Wort",
+  "fr": "fermée",
+  "de": "geschlossen, verschlossen"
+ },
+ {
+  "file": "lyon/w/pense",
+  "kind": "Wort",
+  "fr": "pense",
+  "de": "denkt"
+ },
+ {
+  "file": "lyon/w/qu_elle",
+  "kind": "Wort",
+  "fr": "qu'elle",
+  "de": "dass sie (dass es)"
+ },
+ {
+  "file": "lyon/w/dangereuse",
+  "kind": "Wort",
+  "fr": "dangereuse",
+  "de": "gefährlich (weiblich)"
+ },
+ {
+  "file": "lyon/w/tout",
+  "kind": "Wort",
+  "fr": "tout",
+  "de": "ganz, alles (hier: Teil von »tout à coup«)"
+ },
+ {
+  "file": "lyon/w/coup",
+  "kind": "Wort",
+  "fr": "coup",
+  "de": "Schlag (hier: Teil von »tout à coup«)"
+ },
+ {
+  "file": "lyon/w/homme",
+  "kind": "Wort",
+  "fr": "homme",
+  "de": "Mann; Mensch"
+ },
+ {
+  "file": "lyon/w/aux",
+  "kind": "Wort",
+  "fr": "aux",
+  "de": "mit (hier); an den / zu den"
+ },
+ {
+  "file": "lyon/w/cheveux",
+  "kind": "Wort",
+  "fr": "cheveux",
+  "de": "die Haare"
+ },
+ {
+  "file": "lyon/w/longs",
+  "kind": "Wort",
+  "fr": "longs",
+  "de": "lang (Mehrzahl)"
+ },
+ {
+  "file": "lyon/w/ouvre",
+  "kind": "Wort",
+  "fr": "ouvre",
+  "de": "öffnet"
+ },
+ {
+  "file": "lyon/w/n_est",
+  "kind": "Wort",
+  "fr": "n'est",
+  "de": "ist nicht (Teil von ne … pas)"
+ },
+ {
+  "file": "lyon/w/seul",
+  "kind": "Wort",
+  "fr": "seul",
+  "de": "allein"
+ },
+ {
+  "file": "lyon/w/dessinateur",
+  "kind": "Wort",
+  "fr": "dessinateur",
+  "de": "Zeichner"
+ },
+ {
+  "file": "lyon/w/connai-ct",
+  "kind": "Wort",
+  "fr": "connaît",
+  "de": "kennt"
+ },
+ {
+  "file": "lyon/w/cet",
+  "kind": "Wort",
+  "fr": "cet",
+  "de": "diesen / dieses"
+ },
+ {
+  "file": "lyon/w/endroit",
+  "kind": "Wort",
+  "fr": "endroit",
+  "de": "ein Ort, eine Stelle"
+ },
+ {
+  "file": "lyon/w/comme",
+  "kind": "Wort",
+  "fr": "comme",
+  "de": "wie"
+ },
+ {
+  "file": "lyon/w/poche",
+  "kind": "Wort",
+  "fr": "poche",
+  "de": "die Tasche, Hosentasche"
+ },
+ {
+  "file": "lyon/w/vous",
+  "kind": "Wort",
+  "fr": "vous",
+  "de": "ihr; Sie"
+ },
+ {
+  "file": "lyon/w/e-ctes",
+  "kind": "Wort",
+  "fr": "êtes",
+  "de": "(ihr) seid"
+ },
+ {
+  "file": "lyon/w/pre-cts",
+  "kind": "Wort",
+  "fr": "prêts",
+  "de": "bereit, fertig (Mehrzahl)"
+ },
+ {
+  "file": "lyon/w/on",
+  "kind": "Wort",
+  "fr": "on",
+  "de": "man; wir (umgangssprachlich)"
+ },
+ {
+  "file": "lyon/w/va",
+  "kind": "Wort",
+  "fr": "va",
+  "de": "geht"
+ },
+ {
+  "file": "lyon/w/montent",
+  "kind": "Wort",
+  "fr": "montent",
+  "de": "(sie) gehen hinauf, steigen"
+ },
+ {
+  "file": "lyon/w/escalier",
+  "kind": "Wort",
+  "fr": "escalier",
+  "de": "eine Treppe"
+ },
+ {
+  "file": "lyon/w/ce",
+  "kind": "Wort",
+  "fr": "ce",
+  "de": "dieser, dieses"
+ },
+ {
+  "file": "lyon/w/moment-la-g",
+  "kind": "Wort",
+  "fr": "moment-là",
+  "de": "Augenblick dort (Teil von »à ce moment-là«)"
+ },
+ {
+  "file": "lyon/w/main",
+  "kind": "Wort",
+  "fr": "main",
+  "de": "die Hand"
+ },
+ {
+  "file": "lyon/w/prend",
+  "kind": "Wort",
+  "fr": "prend",
+  "de": "nimmt, packt"
+ },
+ {
+  "file": "lyon/w/bras",
+  "kind": "Wort",
+  "fr": "bras",
+  "de": "der Arm"
+ },
+ {
+  "file": "lyon/w/tre-gs",
+  "kind": "Wort",
+  "fr": "très",
+  "de": "sehr"
+ },
+ {
+  "file": "lyon/w/rit",
+  "kind": "Wort",
+  "fr": "rit",
+  "de": "lacht"
+ },
+ {
+  "file": "lyon/w/malheureux",
+  "kind": "Wort",
+  "fr": "malheureux",
+  "de": "unglücklich"
+ },
+ {
+  "file": "lyon/w/heureuse",
+  "kind": "Wort",
+  "fr": "heureuse",
+  "de": "glücklich (weiblich)"
+ },
+ {
+  "file": "lyon/w/enfin",
+  "kind": "Wort",
+  "fr": "enfin",
+  "de": "schließlich, endlich"
+ },
+ {
+  "file": "lyon/w/voient",
+  "kind": "Wort",
+  "fr": "voient",
+  "de": "(sie) sehen"
+ },
+ {
+  "file": "lyon/w/demande",
+  "kind": "Wort",
+  "fr": "demande",
+  "de": "fragt"
+ },
+ {
+  "file": "lyon/w/qu_est-ce",
+  "kind": "Wort",
+  "fr": "qu'est-ce",
+  "de": "was (Teil von »Qu'est-ce que«)"
+ },
+ {
+  "file": "lyon/w/que",
+  "kind": "Wort",
+  "fr": "que",
+  "de": "dass; was"
+ },
+ {
+  "file": "lyon/w/tu",
+  "kind": "Wort",
+  "fr": "tu",
+  "de": "du"
+ },
+ {
+  "file": "lyon/w/en",
+  "kind": "Wort",
+  "fr": "en",
+  "de": "davon"
+ },
+ {
+  "file": "lyon/w/penses",
+  "kind": "Wort",
+  "fr": "penses",
+  "de": "(du) denkst"
+ },
+ {
+  "file": "lyon/w/re-apond",
+  "kind": "Wort",
+  "fr": "répond",
+  "de": "antwortet"
+ },
+ {
+  "file": "lyon/w/je",
+  "kind": "Wort",
+  "fr": "je",
+  "de": "ich"
+ },
+ {
+  "file": "lyon/w/trouve",
+  "kind": "Wort",
+  "fr": "trouve",
+  "de": "finde"
+ },
+ {
+  "file": "lyon/w/ge-anial",
+  "kind": "Wort",
+  "fr": "génial",
+  "de": "genial, super"
+ },
+ {
+  "file": "lyon/ph/sortie",
+  "kind": "Ausdruck",
+  "fr": "faire une sortie",
+  "de": "einen Ausflug machen"
+ },
+ {
+  "file": "lyon/ph/ilya",
+  "kind": "Ausdruck",
+  "fr": "il y a",
+  "de": "es gibt"
+ },
+ {
+  "file": "lyon/ph/passer",
+  "kind": "Ausdruck",
+  "fr": "passer d'une rue à l'autre",
+  "de": "von einer Straße zur anderen gehen"
+ },
+ {
+  "file": "lyon/ph/sombre",
+  "kind": "Ausdruck",
+  "fr": "il fait sombre",
+  "de": "es ist dunkel"
+ },
+ {
+  "file": "lyon/ph/pasde",
+  "kind": "Ausdruck",
+  "fr": "il n'y a pas de …",
+  "de": "es gibt kein …"
+ },
+ {
+  "file": "lyon/ph/peur",
+  "kind": "Ausdruck",
+  "fr": "avoir peur",
+  "de": "Angst haben"
+ },
+ {
+  "file": "lyon/ph/trespeur",
+  "kind": "Ausdruck",
+  "fr": "avoir très peur",
+  "de": "große Angst haben"
+ },
+ {
+  "file": "lyon/ph/pensque",
+  "kind": "Ausdruck",
+  "fr": "penser que …",
+  "de": "denken, dass …"
+ },
+ {
+  "file": "lyon/ph/coup",
+  "kind": "Ausdruck",
+  "fr": "tout à coup",
+  "de": "plötzlich"
+ },
+ {
+  "file": "lyon/ph/cheveux",
+  "kind": "Ausdruck",
+  "fr": "aux cheveux longs",
+  "de": "mit langen Haaren"
+ },
+ {
+  "file": "lyon/ph/nepas",
+  "kind": "Ausdruck",
+  "fr": "ne … pas",
+  "de": "nicht"
+ },
+ {
+  "file": "lyon/ph/poche",
+  "kind": "Ausdruck",
+  "fr": "connaître comme sa poche",
+  "de": "kennen wie seine Westentasche"
+ },
+ {
+  "file": "lyon/ph/onyva",
+  "kind": "Ausdruck",
+  "fr": "On y va !",
+  "de": "Los geht's!"
+ },
+ {
+  "file": "lyon/ph/moment",
+  "kind": "Ausdruck",
+  "fr": "à ce moment-là",
+  "de": "in diesem Augenblick"
+ },
+ {
+  "file": "lyon/ph/dejulien",
+  "kind": "Ausdruck",
+  "fr": "le bras de Julien",
+  "de": "Juliens Arm"
+ },
+ {
+  "file": "lyon/ph/penses",
+  "kind": "Ausdruck",
+  "fr": "Qu'est-ce que tu en penses ?",
+  "de": "Was hältst du davon?"
+ },
+ {
+  "file": "lyon/ph/trouve",
+  "kind": "Ausdruck",
+  "fr": "Je trouve que …",
+  "de": "Ich finde, dass …"
+ },
+ {
+  "file": "lyon/q/q01",
+  "kind": "Hörfrage (Frage)",
+  "fr": "Où vont Julien et sa classe ?",
+  "de": "Wohin fahren Julien und seine Klasse?"
+ },
+ {
+  "file": "lyon/q/a01",
+  "kind": "Hörfrage (Antwort)",
+  "fr": "Ils font une sortie à Lyon.",
+  "de": "Sie machen einen Ausflug nach Lyon."
+ },
+ {
+  "file": "lyon/q/q02",
+  "kind": "Hörfrage (Frage)",
+  "fr": "Qui a peur ? Qui est courageux ?",
+  "de": "Wer hat Angst, wer ist mutig?"
+ },
+ {
+  "file": "lyon/q/a02",
+  "kind": "Hörfrage (Antwort)",
+  "fr": "Julien a peur, Léa est courageuse.",
+  "de": "Julien hat Angst, Léa ist mutig."
+ },
+ {
+  "file": "lyon/q/q03",
+  "kind": "Hörfrage (Frage)",
+  "fr": "Qui ouvre la grille ?",
+  "de": "Wer öffnet das Gitter?"
+ },
+ {
+  "file": "lyon/q/a03",
+  "kind": "Hörfrage (Antwort)",
+  "fr": "Un homme aux cheveux longs. C'est un dessinateur.",
+  "de": "Ein Mann mit langen Haaren. Er ist Zeichner."
+ },
+ {
+  "file": "lyon/q/q04",
+  "kind": "Hörfrage (Frage)",
+  "fr": "Qui prend le bras de Julien ?",
+  "de": "Wer packt Juliens Arm?"
+ },
+ {
+  "file": "lyon/q/a04",
+  "kind": "Hörfrage (Antwort)",
+  "fr": "C'est Léa.",
+  "de": "Es ist Léa."
+ },
+ {
+  "file": "lyon/q/q05",
+  "kind": "Hörfrage (Frage)",
+  "fr": "Qu'est-ce que Julien pense de la sortie ?",
+  "de": "Wie findet Julien den Ausflug am Ende?"
+ },
+ {
+  "file": "lyon/q/a05",
+  "kind": "Hörfrage (Antwort)",
+  "fr": "Il trouve que c'est génial.",
+  "de": "Er findet, dass es genial ist."
+ },
+ {
+  "file": "lyon/q/q06",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Quand est-ce que le professeur a organisé le voyage ?",
+  "de": "Wann hat der Lehrer die Reise organisiert?"
+ },
+ {
+  "file": "lyon/q/a06",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Hier.",
+  "de": "Gestern."
+ },
+ {
+  "file": "lyon/q/q07",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Qu'est-ce qu'il y a à Lyon ?",
+  "de": "Was gibt es in Lyon?"
+ },
+ {
+  "file": "lyon/q/a07",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Il y a des tunnels souterrains et des traboules.",
+  "de": "Es gibt unterirdische Tunnel und Traboules."
+ },
+ {
+  "file": "lyon/q/q08",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Pourquoi est-ce qu'il fait sombre ?",
+  "de": "Warum ist es dunkel?"
+ },
+ {
+  "file": "lyon/q/a08",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Parce qu'il n'y a pas de lumière.",
+  "de": "Weil es kein Licht gibt."
+ },
+ {
+  "file": "lyon/q/q09",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Qu'est-ce que Léa dit de la traboule ?",
+  "de": "Was sagt Léa über die Traboule?"
+ },
+ {
+  "file": "lyon/q/a09",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "C'est casse-gueule, mais c'est intéressant.",
+  "de": "Das ist gefährlich, aber es ist interessant."
+ },
+ {
+  "file": "lyon/q/q10",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Comment est la grille ?",
+  "de": "Wie ist das Gitter?"
+ },
+ {
+  "file": "lyon/q/a10",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Elle est fermée.",
+  "de": "Es ist verschlossen."
+ },
+ {
+  "file": "lyon/q/q11",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Qu'est-ce que Julien pense de la grille ?",
+  "de": "Was denkt Julien über das Gitter?"
+ },
+ {
+  "file": "lyon/q/a11",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Il pense qu'elle est dangereuse.",
+  "de": "Er denkt, dass es gefährlich ist."
+ },
+ {
+  "file": "lyon/q/q12",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Est-ce que l'homme est seul ?",
+  "de": "Ist der Mann allein?"
+ },
+ {
+  "file": "lyon/q/a12",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Non, il n'est pas seul.",
+  "de": "Nein, er ist nicht allein."
+ },
+ {
+  "file": "lyon/q/q13",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Comment est-ce que le dessinateur connaît l'endroit ?",
+  "de": "Warum kennt der Zeichner den Ort so gut?"
+ },
+ {
+  "file": "lyon/q/a13",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Il connaît cet endroit comme sa poche.",
+  "de": "Er kennt diesen Ort wie seine Westentasche."
+ },
+ {
+  "file": "lyon/q/q14",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Où est-ce qu'ils montent ?",
+  "de": "Wohin gehen sie mit dem Zeichner?"
+ },
+ {
+  "file": "lyon/q/a14",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Ils montent un escalier.",
+  "de": "Sie gehen eine Treppe hinauf."
+ },
+ {
+  "file": "lyon/q/q15",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Qu'est-ce que Léa fait ?",
+  "de": "Was macht Léa, als Julien Angst hat?"
+ },
+ {
+  "file": "lyon/q/a15",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Elle rit.",
+  "de": "Sie lacht."
+ },
+ {
+  "file": "lyon/q/q16",
+  "kind": "Detailfrage (Frage)",
+  "fr": "Qui est heureux, qui est malheureux ?",
+  "de": "Wer ist glücklich, wer unglücklich?"
+ },
+ {
+  "file": "lyon/q/a16",
+  "kind": "Detailfrage (Antwort)",
+  "fr": "Julien est malheureux, Léa est heureuse.",
+  "de": "Julien ist unglücklich, Léa ist glücklich."
+ },
+ {
+  "file": "lyon/vf/v01",
+  "kind": "Vrai ou faux",
+  "fr": "Le professeur organise le voyage aujourd'hui.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v02",
+  "kind": "Vrai ou faux",
+  "fr": "Lyon est une ville mystérieuse.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v03",
+  "kind": "Vrai ou faux",
+  "fr": "Dans la traboule, il y a beaucoup de lumière.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v04",
+  "kind": "Vrai ou faux",
+  "fr": "Léa a peur.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v05",
+  "kind": "Vrai ou faux",
+  "fr": "La grille est ouverte.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v06",
+  "kind": "Vrai ou faux",
+  "fr": "Le dessinateur connaît bien l'endroit.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v07",
+  "kind": "Vrai ou faux",
+  "fr": "Un homme prend le bras de Julien.",
+  "de": ""
+ },
+ {
+  "file": "lyon/vf/v08",
+  "kind": "Vrai ou faux",
+  "fr": "À la fin, Julien trouve que c'est génial.",
+  "de": ""
+ },
+ {
+  "file": "lyon/voc/v01",
+  "kind": "Vokabel (Buch)",
+  "fr": "mystérieux / mystérieuse",
+  "de": "geheimnisvoll; seltsam"
+ },
+ {
+  "file": "lyon/voc/v02",
+  "kind": "Vokabel (Buch)",
+  "fr": "la lumière",
+  "de": "das Licht"
+ },
+ {
+  "file": "lyon/voc/v03",
+  "kind": "Vokabel (Buch)",
+  "fr": "un tunnel",
+  "de": "ein Tunnel"
+ },
+ {
+  "file": "lyon/voc/v04",
+  "kind": "Vokabel (Buch)",
+  "fr": "un souterrain",
+  "de": "ein unterirdischer Gang"
+ },
+ {
+  "file": "lyon/voc/v05",
+  "kind": "Vokabel (Buch)",
+  "fr": "une traboule",
+  "de": "Verbindungsgang in der Altstadt von Lyon"
+ },
+ {
+  "file": "lyon/voc/v06",
+  "kind": "Vokabel (Buch)",
+  "fr": "un couloir",
+  "de": "ein Gang; ein Flur"
+ },
+ {
+  "file": "lyon/voc/v07",
+  "kind": "Vokabel (Buch)",
+  "fr": "un escalier",
+  "de": "eine Treppe"
+ },
+ {
+  "file": "lyon/voc/v08",
+  "kind": "Vokabel (Buch)",
+  "fr": "passer",
+  "de": "vorbeigehen; vorübergehen"
+ },
+ {
+  "file": "lyon/voc/v09",
+  "kind": "Vokabel (Buch)",
+  "fr": "prêt / prête",
+  "de": "fertig; bereit"
+ },
+ {
+  "file": "lyon/voc/v10",
+  "kind": "Vokabel (Buch)",
+  "fr": "dernier / dernière",
+  "de": "letzter; letzte; letztes"
+ },
+ {
+  "file": "lyon/voc/v11",
+  "kind": "Vokabel (Buch)",
+  "fr": "organiser qc",
+  "de": "etw. organisieren"
+ },
+ {
+  "file": "lyon/voc/v12",
+  "kind": "Vokabel (Buch)",
+  "fr": "une information",
+  "de": "eine Information"
+ },
+ {
+  "file": "lyon/voc/v13",
+  "kind": "Vokabel (Buch)",
+  "fr": "hier",
+  "de": "gestern"
+ },
+ {
+  "file": "lyon/voc/v14",
+  "kind": "Vokabel (Buch)",
+  "fr": "une visite",
+  "de": "ein Besuch; eine Besichtigung"
+ },
+ {
+  "file": "lyon/voc/v15",
+  "kind": "Vokabel (Buch)",
+  "fr": "fermer qc",
+  "de": "etw. schließen"
+ },
+ {
+  "file": "lyon/voc/v16",
+  "kind": "Vokabel (Buch)",
+  "fr": "casse-gueule",
+  "de": "gefährlich; unfallträchtig (ugs.)"
+ },
+ {
+  "file": "lyon/voc/v17",
+  "kind": "Vokabel (Buch)",
+  "fr": "le passé",
+  "de": "die Vergangenheit"
+ },
+ {
+  "file": "lyon/voc/v18",
+  "kind": "Vokabel (Buch)",
+  "fr": "utiliser qc",
+  "de": "etw. benutzen"
+ },
+ {
+  "file": "lyon/voc/v19",
+  "kind": "Vokabel (Buch)",
+  "fr": "un dictionnaire",
+  "de": "ein Wörterbuch"
+ },
+ {
+  "file": "lyon/voc/v20",
+  "kind": "Vokabel (Buch)",
+  "fr": "souvent",
+  "de": "oft"
+ },
+ {
+  "file": "lyon/voc/v21",
+  "kind": "Vokabel (Buch)",
+  "fr": "chatter avec qn",
+  "de": "mit jdm. chatten"
+ },
+ {
+  "file": "lyon/voc/v22",
+  "kind": "Vokabel (Buch)",
+  "fr": "une discussion",
+  "de": "eine Diskussion; ein Gespräch"
+ },
+ {
+  "file": "lyon/voc/v23",
+  "kind": "Vokabel (Buch)",
+  "fr": "une sortie",
+  "de": "ein Ausgang; ein Ausflug"
+ },
+ {
+  "file": "lyon/voc/v24",
+  "kind": "Vokabel (Buch)",
+  "fr": "voir qc",
+  "de": "etw. sehen"
+ },
+ {
+  "file": "lyon/voc/v25",
+  "kind": "Vokabel (Buch)",
+  "fr": "la peur",
+  "de": "die Angst"
+ },
+ {
+  "file": "lyon/voc/v26",
+  "kind": "Vokabel (Buch)",
+  "fr": "faire peur à qn",
+  "de": "jdm. Angst machen"
+ },
+ {
+  "file": "lyon/voc/v27",
+  "kind": "Vokabel (Buch)",
+  "fr": "avoir peur de qn/qc",
+  "de": "Angst haben vor jdm./etw."
+ },
+ {
+  "file": "lyon/voc/v28",
+  "kind": "Vokabel (Buch)",
+  "fr": "un vampire",
+  "de": "ein Vampir"
+ },
+ {
+  "file": "lyon/voc/v29",
+  "kind": "Vokabel (Buch)",
+  "fr": "sombre",
+  "de": "dunkel"
+ },
+ {
+  "file": "lyon/voc/v30",
+  "kind": "Vokabel (Buch)",
+  "fr": "presque",
+  "de": "fast; beinahe"
+ },
+ {
+  "file": "lyon/voc/v31",
+  "kind": "Vokabel (Buch)",
+  "fr": "un dragon",
+  "de": "ein Drache"
+ },
+ {
+  "file": "lyon/voc/v32",
+  "kind": "Vokabel (Buch)",
+  "fr": "contre",
+  "de": "gegen"
+ },
+ {
+  "file": "lyon/voc/v33",
+  "kind": "Vokabel (Buch)",
+  "fr": "des idées noires",
+  "de": "düstere Gedanken"
+ },
+ {
+  "file": "lyon/voc/v34",
+  "kind": "Vokabel (Buch)",
+  "fr": "une grille",
+  "de": "eine Gittertür; ein Drahtzaun"
+ },
+ {
+  "file": "lyon/voc/v35",
+  "kind": "Vokabel (Buch)",
+  "fr": "fermé / fermée",
+  "de": "geschlossen; verschlossen"
+ },
+ {
+  "file": "lyon/voc/v36",
+  "kind": "Vokabel (Buch)",
+  "fr": "un moment",
+  "de": "ein Moment"
+ },
+ {
+  "file": "lyon/voc/v37",
+  "kind": "Vokabel (Buch)",
+  "fr": "à ce moment-là",
+  "de": "in diesem Augenblick"
+ },
+ {
+  "file": "lyon/voc/v38",
+  "kind": "Vokabel (Buch)",
+  "fr": "le bras",
+  "de": "der Arm"
+ },
+ {
+  "file": "lyon/voc/v39",
+  "kind": "Vokabel (Buch)",
+  "fr": "heureux / heureuse",
+  "de": "glücklich"
+ },
+ {
+  "file": "lyon/voc/v40",
+  "kind": "Vokabel (Buch)",
+  "fr": "malheureux / malheureuse",
+  "de": "unglücklich"
+ },
+ {
+  "file": "lyon/voc/v41",
+  "kind": "Vokabel (Buch)",
+  "fr": "curieux / curieuse",
+  "de": "neugierig; merkwürdig"
+ },
+ {
+  "file": "lyon/voc/v42",
+  "kind": "Vokabel (Buch)",
+  "fr": "courageux / courageuse",
+  "de": "mutig"
+ },
+ {
+  "file": "lyon/voc/v43",
+  "kind": "Vokabel (Buch)",
+  "fr": "dangereux / dangereuse",
+  "de": "gefährlich"
+ },
+ {
+  "file": "lyon/voc/v44",
+  "kind": "Vokabel (Buch)",
+  "fr": "aux cheveux longs",
+  "de": "mit langen Haaren"
+ },
+ {
+  "file": "lyon/voc/v45",
+  "kind": "Vokabel (Buch)",
+  "fr": "ouvrir qc",
+  "de": "etw. öffnen"
+ },
+ {
+  "file": "lyon/voc/v46",
+  "kind": "Vokabel (Buch)",
+  "fr": "seul / seule",
+  "de": "allein"
+ },
+ {
+  "file": "lyon/voc/v47",
+  "kind": "Vokabel (Buch)",
+  "fr": "quelqu'un",
+  "de": "jemand"
+ },
+ {
+  "file": "lyon/voc/v48",
+  "kind": "Vokabel (Buch)",
+  "fr": "un dessinateur / une dessinatrice",
+  "de": "ein Zeichner / eine Zeichnerin"
+ },
+ {
+  "file": "lyon/voc/v49",
+  "kind": "Vokabel (Buch)",
+  "fr": "un dessin",
+  "de": "eine Zeichnung"
+ },
+ {
+  "file": "lyon/voc/v50",
+  "kind": "Vokabel (Buch)",
+  "fr": "prochain / prochaine",
+  "de": "nächster / nächste / nächstes"
+ },
+ {
+  "file": "lyon/voc/v51",
+  "kind": "Vokabel (Buch)",
+  "fr": "devoir faire qc",
+  "de": "etw. tun müssen"
+ },
+ {
+  "file": "lyon/voc/v52",
+  "kind": "Vokabel (Buch)",
+  "fr": "une page",
+  "de": "eine Seite"
+ },
+ {
+  "file": "lyon/voc/v53",
+  "kind": "Vokabel (Buch)",
+  "fr": "en avoir marre",
+  "de": "die Nase voll haben (ugs.)"
+ },
+ {
+  "file": "lyon/voc/v54",
+  "kind": "Vokabel (Buch)",
+  "fr": "respecter qn/qc",
+  "de": "jdn./etw. respektieren"
+ },
+ {
+  "file": "lyon/voc/v55",
+  "kind": "Vokabel (Buch)",
+  "fr": "une poche",
+  "de": "eine Tasche; eine Hosentasche"
+ },
+ {
+  "file": "lyon/voc/v56",
+  "kind": "Vokabel (Buch)",
+  "fr": "appeler qn",
+  "de": "jdn. anrufen; jdn. rufen"
+ },
+ {
+  "file": "lyon/voc/v57",
+  "kind": "Vokabel (Buch)",
+  "fr": "monter",
+  "de": "hinaufgehen; einsteigen"
+ },
+ {
+  "file": "lyon/voc/v58",
+  "kind": "Vokabel (Buch)",
+  "fr": "ouvert / ouverte",
+  "de": "offen; geöffnet"
+ },
+ {
+  "file": "lyon/voc/v59",
+  "kind": "Vokabel (Buch)",
+  "fr": "une porte",
+  "de": "eine Tür"
+ },
+ {
+  "file": "lyon/voc/v60",
+  "kind": "Vokabel (Buch)",
+  "fr": "la chance",
+  "de": "das Glück, die Chance"
+ },
+ {
+  "file": "lyon/voc/v61",
+  "kind": "Vokabel (Buch)",
+  "fr": "expliquer qc à qn",
+  "de": "jdm. etw. erklären"
+ },
+ {
+  "file": "lyon/voc/v62",
+  "kind": "Vokabel (Buch)",
+  "fr": "Qu'est-ce que tu en penses ?",
+  "de": "Was hältst du davon?"
+ },
+ {
+  "file": "lyon/voc/v63",
+  "kind": "Vokabel (Buch)",
+  "fr": "que",
+  "de": "dass"
+ },
+ {
+  "file": "lyon/voc/v64",
+  "kind": "Vokabel (Buch)",
+  "fr": "trouver que",
+  "de": "finden, dass"
+ },
+ {
+  "file": "lyon/voc/v65",
+  "kind": "Vokabel (Buch)",
+  "fr": "penser que",
+  "de": "denken, dass"
+ },
+ {
+  "file": "lyon/voc/v66",
+  "kind": "Vokabel (Buch)",
+  "fr": "d'abord",
+  "de": "zuerst"
+ },
+ {
+  "file": "lyon/voc/v67",
+  "kind": "Vokabel (Buch)",
+  "fr": "puis",
+  "de": "dann"
+ },
+ {
+  "file": "lyon/voc/v68",
+  "kind": "Vokabel (Buch)",
+  "fr": "tout à coup",
+  "de": "plötzlich"
+ },
+ {
+  "file": "lyon/voc/v69",
+  "kind": "Vokabel (Buch)",
+  "fr": "alors",
+  "de": "nun, dann"
+ },
+ {
+  "file": "lyon/voc/v70",
+  "kind": "Vokabel (Buch)",
+  "fr": "après",
+  "de": "danach"
+ },
+ {
+  "file": "lyon/voc/v71",
+  "kind": "Vokabel (Buch)",
+  "fr": "enfin",
+  "de": "schließlich"
+ },
+ {
+  "file": "lyon/hoeren/h01",
+  "kind": "Hören: was man nicht hört",
+  "fr": "ils passent",
+  "de": "-ent ist stumm"
+ },
+ {
+  "file": "lyon/hoeren/h02",
+  "kind": "Hören: was man nicht hört",
+  "fr": "il est",
+  "de": "s und t stumm"
+ },
+ {
+  "file": "lyon/hoeren/h03",
+  "kind": "Hören: was man nicht hört",
+  "fr": "ils arrivent",
+  "de": "Bindung: ils_arrivent"
+ },
+ {
+  "file": "lyon/hoeren/h04",
+  "kind": "Hören: was man nicht hört",
+  "fr": "vous êtes",
+  "de": "Bindung: vous_êtes"
+ },
+ {
+  "file": "lyon/hoeren/h05",
+  "kind": "Hören: was man nicht hört",
+  "fr": "un homme",
+  "de": "Bindung: un_homme"
+ },
+ {
+  "file": "lyon/hoeren/h06",
+  "kind": "Hören: was man nicht hört",
+  "fr": "c'est",
+  "de": "nur »ßä«"
+ },
+ {
+  "file": "lyon/hoeren/h07",
+  "kind": "Hören: was man nicht hört",
+  "fr": "très peur",
+  "de": "s stumm"
+ },
+ {
+  "file": "lyon/hoeren/h08",
+  "kind": "Hören: was man nicht hört",
+  "fr": "il n'y a pas de lumière",
+  "de": "ne kaum hörbar, pas zählt"
+ },
+ {
+  "file": "lyon/hoeren/h09",
+  "kind": "Hören: was man nicht hört",
+  "fr": "il y a",
+  "de": "wie ein Wort: »ilja«"
+ },
+ {
+  "file": "lyon/hoeren/h10",
+  "kind": "Hören: was man nicht hört",
+  "fr": "on y va",
+  "de": "Bindung: on_y va"
+ },
+ {
+  "file": "lyon/hoeren/h11",
+  "kind": "Hören: was man nicht hört",
+  "fr": "il passe / ils passent",
+  "de": "klingen gleich"
+ },
+ {
+  "file": "lyon/hoeren/h12",
+  "kind": "Hören: was man nicht hört",
+  "fr": "fermé / fermée",
+  "de": "klingen gleich"
+ },
+ {
+  "file": "lyon/hoeren/h13",
+  "kind": "Hören: was man nicht hört",
+  "fr": "dangereux / dangereuse",
+  "de": "klingen verschieden"
+ },
+ {
+  "file": "lyon/title",
+  "kind": "Text",
+  "fr": "Une sortie à Lyon",
+  "de": "Ein Ausflug nach Lyon"
+ },
+ {
+  "file": "lyon/p1",
+  "kind": "Text",
+  "fr": "Julien et sa classe font une sortie à Lyon. Hier, le professeur a organisé un voyage. Le guide dit : « Lyon est une ville mystérieuse. Il y a des tunnels souterrains et des traboules. »",
+  "de": "Absatz 1"
+ },
+ {
+  "file": "lyon/p2",
+  "kind": "Text",
+  "fr": "D'abord, ils passent d'une rue à l'autre par une traboule. Il fait sombre, il n'y a pas de lumière. Julien a peur, mais Léa est courageuse. Elle dit : « C'est casse-gueule, mais c'est intéressant ! »",
+  "de": "Absatz 2"
+ },
+ {
+  "file": "lyon/p3",
+  "kind": "Text",
+  "fr": "Puis ils arrivent devant une grille. La grille est fermée. Julien pense qu'elle est dangereuse. Tout à coup, un homme aux cheveux longs ouvre la grille. Il n'est pas seul. Il est dessinateur et il connaît cet endroit comme sa poche. Il dit : « Vous êtes prêts ? On y va ! »",
+  "de": "Absatz 3"
+ },
+ {
+  "file": "lyon/p4",
+  "kind": "Text",
+  "fr": "Ils montent un escalier. À ce moment-là, une main prend le bras de Julien. Julien a très peur ! Mais c'est Léa. Elle rit. Julien est malheureux, mais Léa est heureuse.",
+  "de": "Absatz 4"
+ },
+ {
+  "file": "lyon/p5",
+  "kind": "Text",
+  "fr": "Enfin, ils voient la lumière. Le dessinateur demande : « Qu'est-ce que tu en penses, Julien ? » Julien répond : « Je trouve que c'est génial ! »",
+  "de": "Absatz 5"
+ },
+ {
+  "file": "lyon/all",
+  "kind": "Text",
+  "de": "Der ganze Text",
+  "fr": "Une sortie à Lyon. Julien et sa classe font une sortie à Lyon. Hier, le professeur a organisé un voyage. Le guide dit : « Lyon est une ville mystérieuse. Il y a des tunnels souterrains et des traboules. » D'abord, ils passent d'une rue à l'autre par une traboule. Il fait sombre, il n'y a pas de lumière. Julien a peur, mais Léa est courageuse. Elle dit : « C'est casse-gueule, mais c'est intéressant ! » Puis ils arrivent devant une grille. La grille est fermée. Julien pense qu'elle est dangereuse. Tout à coup, un homme aux cheveux longs ouvre la grille. Il n'est pas seul. Il est dessinateur et il connaît cet endroit comme sa poche. Il dit : « Vous êtes prêts ? On y va ! » Ils montent un escalier. À ce moment-là, une main prend le bras de Julien. Julien a très peur ! Mais c'est Léa. Elle rit. Julien est malheureux, mais Léa est heureuse. Enfin, ils voient la lumière. Le dessinateur demande : « Qu'est-ce que tu en penses, Julien ? » Julien répond : « Je trouve que c'est génial ! »"
+ }
+]
