@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Deploy a new version of the workbook.
+#   ./update.sh ~/Downloads/terme-site.zip     (zip containing terme-site/public/index.html)
+#   ./update.sh path/to/index.html
+# Progress in KV is untouched; it is keyed by page titles.
+set -euo pipefail
+cd "$(dirname "$0")"
+SRC="${1:-$HOME/Downloads/terme-site.zip}"
+OUT=public/tutor/2026-mathe-terme/index.html
+TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
+case "$SRC" in
+  *.zip) unzip -q "$SRC" -d "$TMP"; HTML=$(find "$TMP" -path '*/public/index.html' -not -path '*__MACOSX*' | head -1);;
+  *)     HTML="$SRC";;
+esac
+[ -f "${HTML:-}" ] || { echo "No public/index.html found in $SRC"; exit 1; }
+# The page calls /api/state by default; point it at this subpath and keep it out of search engines.
+python3 -I - "$HTML" "$OUT" <<'PY'
+import sys
+s = open(sys.argv[1], encoding="utf-8").read()
+n = s.count("'/api/state'")
+s = s.replace("'/api/state'", "'/tutor/2026-mathe-terme/api/state'")
+s = s.replace("placeholder=\"/api/state\"", "placeholder=\"/tutor/2026-mathe-terme/api/state\"")
+if '<meta name="robots"' not in s:
+    s = s.replace("<head>", '<head><meta name="robots" content="noindex, nofollow">', 1)
+# No code needed: connect to the cloud automatically as learner "default".
+auto = "let cloud = readLS(CKEY) || {user: 'default', code: 'open', url: ''};"
+if "let cloud = readLS(CKEY);" in s:
+    s = s.replace("let cloud = readLS(CKEY);", auto, 1)
+else:
+    print("warning: could not enable auto-connect; cloud sync must be connected by hand")
+if n == 0: sys.exit("warning: '/api/state' not found in page; check the API URL")
+open(sys.argv[2], "w", encoding="utf-8").write(s)
+print(f"patched {n} API URL(s)")
+PY
+wrangler deploy
+echo "Live: https://jadnohra.com/tutor/2026-mathe-terme/"

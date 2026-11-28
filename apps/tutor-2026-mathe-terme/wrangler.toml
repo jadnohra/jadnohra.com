@@ -1,0 +1,19 @@
+name = "tutor-2026-mathe-terme"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = false
+
+# Only this path on jadnohra.com goes to this Worker; the rest of the site stays on Pages.
+routes = [
+  { pattern = "jadnohra.com/tutor/2026-mathe-terme*", zone_name = "jadnohra.com" }
+]
+
+# The workbook page: public/tutor/2026-mathe-terme/index.html
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Saved progress (stars, notes, answers) per learner.
+[[kv_namespaces]]
+binding = "STATE"
+id = "bffcdc0586534d50bab9c6e2c24fa403"
