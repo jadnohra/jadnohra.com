@@ -834,6 +834,7 @@ window.addEventListener('hashchange', fromHash);
 applyAll();
 status(cloud ? 'busy' : 'local');
 if (/^#s\d+$/.test(location.hash)) fromHash(); else show(st.pos && st.pos.i ? st.pos.i : 0, true);
+if (!/^#s\d+$/.test(location.hash)) { setView('liste'); openKarte(); }
 if (cloud) sync();
 }
 </script>

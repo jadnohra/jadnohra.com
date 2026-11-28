@@ -30,6 +30,12 @@ if "let cloud = readLS(CKEY);" in s:
     s = s.replace("let cloud = readLS(CKEY);", auto, 1)
 else:
     print("warning: could not enable auto-connect; cloud sync must be connected by hand")
+# Always start on the Karte in list view (unless the URL points at a page, like #s5).
+start = "if (cloud) sync();\n}\n</script>"
+if start in s:
+    s = s.replace(start, "if (!/^#s\\d+$/.test(location.hash)) { setView('liste'); openKarte(); }\n" + start, 1)
+else:
+    print("warning: could not set the Karte list as the start page")
 if n == 0: sys.exit("warning: '/api/state' not found in page; check the API URL")
 open(sys.argv[2], "w", encoding="utf-8").write(s)
 print(f"patched {n} API URL(s)")
