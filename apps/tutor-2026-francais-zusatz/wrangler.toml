@@ -1,0 +1,19 @@
+name = "tutor-2026-francais-zusatz"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = false
+
+# Only these paths on jadnohra.com go to this Worker (covers -test); the rest stays on Pages.
+routes = [
+  { pattern = "jadnohra.com/tutor/2026-francais-zusatz*", zone_name = "jadnohra.com" }
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/tutor/2026-francais-zusatz*/audio/*", "/tutor/2026-francais-zusatz*/api/*"]
+
+# Progress, shared namespace with the Lyon workbooks; keys start with zusatz: / zusatz-test:
+[[kv_namespaces]]
+binding = "STATE"
+id = "8aa1cd49f787462e86c9664a29dd0b27"

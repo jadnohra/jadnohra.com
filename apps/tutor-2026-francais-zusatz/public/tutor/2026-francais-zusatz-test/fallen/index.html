@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEST · Fallen für Deutsche</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;700&family=Lexend:wght@700&family=Literata:ital,opsz,wght@0,7..72,500;1,7..72,500&display=swap" rel="stylesheet">
+<style>/* VOICE everyday learning, calm and encouraging, for a 10-year-old working through it with her dad
+   IDEA a German Mathe-Heft turned into flip pages: Karopapier, red margin line, blue ink, red and orange pen
+   PICTURE the costumes of 1 written large on the cover; on every page the rule itself, large, is the picture
+   COLOUR white squared paper, blue-black ink, pen red for minus and mistakes, ink blue for hidden ones, orange for what moves
+   TYPE Lexend 700 headings + Atkinson Hyperlegible body, Caveat for pen labels
+   LAYOUT one move per page in a single column; thin top bar with contents and counter, big back/next buttons at the bottom */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1520);--grid:light-dark(#e1e9f3,#19222f);--ink:light-dark(#18212e,#e4eaf3);--mute:light-dark(#566274,#9aa7b8);--red:light-dark(#cf1f2c,#ff7373);--blue:light-dark(#1a56c9,#82b3ff);--orange:light-dark(#bf5800,#ffb35c);--card:light-dark(#fffffff2,#121a27f2);--line:light-dark(#cbd6e4,#2a3648);--okbg:light-dark(#edf3ff,#14223a);--nobg:light-dark(#fff0f0,#2b1619);--yel:light-dark(#fff7d6,#2b2614)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;padding-bottom:90px}
+math{font-size:1.22em}
+.f math,.sf math,.grid math,.rule math,.turn math,.fix math{math-style:normal}
+math.big{font-size:clamp(1.5rem,4.4vw,3.2rem)}
+math.big2{font-size:clamp(1.5rem,3.6vw,2.4rem)}
+.cr{color:var(--red)}.cb{color:var(--blue)}.co{color:var(--orange)}
+button{font:700 16px Lexend,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--blue);color:var(--blue)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.35;cursor:default}
+.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:8px max(4vw,16px)}
+.top #mbtn{padding:6px 14px;font-size:15px}
+#pt{flex:1;font:700 15px Lexend,sans-serif;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cnt{font-variant-numeric:tabular-nums;color:var(--mute);font-size:15px;white-space:nowrap}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:3px}
+#bar{height:3px;background:var(--red);width:0;transition:width .25s}
+#menu{position:fixed;z-index:20;top:56px;left:max(4vw,16px);width:min(420px,calc(100vw - 32px));max-height:calc(100svh - 80px);overflow:auto;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 0;box-shadow:0 10px 30px #0003}
+#menu[hidden]{display:none}
+#menu a{display:block;padding:7px 18px;color:var(--ink);text-decoration:none;font-size:15px}
+#menu a:hover{background:var(--okbg)}
+.mpart{font:700 13px Lexend,sans-serif;color:var(--red);padding:12px 18px 4px}
+main{max-width:980px;margin:0 auto;padding:20px max(4vw,16px)}
+.slide{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3.5vw,44px);padding-left:clamp(30px,5.5vw,64px);position:relative;min-height:calc(100svh - 170px)}
+.slide.on{display:block}
+.slide::before{content:"";position:absolute;left:clamp(14px,2.6vw,30px);top:0;bottom:0;width:2px;background:var(--red);opacity:.55}
+.kick{font:700 22px/1 Caveat,cursive;color:var(--red)}
+h1{font:700 clamp(36px,6vw,56px)/1.05 Lexend,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+h2{font:700 clamp(26px,4vw,40px)/1.1 Lexend,sans-serif;letter-spacing:-.02em;margin:6px 0 18px;text-wrap:balance}
+h2.pt{font-size:clamp(34px,6vw,52px);margin-top:10px}
+h4{font:700 17px/1.3 Lexend,sans-serif;margin:0 0 8px}
+.lead{font-size:19px;max-width:62ch}
+.lbl{display:block;font:700 30px/1 Caveat,cursive;margin-bottom:6px}
+.aha{background:var(--yel);border-radius:12px;padding:16px 20px;margin-bottom:24px}
+.aha .lbl{color:var(--orange)}
+.aha>div{max-width:68ch}
+.rule{margin-top:14px;padding:14px 0 4px;text-align:center;overflow-x:auto}
+.ex{margin:24px 0}
+.row{padding:11px 0;border-bottom:1px dashed var(--line)}
+.ch{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.eq{color:var(--mute);font-size:1.2em}
+.nt{color:var(--mute);font-size:15px;margin-top:4px}
+.oops{background:var(--nobg);border-radius:12px;padding:16px 20px;margin:26px 0}
+.oops .lbl{color:var(--red)}
+.osub{color:var(--mute);font-size:15px}
+.nope h4{margin-top:10px}
+.nope .row:last-child{border-bottom:0}
+.bad .neq{color:var(--red);font-weight:700;font-size:1.4em}
+.tst{font-size:15px;margin-top:4px}
+.fix{font-size:15px;margin-top:4px;color:var(--blue)}
+.steps{overflow-x:auto}
+.st{display:grid;grid-template-columns:auto max-content minmax(11em,1fr);gap:10px 14px;align-items:center}
+.sl{color:var(--mute);font-size:1.3em;text-align:right}
+.sf{padding:4px 0}
+.sn{color:var(--mute);font-size:15px}
+.blk{margin:22px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse}
+.tab{width:100%}
+.tab th,.tab td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:middle}
+.tab th{font:700 15px Lexend,sans-serif}
+.grid th,.grid td{border:2px solid var(--line);padding:12px 18px;text-align:center}
+.grid th{background:var(--okbg)}
+.grid td{min-width:5.5em;background:var(--card)}
+.grid .cx{color:var(--mute)}
+.turn{border:2px dashed var(--blue);border-radius:12px;padding:16px 20px;margin-top:26px}
+.turn .lbl{color:var(--blue)}
+.turn ol{margin:0;padding-left:24px}
+.turn li{margin:12px 0}
+.turn .q{display:inline-block;margin-right:12px}
+.blank{display:inline-block;width:min(220px,55%);border-bottom:2px dotted var(--mute);height:1.4em;vertical-align:bottom}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--blue);font-weight:700;min-height:44px;display:flex;align-items:center}
+.hero{border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,32px);text-align:center;margin:22px 0;background:var(--bg)}
+.row1{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 14px}
+.heq{font-size:clamp(1.4rem,4vw,2.6rem);color:var(--mute)}
+.hero .cap{display:block;margin-top:12px;font:700 24px/1.2 Caveat,cursive;color:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;margin-bottom:18px}
+.parts{columns:2 260px;padding-left:26px;margin:8px 0}
+.parts li{margin:4px 0;break-inside:avoid}
+.parts a{color:var(--blue);text-decoration:none}
+.parts a:hover{text-decoration:underline}
+.partslide{background:var(--okbg)}
+.go{font:700 22px Caveat,cursive;color:var(--mute);margin-top:22px}
+.bottom{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;justify-content:space-between;gap:12px;padding:12px max(4vw,16px);background:linear-gradient(transparent,var(--bg) 35%)}
+.bottom button{flex:0 1 200px;font-size:17px;padding:12px 18px}
+#next{background:var(--blue);color:#fff;border-color:var(--blue)}
+#next:disabled{background:var(--card);color:var(--ink)}
+@media(max-width:600px){body{font-size:16px}.st{grid-template-columns:auto max-content}.sn{grid-column:2;margin-top:-6px;max-width:80vw}table{font-size:14px}.tab th,.tab td{padding:8px 6px}.grid th,.grid td{padding:8px 10px}.slide{min-height:0}}
+@media(prefers-reduced-motion:reduce){#bar{transition:none}}
+@media print{.top,.bottom,#menu{display:none}body{background:#fff;padding:0}.slide{display:block;break-after:page;border:0;min-height:0}details>*{display:block}}
+.badge{display:inline-block;font:700 13px/1 Lexend,sans-serif;padding:5px 10px;border-radius:999px;margin-left:8px;vertical-align:middle;letter-spacing:0}
+.badge.g{background:var(--okbg);color:var(--blue)}
+.badge.s{background:var(--yel);color:var(--orange);border:1px solid var(--orange)}
+.badge.i{background:var(--nobg);color:var(--red)}
+.mvw{overflow-x:auto;margin:14px 0 4px}
+.mv{position:relative;display:grid;justify-items:center;width:max-content;min-width:100%;padding:6px 16px}
+.mv.hasarc{padding-top:96px}
+.mv.one{padding-bottom:10px}
+.mvr math{font-size:2em;math-style:normal}
+.mvr mo{margin-inline:.1em}
+.mvr [data-k]{margin-inline:.16em}
+.mvg{height:104px;width:100%;position:relative}
+.mvx{position:absolute;left:6px;top:50%;transform:translateY(-50%);background:var(--nobg);color:var(--red);font:700 14px Lexend,sans-serif;padding:4px 10px;border-radius:999px;border:1px solid var(--red)}
+.mvs{position:absolute;left:4px;top:50%;transform:translateY(-50%) rotate(90deg);font-size:28px;color:var(--mute)}
+.mv.bad .mvs{color:var(--red);font-weight:700}
+.mv.bad .mvb{color:var(--red)}
+.mvsvg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.mvr,.mvg{position:relative}
+.mvl{font:700 14px "Atkinson Hyperlegible",sans-serif;paint-order:stroke;stroke:var(--card);stroke-width:5px}
+.mvc{color:var(--mute);font-size:15px;text-align:center;margin-bottom:12px}
+.show{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:20px 0}
+.stack{border:2px solid var(--orange);border-radius:12px;padding:14px 18px;margin:20px 0}
+.stack ol{margin:6px 0;padding-left:22px}
+.stack p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.it{font:700 16px Lexend,sans-serif;margin-bottom:6px}
+.sf2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin:20px 0}
+.slow,.fast{border-radius:12px;padding:14px 18px}
+.slow{background:var(--bg);border:1px solid var(--line)}
+.fast{background:var(--yel)}
+.w{background:var(--card);border-radius:10px;padding:12px 16px;margin:12px 0}
+.wt{font:700 13px Lexend,sans-serif;color:var(--red)}
+.w p{margin:8px 0;max-width:70ch}
+.inst{border-left:4px solid var(--blue);background:var(--okbg);border-radius:8px;padding:10px 14px;margin:12px 0}
+.inst .it{color:var(--blue)}
+.inst .row:last-child{border-bottom:0}
+@media(max-width:760px){.sf2{grid-template-columns:minmax(0,1fr)}.mvr math{font-size:1.5em}}
+
+.mref{display:inline-flex;align-items:center;gap:4px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px 3px 4px;margin:3px 4px 3px 0;font-size:15px;background:var(--card)}
+.mref:hover{border-color:var(--blue)}
+.mref .badge{margin-left:0}
+.moves{margin:8px 0 14px}
+.mvhead{font:700 16px Lexend,sans-serif;margin-top:18px}
+.why{background:var(--okbg);border-radius:10px;padding:12px 16px;margin:14px 0}
+.achtung{background:var(--nobg);border-left:4px solid var(--red);border-radius:8px;padding:12px 16px;margin:14px 0}
+.stepno{font:700 15px Lexend,sans-serif;color:var(--orange);margin-top:10px}
+.chainmini{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;font-size:14px}
+.chainmini .cf{opacity:.45}
+.chainmini .cf.done{opacity:.75}
+.chainmini .cf.cur{opacity:1;background:var(--yel);border-radius:6px;padding:2px 6px}
+.task{text-align:center;padding:16px;overflow-x:auto}
+.plan li{margin:6px 0}
+.trap{border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0;background:var(--card)}
+.tq{font-size:1.2em;margin-bottom:10px}
+.eqq{color:var(--mute);font:700 20px Lexend,sans-serif}
+.opts{display:grid;gap:8px}
+.opt{display:flex;flex-wrap:wrap;align-items:center;gap:10px;text-align:left;border-radius:12px;font:400 16px "Atkinson Hyperlegible",sans-serif;padding:10px 14px}
+.ol{font:700 15px Lexend,sans-serif;color:var(--mute)}
+.oexp{display:none;flex-basis:100%;font-size:15px}
+.opt.shown .oexp{display:block}
+.opt.shown[data-ok="1"]{border-color:var(--blue);background:var(--okbg)}
+.opt.shown[data-ok="0"]{opacity:.8}
+.opt.picked[data-ok="0"]{border-color:var(--red);background:var(--nobg);opacity:1}
+.tok{color:var(--blue);font-weight:700}.tfa{color:var(--red);font-weight:700}.tno{color:var(--red);font-weight:700}
+.merk{margin-top:12px;font-size:16px}
+
+.mv.m2 .mvr math{font-size:1.5em}
+.mv.m3 .mvr math{font-size:1.2em}
+.mv.noarr .mvg{height:44px}
+.mv.noarr .mvg::after{content:"=";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);font-size:26px;color:var(--mute)}
+@media(max-width:760px){.mv.m2 .mvr math{font-size:1.2em}.mv.m3 .mvr math{font-size:1em}}
+.trap math,.opt math{math-style:normal;font-size:1.3em}
+.mv.m4 .mvr math{font-size:1em}
+@media(max-width:760px){.mv.m4 .mvr math{font-size:.9em}}
+
+.mvn{fill:#fff;font:700 13px Lexend,sans-serif}
+.leg{list-style:none;padding:0;margin:4px auto 12px;max-width:620px;display:grid;gap:6px}
+.leg li{display:flex;gap:10px;align-items:center;font-size:16px}
+.nb{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font:700 13px Lexend,sans-serif}
+.nb-go{background:var(--blue)}.nb-mv{background:var(--orange)}.nb-mi,.nb-bad{background:var(--red)}
+.mvq{font:700 16px Lexend,sans-serif}
+.mvx{display:none}
+.nb-miss{background:var(--mute)}
+
+/* ---------- app: Karte, tools, notes, cloud ---------- */
+body.noscroll{overflow:hidden}
+.top #kbtn,.top .cstat{padding:6px 14px;font-size:15px}
+.cstat{white-space:nowrap}
+.cstat[data-s=ok]{border-color:var(--blue);color:var(--blue)}
+.cstat[data-s=err]{border-color:var(--red);color:var(--red)}
+.slide{position:relative}
+.tools{position:absolute;top:14px;right:16px;display:flex;gap:8px;z-index:2}
+.tools button{min-height:40px;padding:6px 12px;font-size:16px}
+.tstar{font-size:20px!important;line-height:1}
+.tstar[aria-pressed=true]{color:#d99a00;border-color:#d99a00}
+.tnote.has{border-color:var(--orange);color:var(--orange)}
+.slide>.kick{padding-right:180px}
+.note{margin-top:26px;background:var(--yel);border-radius:12px;padding:12px 16px}
+.note label{display:block;font:700 22px Caveat,cursive;color:var(--orange)}
+.note textarea{display:block;width:100%;margin-top:6px;font:16px/1.5 "Atkinson Hyperlegible",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
+input.blank{font:16px "Atkinson Hyperlegible",sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:2px dotted var(--mute);border-radius:0;height:auto;padding:4px 2px;width:min(240px,60%);min-height:36px}
+input.blank:focus{outline:none;border-bottom:2px solid var(--blue)}
+.covergo{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 6px}
+.bigbtn{font-size:17px;padding:12px 20px;background:var(--blue);color:#fff;border-color:var(--blue)}
+.bigbtn.alt{background:var(--card);color:var(--ink);border-color:var(--line)}
+.bigbtn:hover{color:#fff;filter:brightness(1.08)}
+.bigbtn.alt:hover{color:var(--blue)}
+.hint{color:var(--mute);font-size:15px}
+.kpanel{position:fixed;inset:0;z-index:30;background:var(--bg);display:flex;flex-direction:column}
+.kpanel[hidden]{display:none}
+.khead{display:flex;align-items:center;gap:12px;padding:10px max(4vw,16px);border-bottom:1px solid var(--line)}
+.khead h2{margin:0;font-size:26px}
+#ksearch{flex:1;font:16px "Atkinson Hyperlegible",sans-serif;padding:10px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);min-height:44px}
+#ksearch:focus{outline:none;border-color:var(--blue)}
+.kfil{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(4vw,16px);border-bottom:1px solid var(--line)}
+.fchip{font-size:14px;padding:6px 14px;min-height:36px}
+.fchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#kprog{margin-left:auto;color:var(--mute);font-size:14px}
+.kbody{overflow:auto;padding:8px max(4vw,16px) 60px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;flex:1}
+.kpart h3{font:700 20px Lexend,sans-serif;margin:22px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px 10px;color:var(--ink);text-decoration:none;min-height:132px;border-top-width:5px}
+.card:hover,.card:focus-visible{border-color:var(--blue);outline:none}
+.card.k-grund{border-top-color:var(--blue)}.card.k-schnell{border-top-color:var(--orange)}.card.k-idee{border-top-color:var(--ink)}
+.card.k-falle{border-top-color:var(--red)}.card.k-blatt{border-top-color:#7a5af5}
+.cshape{min-height:52px;display:flex;align-items:center;justify-content:center;overflow:hidden;mask-image:linear-gradient(90deg,#000 85%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.cshape math{font-size:1.25em;math-style:normal;white-space:nowrap}
+.ctitle{font:700 15px/1.25 Lexend,sans-serif}
+.cmeta{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mute);margin-top:auto}
+.cmeta .ck{margin-right:auto}
+.cst,.cno,.cse{display:none}
+.starred .cst{display:inline;color:#d99a00;font-size:16px}
+.noted .cno{display:inline;color:var(--orange)}
+.seen .cse{display:inline;color:var(--blue)}
+.card.here{box-shadow:0 0 0 3px var(--yel),0 0 0 5px var(--orange)}
+.exrows{display:grid;gap:12px}
+.exrow{display:grid;grid-template-columns:minmax(210px,300px) minmax(0,1fr);gap:12px;align-items:center}
+.steps2{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.steps2>span{color:var(--mute);font-size:14px;margin-right:4px}
+.chip.step{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font:700 15px Lexend,sans-serif;position:relative}
+.chip.step:hover{border-color:var(--blue)}
+.chip.step.seen{border-color:var(--blue);color:var(--blue)}
+.chip.step.starred::after{content:"★";position:absolute;top:-6px;right:-4px;color:#d99a00;font-size:14px}
+.chip.step.noted::before{content:"✎";position:absolute;bottom:-6px;right:-4px;color:var(--orange);font-size:12px}
+.chip.step.here{background:var(--yel)}
+#kempty{color:var(--mute);margin-top:30px}
+.cdlg .cbody{max-width:560px;margin:0 auto;padding:16px;overflow:auto}
+.cdlg label{display:block;font:700 15px Lexend,sans-serif;margin:14px 0 4px}
+.cdlg input{display:block;width:100%;font:16px "Atkinson Hyperlegible",sans-serif;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-top:6px;min-height:44px}
+.cdlg input:focus{outline:none;border-color:var(--blue)}
+.crow{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+#cmsg{min-height:1.5em;color:var(--mute)}
+#cio{width:100%;font:13px monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--card);color:var(--ink)}
+@media(max-width:600px){.exrow{grid-template-columns:minmax(0,1fr)}.slide>.kick{padding-right:0;margin-top:44px}.tools{top:10px;right:10px}.khead h2{display:none}#kprog{margin-left:0;flex-basis:100%}}
+@media print{.tools,.note[hidden],#karte,#cloud{display:none}}
+@media(max-width:600px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{padding:10px;min-height:118px}.cshape math{font-size:1.05em}.ctitle{font-size:14px}}
+
+.when{border:2px solid var(--blue);background:var(--card);border-radius:12px;padding:12px 16px;margin:16px 0;max-width:78ch}
+.wl{display:block;font:700 24px/1.1 Caveat,cursive;color:var(--blue);margin-bottom:4px}
+
+.when.haspat{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px;align-items:center;max-width:none}
+.pat{background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 14px;text-align:center}
+.patl{font:700 13px Lexend,sans-serif;color:var(--mute);margin-bottom:4px}
+.patm{white-space:nowrap;overflow-x:auto;padding:4px 0}
+.patm+.patm{border-top:1px dashed var(--line)}
+math.patx{font-size:1.35em;math-style:normal}
+.parr{color:var(--mute);font-size:1.4em;margin:0 10px;vertical-align:middle}
+.shp{font-family:system-ui,"Segoe UI Symbol","Apple Symbols",sans-serif;font-size:.85em}
+.shp.s1{color:var(--blue)}.shp.s2{color:var(--orange)}.shp.s3{color:#7a5af5}.shp.s4{color:#0f8a6a}
+@media(max-width:700px){.when.haspat{grid-template-columns:minmax(0,1fr)}}
+
+.tabs{margin-top:12px;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:8px 12px}
+.pwr{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
+.pw,.pr{white-space:nowrap}
+.px{color:var(--red);font:700 18px Lexend,sans-serif;margin-left:8px}
+.pok{color:var(--blue);font:700 18px Lexend,sans-serif;margin-left:8px}
+.tabs math.patx{font-size:1.15em}
+.ppat{display:inline-block;margin-left:8px;vertical-align:middle}
+.ppat math.patx{font-size:1em}
+.cheats{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.cheat{display:block;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none}
+.cheat:hover{border-color:var(--blue)}
+.cheat .patm{text-align:center}
+.cheat math.patx{font-size:1.1em}
+.chn{font-size:14px;margin-top:6px}
+.cpat{text-align:center;border-top:1px dashed var(--line);padding-top:4px;overflow:hidden;white-space:nowrap}
+.cpat math.patx{font-size:.95em}
+.cpat .parr{font-size:1em;margin:0 4px}
+
+.unit{position:relative}
+.ubtns{position:absolute;top:4px;right:4px;z-index:3;display:flex;gap:2px}
+.ubtns button{min-height:30px;width:30px;padding:0;border:0;background:transparent;color:var(--mute);font-size:18px;line-height:1;opacity:.35;border-radius:8px}
+.ubtns .uq{font:700 16px Lexend,sans-serif}
+.unit:hover>.ubtns button,.ubtns button:focus-visible{opacity:1}
+.ustarred>.ubtns .ustar{opacity:1;color:#d99a00}
+.uqon>.ubtns .uq{opacity:1;color:#fff;background:#7a5af5}
+.ustarred{box-shadow:inset 4px 0 0 #f2b400}
+.ex .row.unit,.oops .w.unit{padding-right:70px}
+@media(hover:none){.ubtns button{opacity:.6}}
+#sbtn{padding:6px 12px;font-size:15px;color:#b07d00}
+.shint{color:var(--mute);font-size:14px;flex:1}
+.sgroup{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.sgroup h3{margin:0 0 8px;font:700 18px Lexend,sans-serif}
+.sgroup h3 a{color:var(--blue);text-decoration:none}
+.sgroup .ustarred{box-shadow:none}
+.swhole{color:#b07d00;font-weight:700}
+#sempty{color:var(--mute);margin-top:30px}
+@media(max-width:600px){.shint{display:none}}
+
+.qbox{margin:10px 0 4px;background:#f3efff;border:2px solid #7a5af5;border-radius:10px;padding:8px 12px}
+:root[data-theme=dark] .qbox{background:#221b3a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .qbox{background:#221b3a}}
+.qbox.done{border-style:dashed;opacity:.75}
+.ql{display:block;font:700 20px Caveat,cursive;color:#7a5af5}
+.qbox textarea{display:block;width:100%;margin-top:4px;font:16px/1.4 "Atkinson Hyperlegible",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;resize:vertical}
+.qd{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:15px;min-height:36px;cursor:pointer}
+.qd input{width:20px;height:20px}
+.tq{font:700 15px Lexend,sans-serif!important}
+.tq.on{background:#7a5af5;color:#fff;border-color:#7a5af5}
+#qbtn{padding:6px 12px;font-size:15px;color:#7a5af5}
+.cq{display:none;color:#fff;background:#7a5af5;border-radius:50%;width:18px;height:18px;text-align:center;font:700 12px/18px Lexend,sans-serif}
+.asked .cq{display:inline-block}
+.chip.step.asked{box-shadow:0 0 0 3px #7a5af5}
+.qitem{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.qitem:first-of-type{border-top:0;margin-top:0}
+
+.pnum{display:inline-block;font:700 14px Lexend,sans-serif;color:var(--bg);background:var(--ink);border-radius:6px;padding:3px 8px;margin-right:10px;vertical-align:middle}
+.unum{position:absolute;left:-48px;top:6px;font:700 12px Lexend,sans-serif;color:var(--mute);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 5px;font-variant-numeric:tabular-nums;z-index:2}
+.ex .row.unit>.unum,.oops .w.unit>.unum{top:12px}
+.sgroup .unum,.qitem .unum{position:static;display:inline-block;margin-bottom:4px}
+.nextlink{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:34px;padding:14px 18px;border:2px solid var(--blue);border-radius:14px;color:var(--ink);text-decoration:none;background:var(--okbg)}
+.nextlink span{color:var(--mute);font-size:14px}
+.nextlink b{font:700 17px Lexend,sans-serif;flex:1}
+.nextlink .na{color:var(--blue);font-size:22px}
+.nextlink:hover{border-color:var(--ink)}
+.kview{display:flex;gap:4px;flex:none}
+.vbtn{padding:6px 12px;font-size:15px}
+.vbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.klist{display:none}
+.listview .kcards{display:none}
+.listview .klist{display:block;max-width:820px}
+.lpart h3{font:700 18px Lexend,sans-serif;margin:20px 0 6px}
+.lrow{display:flex;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;background:var(--card);min-height:44px}
+.lrow:hover{background:var(--okbg)}
+.lnum{flex:none;width:2.4em;text-align:right;font:700 15px Lexend,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums}
+.lt{flex:1}
+.lk{font-size:13px;color:var(--mute)}
+.lrow.k-schritt .lt{padding-left:18px;color:var(--mute)}
+.lrow.here{background:var(--yel)}
+.lrow.seen .lnum{color:var(--blue)}
+@media(max-width:700px){.unum{left:-26px;font-size:10px;padding:0 3px}.khead h2{display:none}.kview .vbtn{padding:6px 8px}}
+@media(max-width:600px){.lk{display:none}}
+
+.top button{white-space:nowrap}
+@media(max-width:600px){.top{gap:6px;padding-inline:10px}#pt{display:none}.top button{padding:6px 10px!important}.kl{display:none}.cw{display:none}#cnt{margin-left:auto;font-size:14px}}
+
+.ubtns .ud{font:700 16px Lexend,sans-serif}
+.udone>.ubtns .ud{opacity:1;color:#fff;background:#0f8a6a}
+.udone{box-shadow:inset -4px 0 0 #0f8a6a}
+.ustarred.udone{box-shadow:inset 4px 0 0 #f2b400,inset -4px 0 0 #0f8a6a}
+.tdone{font:700 15px Lexend,sans-serif!important}
+.tdone.on{background:#0f8a6a;color:#fff;border-color:#0f8a6a}
+.slide.pdone>.kick .pnum{background:#0f8a6a}
+.cdn{display:none;color:#fff;background:#0f8a6a;border-radius:50%;width:18px;height:18px;text-align:center;font:700 12px/18px Lexend,sans-serif}
+.isdone .cdn{display:inline-block}
+.card.isdone{border-color:#0f8a6a}
+.lrow.isdone .lt::after{content:" ✓";color:#0f8a6a;font-weight:700}
+.chip.step.isdone{background:#0f8a6a;color:#fff;border-color:#0f8a6a}
+.seen .cse{color:var(--blue);font-size:18px;line-height:1}
+.ex .row.unit,.oops .w.unit{padding-right:100px}
+
+.qclear{margin-top:8px;font-size:15px;padding:8px 16px;border-color:#7a5af5;color:#7a5af5}
+.qclear:hover{background:#7a5af5;color:#fff}
+.tq,.tdone{min-width:44px}
+/* ---------- subject switch ---------- */
+.homebtn{display:inline-grid;place-items:center;min-width:40px;min-height:40px;border-radius:999px;border:2px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;line-height:1;background:var(--card)}
+.homebtn:hover{border-color:var(--blue);color:var(--blue)}
+.subj{font:700 13px Lexend,sans-serif;color:#fff;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.subj.s-ma{background:#1f4fb8}
+.subj.s-fr{background:#c0392b}
+@media(max-width:560px){.subj{padding:5px 8px;font-size:11px}.subj.s-fr{font-size:0}.subj.s-fr::after{content:"Franz.";font-size:11px}}
+
+/* ---------- French listening pages ---------- */
+body.fr{--fr:#1f4fb8}
+.pl{display:inline-flex;align-items:center;gap:6px;font:700 15px Lexend,sans-serif;padding:8px 14px;min-height:40px;border-radius:999px;border:2px solid var(--blue);color:var(--blue);background:var(--card)}
+.pl .pi{font-size:13px}
+.pl.sm{padding:4px 10px;min-height:32px;font-size:13px}
+.pl.on,.playseq.on{background:var(--blue);color:#fff}
+.pl.miss{border-color:var(--line);color:var(--mute)}
+.mtag{font:400 12px "Atkinson Hyperlegible",sans-serif;color:var(--red);margin-left:4px}
+#slowbtn{padding:6px 12px;font-size:15px}
+#slowbtn.on{background:#0f8a6a;color:#fff;border-color:#0f8a6a}
+.player{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.textbox{font:500 21px/1.9 Literata,Georgia,serif;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:14px 0}
+.textbox .para{margin:0 0 14px}
+.textbox.blurred{filter:blur(7px);user-select:none;pointer-events:none}
+.textbox.read .para{position:relative;padding-left:46px}
+.textbox.read .para>.playseq{position:absolute;left:0;top:6px;padding:4px 9px;min-height:32px}
+.sent{border-radius:6px;transition:background .2s}
+.sent.now{background:var(--yel);box-shadow:0 0 0 3px var(--yel)}
+.w{cursor:pointer;border-radius:4px;padding:0 1px}
+.w:hover{background:var(--okbg)}
+.w[data-ph]{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:5px}
+.w.sel{background:var(--blue);color:#fff}
+.phl{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:4px}
+.wpop{position:fixed;z-index:90;left:50%;transform:translateX(-50%);bottom:84px;width:min(560px,calc(100vw - 24px));max-height:min(70svh,640px);overflow:auto;background:var(--bg);border:2px solid var(--blue);border-radius:16px;padding:16px 18px;box-shadow:0 14px 40px #0004}
+.wpop[hidden]{display:none}
+.wclose{position:absolute;top:10px;right:10px;min-height:36px;padding:4px 12px}
+.wtop{display:flex;align-items:center;gap:10px;padding-right:50px}
+.ww{font:700 30px/1.1 Literata,Georgia,serif}
+.wipa{color:var(--mute);font-size:15px;margin-top:2px}
+.wtyp{display:inline-block;font:700 12px Lexend,sans-serif;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 8px;margin-top:6px}
+.wde{font:700 19px/1.3 "Atkinson Hyperlegible",sans-serif;margin-top:8px}
+.whint,.wnote{margin-top:10px;font-size:15px}
+.tl{display:block;font:700 12px Lexend,sans-serif;color:var(--mute);margin-bottom:2px}
+.wph{margin-top:12px;border-top:2px solid var(--orange);padding-top:10px}
+.phfr{display:inline-block;font:700 19px Literata,Georgia,serif;margin-right:8px}
+.phde{font-weight:700;margin-top:4px}
+.phnote{font-size:15px;margin-top:4px}
+.wcav{margin-top:12px}
+a.cav{display:inline-block;margin:4px 6px 0 0;padding:4px 10px;border-radius:999px;background:var(--nobg);color:var(--red);text-decoration:none;font:700 13px Lexend,sans-serif;border:1px solid color-mix(in srgb,var(--red) 40%,transparent)}
+a.cav:hover{background:var(--red);color:#fff}
+.srow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.sn{font:700 18px Lexend,sans-serif;color:var(--mute);width:2em;text-align:right;padding-top:6px}
+.sbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rv{padding:6px 14px;min-height:40px;font-size:14px}
+.rv.on{background:var(--ink);color:var(--bg)}
+.sfr{font:500 20px/1.6 Literata,Georgia,serif;margin-top:8px}
+.sde{color:var(--mute);margin-top:4px}
+.cavs{margin-top:6px}
+.qa{border:2px solid var(--line);border-radius:14px;margin:14px 0;background:var(--card);overflow:hidden}
+.qbtn{display:block;width:100%;text-align:left;border:0;border-radius:0;background:transparent;padding:14px 18px;color:var(--ink)}
+.qbtn:hover{background:var(--okbg);color:var(--ink)}
+.qde{display:block;font:700 18px Lexend,sans-serif}
+.qfr{display:block;font:500 18px Literata,Georgia,serif;color:var(--blue);margin-top:4px}
+.qhint{display:block;font:400 13px "Atkinson Hyperlegible",sans-serif;color:var(--mute);margin-top:4px}
+.qbtn.open .qhint{display:none}
+.qaudio{padding:0 18px 10px}
+.ans{padding:0 18px 16px;border-top:1px dashed var(--line)}
+.afr{font:500 20px Literata,Georgia,serif;margin-top:12px}
+.ade{font-weight:700;margin-top:4px}
+.tricky{background:var(--yel);border-radius:10px;padding:10px 14px;margin-top:12px}
+.refs{margin-top:12px}
+.ref{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin:6px 0}
+.rn{font:700 13px Lexend,sans-serif;color:var(--mute)}
+.rt{font:500 17px Literata,Georgia,serif}
+.trap.vf .tq{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:500 19px Literata,Georgia,serif}
+.opts.two{grid-template-columns:1fr 1fr}
+.opts.four{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.trap.vf .opt{justify-content:center}
+.trap.vf .ol{font:700 16px Lexend,sans-serif;color:var(--ink)}
+.vfx{display:none;margin-top:12px;background:var(--okbg);border-radius:10px;padding:10px 14px}
+.trap:has(.picked) .vfx{display:block}
+.gap{border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0;background:var(--card)}
+.gtop{display:flex;gap:10px;align-items:center}
+.gline{font:500 20px/2 Literata,Georgia,serif;margin:8px 0}
+.gline input.blank{font:500 20px Literata,Georgia,serif;width:9em;text-align:center}
+.gbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.gbtns button{padding:6px 14px;min-height:40px;font-size:14px}
+.gres{font-weight:700}
+.gres.ok{color:#0f8a6a}.gres.almost{color:var(--orange)}.gres.no{color:var(--red)}.gres.show{color:var(--blue)}
+.cavbox{border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0;background:var(--card)}
+.cavbox h3{font:700 20px Lexend,sans-serif;margin:0 0 10px}
+.cvrow{margin:8px 0;padding:8px 12px;border-radius:10px;background:var(--bg)}
+.cvrow.bad{background:var(--nobg)}.cvrow.good{background:var(--okbg)}.cvrow.trick{background:var(--yel)}
+.cvl{display:block;font:700 12px Lexend,sans-serif;color:var(--mute);margin-bottom:2px}
+.cvex{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cvex .cvl{flex-basis:100%}
+.pl.exw{font:500 16px Literata,Georgia,serif;padding:4px 12px;min-height:34px}
+.cavbox.flash{animation:fl 1.6s}
+@keyframes fl{0%,40%{box-shadow:0 0 0 6px var(--orange)}100%{box-shadow:none}}
+.vt td{vertical-align:top}
+.patbig{text-align:center;font:500 30px Literata,Georgia,serif;margin-top:12px}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:26px 0;padding-top:22px}
+.timeline::before{content:"";position:absolute;left:6%;right:6%;top:30px;height:4px;background:var(--blue);border-radius:2px}
+.stn{position:relative;text-align:center;padding-top:20px}
+.stn .dot{position:absolute;left:50%;top:0;transform:translateX(-50%);width:20px;height:20px;border-radius:50%;background:var(--blue);border:4px solid var(--bg)}
+.sw{font:700 19px Literata,Georgia,serif}
+.sd{color:var(--mute);font-size:14px;margin:2px 0 8px}
+.atab code{font-size:13px}
+.ast.ok{color:#0f8a6a;font-weight:700}.ast.no{color:var(--red);font-weight:700}
+.steps8{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:20px 0}
+.st8{display:flex;gap:10px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none;font-size:15px}
+.st8 b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;flex:none;font-family:Lexend,sans-serif}
+.st8:hover{border-color:var(--blue)}
+.cshape.frs{font:italic 500 17px Literata,Georgia,serif;color:var(--blue);mask-image:none;-webkit-mask-image:none;text-align:center}
+.card.k-hoeren{border-top-color:var(--blue)}.card.k-fragen{border-top-color:var(--orange)}.card.k-lesen{border-top-color:#7a5af5}
+.card.k-uebung{border-top-color:#0f8a6a}.card.k-falle{border-top-color:var(--red)}.card.k-grammatik{border-top-color:var(--ink)}
+@media(max-width:700px){.timeline{grid-template-columns:minmax(0,1fr);padding-top:0}.timeline::before{left:10px;right:auto;top:0;bottom:0;width:4px;height:auto}
+ .stn{text-align:left;padding:0 0 0 34px}.stn .dot{left:10px;top:4px}.textbox{font-size:19px;padding:14px}.textbox.read .para{padding-left:0;padding-top:40px}.wpop{bottom:76px}}
+/* ---------- clear click affordances ---------- */
+button,.pl,.w,a.cav,.qbtn,.opt,.st8{cursor:pointer}
+.w{text-decoration:underline dotted color-mix(in srgb,var(--blue) 55%,transparent);text-decoration-thickness:2px;text-underline-offset:5px}
+.w:hover{background:var(--okbg);color:var(--blue)}
+.qa{border-color:var(--blue);box-shadow:0 3px 0 color-mix(in srgb,var(--blue) 35%,transparent);transition:transform .1s,box-shadow .1s}
+.qa:has(.qbtn:hover){transform:translateY(-2px);box-shadow:0 5px 0 color-mix(in srgb,var(--blue) 45%,transparent)}
+.qbtn{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center}
+.qbtn .qde,.qbtn .qfr{grid-column:1}
+.qcta{grid-column:2;grid-row:1 / span 2;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:var(--blue);color:#fff;font:700 15px Lexend,sans-serif;padding:10px 16px;border-radius:999px}
+.qbtn.open .qcta{background:var(--card);color:var(--blue);border:2px solid var(--blue)}
+.qar{font-size:12px;transition:transform .2s}
+.qbtn.open .qar{transform:rotate(180deg)}
+.qa:has(.qbtn.open){box-shadow:none}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin:18px 0;padding:12px 16px;border:1px dashed var(--line);border-radius:12px;font-size:15px;align-items:center}
+.lg{display:inline-flex;gap:8px;align-items:center}
+.demo{pointer-events:none}
+.w.demo{font:500 18px Literata,Georgia,serif}
+.qcta.demo{padding:5px 12px;font-size:13px}
+@media(max-width:700px){.qbtn{grid-template-columns:minmax(0,1fr)}.qcta{grid-column:1;grid-row:auto;justify-self:start;margin-top:10px}}
+.qa .qcta{margin-top:26px}@media(max-width:700px){.qa .qcta{margin-top:10px}}
+.qbtn .qfr{font:500 21px Literata,Georgia,serif;color:var(--ink);margin:0;grid-row:1 / span 2}
+.qaudio{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.dbtn{padding:4px 12px;min-height:32px;font:700 13px Lexend,sans-serif;border:2px solid var(--line);color:var(--mute);background:var(--card);border-radius:999px}
+.dbtn:hover{border-color:var(--blue);color:var(--blue)}
+.dbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qd{margin:0 18px 12px;padding:8px 12px;border-radius:10px;background:var(--bg);font:700 17px "Atkinson Hyperlegible",sans-serif}
+.ans .dbtn{margin-top:8px}
+.ade{margin-top:6px}
+.qd[hidden],.ade[hidden],.ans[hidden],.sfr[hidden],.sde[hidden]{display:none!important}
+.prbar{position:sticky;top:64px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0;padding:8px 12px;background:var(--bg);border:2px solid var(--line);border-radius:14px}
+.prl{font:700 13px Lexend,sans-serif;color:var(--mute);margin-right:4px}
+.prbar button{padding:6px 14px;min-height:38px;font:700 14px Lexend,sans-serif}
+.prbar button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.showall .trap .vfx{display:block}
+.showall .trap .opt[data-ok="1"]{border-color:var(--blue);background:var(--okbg)}
+.showall .trap .opt[data-ok="1"]::after{content:"✓";font-weight:700;color:var(--blue);margin-left:6px}
+@media(max-width:700px){.prbar{top:56px}}
+/* ---------- multi-text cover + overview ---------- */
+.texts5{display:grid;gap:10px;margin:20px 0 10px}
+.tx5{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;color:var(--ink);text-decoration:none}
+.tx5:hover{border-color:var(--blue)}
+.tx5 b{grid-row:1 / span 2;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font:700 18px Lexend,sans-serif}
+.tx5 .txt{font:700 19px Literata,Georgia,serif}
+.tx5 .tlv{font-size:14px;color:var(--mute)}
+.tx5.fall{margin-bottom:10px}.tx5.fall b{background:var(--red)}
+.lvl{display:inline-block;font:700 14px Lexend,sans-serif;background:var(--okbg);color:var(--blue);border-radius:999px;padding:6px 14px;margin:6px 0 4px}
+h3.sub{font:700 20px Lexend,sans-serif;margin:26px 0 4px}
+.gbox{border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0;background:var(--card)}
+.gbox h3{font:700 17px Lexend,sans-serif;margin:0 0 6px}
+.gbox .refs{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.card.k-ueberblick{border-top-color:#0f8a6a}
+.textbox.read .para.u{padding-right:96px}
+@media(max-width:700px){.textbox.read .para.u{padding-right:0}}
+
+.badge.zs{background:#fff4d6;color:#7a5a00}
+.zbanner{background:#fff4d6;border:2px dashed #d4a017;border-radius:12px;padding:10px 14px;margin:0 0 16px;font-size:15px}
+.slide .kick{color:var(--tx)}
+.subj{background:var(--tx)!important}
+.cover .cnum{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--tx);color:#fff;font:700 22px Lexend,sans-serif;margin-right:10px;vertical-align:middle}
+.toc{display:grid;gap:8px;margin:18px 0}
+.toc a{display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:9px 14px;color:var(--ink);text-decoration:none}
+.toc a:hover{border-color:var(--tx)}
+.toc a b{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:50%;background:var(--tx);color:#fff;font:700 14px Lexend,sans-serif}
+.backlink{display:inline-block;margin-top:10px;font-weight:700;color:var(--blue)}
+#cbtn,#cloud{display:none!important}.seen .cse{cursor:pointer;padding:6px 10px;margin:-6px -4px}</style></head><body class="fr" style="--tx:#c0392b">
+<div class="top"><a class="homebtn" href="../" title="Alle Zusatztexte">⌂</a><span class="subj">Fallen für Deutsche</span><button id="kbtn">▦<span class="kl"> Karte</span></button><span id="pt"></span>
+<button id="slowbtn" title="Langsam abspielen">🐢<span class="kl"> langsam</span></button>
+<button id="qbtn" title="Offene Fragen">? <span id="qcount">0</span></button><button id="sbtn" title="Meine Sterne">★ <span id="scount">0</span></button>
+<button id="cbtn" class="cstat" title="Speichern">☁<span id="cst" class="kl"> Nur hier</span></button><span id="cnt"></span><div class="prog"><div id="bar"></div></div></div>
+<div id="karte" class="kpanel" hidden role="dialog" aria-label="Karte"><div class="khead"><div class="kview"><button class="vbtn on" data-v="karte">▦ Karte</button><button class="vbtn" data-v="liste">☰ Liste</button></div><input id="ksearch" type="search" placeholder="Suchen" autocomplete="off"><button id="kclose" aria-label="Schließen">✕</button></div><div class="kfil"><button class="fchip on" data-f="all">Alle</button><button class="fchip" data-f="star">★ Markiert</button><button class="fchip" data-f="q">? Offene Fragen</button><button class="fchip" data-f="note">✎ Mit Notiz</button><button class="fchip" data-f="new">Noch nicht gesehen</button><button class="fchip" data-f="done">✓ Erledigt</button><button class="fchip" data-f="todo">Noch nicht erledigt</button><button class="fchip" data-f="falle">Fallen</button><span id="kprog"></span></div><div class="kbody"><div class="kcards"><section class="kpart"><h3>Fallen für Deutsche</h3><div class="cards"><a class="card k-falle" href="#s1" data-key="fr-falle-stumm" data-kind="falle" data-s="fallen für deutsche: buchstaben, die man nicht spricht -ent am verb ist stumm · stumme buchstaben am wortende · das"><div class="cshape frs">-ent am Verb ist stumm · Stumme Buchstaben am Wortende · Das</div><div class="ctitle">Fallen für Deutsche: Buchstaben, die man nicht spricht</div><div class="cmeta"><span class="ck">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></div></a><a class="card k-falle" href="#s2" data-key="fr-falle-laute" data-kind="falle" data-s="fallen für deutsche: laute, die anders sind als im deutschen nasale · ou = u und u = ü · eu = ö · oi = oa · ai und è/ê = "><div class="cshape frs">Nasale · ou = u und u = ü · eu = ö · oi = oa · ai und è/ê = </div><div class="ctitle">Fallen für Deutsche: Laute, die anders sind als im Deutschen</div><div class="cmeta"><span class="ck">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></div></a><a class="card k-falle" href="#s3" data-key="fr-falle-binden" data-kind="falle" data-s="fallen für deutsche: wörter, die zusammenkleben bindung (liaison) · apostroph"><div class="cshape frs">Bindung (liaison) · Apostroph</div><div class="ctitle">Fallen für Deutsche: Wörter, die zusammenkleben</div><div class="cmeta"><span class="ck">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></div></a><a class="card k-falle" href="#s4" data-key="fr-falle-hoeren" data-kind="falle" data-s="fallen für deutsche: was beim hören gleich klingt was gleich klingt · ne … pas · ils sont / ils ont · allé, al"><div class="cshape frs">Was gleich klingt · ne … pas · ils sont / ils ont · allé, al</div><div class="ctitle">Fallen für Deutsche: Was beim Hören gleich klingt</div><div class="cmeta"><span class="ck">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></div></a><a class="card k-falle" href="#s5" data-key="fr-falle-bedeutung" data-kind="falle" data-s="fallen für deutsche: falsche freunde hier = gestern · demander = fragen, nicht verlangen · une so"><div class="cshape frs">hier = gestern · demander = fragen, nicht verlangen · une so</div><div class="ctitle">Fallen für Deutsche: Falsche Freunde</div><div class="cmeta"><span class="ck">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></div></a></div></section></div><div class="klist"><section class="lpart"><h3>Fallen für Deutsche</h3><a class="lrow k-falle" href="#s1" data-key="fr-falle-stumm" data-kind="falle" data-s="fallen für deutsche: buchstaben, die man nicht spricht"><span class="lnum">1</span><span class="lt">Fallen für Deutsche: Buchstaben, die man nicht spricht</span><span class="lk">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></a><a class="lrow k-falle" href="#s2" data-key="fr-falle-laute" data-kind="falle" data-s="fallen für deutsche: laute, die anders sind als im deutschen"><span class="lnum">2</span><span class="lt">Fallen für Deutsche: Laute, die anders sind als im Deutschen</span><span class="lk">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></a><a class="lrow k-falle" href="#s3" data-key="fr-falle-binden" data-kind="falle" data-s="fallen für deutsche: wörter, die zusammenkleben"><span class="lnum">3</span><span class="lt">Fallen für Deutsche: Wörter, die zusammenkleben</span><span class="lk">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></a><a class="lrow k-falle" href="#s4" data-key="fr-falle-hoeren" data-kind="falle" data-s="fallen für deutsche: was beim hören gleich klingt"><span class="lnum">4</span><span class="lt">Fallen für Deutsche: Was beim Hören gleich klingt</span><span class="lk">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></a><a class="lrow k-falle" href="#s5" data-key="fr-falle-bedeutung" data-kind="falle" data-s="fallen für deutsche: falsche freunde"><span class="lnum">5</span><span class="lt">Fallen für Deutsche: Falsche Freunde</span><span class="lk">Falle</span><span class="cq">?</span><span class="cst">★</span><span class="cno">✎</span><span class="cse" title="Gesehen (antippen zum Entfernen)">•</span><span class="cdn">✓</span></a></section></div><p id="kempty" hidden>Nichts gefunden.</p></div></div><div id="cloud" class="kpanel cdlg" hidden role="dialog" aria-label="Speichern"><div class="khead"><h2>Speichern</h2><button id="cclose" aria-label="Schließen">✕</button></div><div class="cbody"><p>Sterne, Notizen, Antworten und wo du warst, werden <b>immer auf diesem Gerät</b> gespeichert. Mit Name und Familien-Code wird alles zusätzlich in der Cloud gespeichert, dann siehst du es auf jedem Gerät.</p><label>Name<input id="cuser" autocomplete="username" placeholder="z. B. lina" maxlength="32"></label><label>Familien-Code<input id="ccode" type="password" autocomplete="current-password"></label><details><summary>Server-Adresse (nur ändern, wenn nötig)</summary><label>Adresse<input id="curl" placeholder="/tutor/2026-francais-zusatz-test/api/state"></label></details><div class="crow"><button id="cgo" class="bigbtn">Verbinden</button><button id="coff" class="bigbtn alt">Trennen</button></div><p id="cmsg" role="status"></p><hr><div class="crow"><button id="cexport" class="bigbtn alt">Sicherung kopieren</button><button id="cimport" class="bigbtn alt">Sicherung einfügen</button></div><textarea id="cio" rows="3" hidden placeholder="Sicherung hier einfügen und noch einmal auf »Sicherung einfügen« tippen"></textarea></div></div><div id="sterne" class="kpanel" hidden role="dialog" aria-label="Meine Sterne"><div class="khead"><h2>Meine Sterne</h2><span class="shint">Alles, was du mit ☆ markiert hast. Tippe auf einen Titel, um zur Seite zu springen.</span><button id="sclose" aria-label="Schließen">✕</button></div><div class="kbody"><p id="sempty">Noch nichts markiert. Tippe auf ☆ neben einem Beispiel, einem Muster oder einer ganzen Seite.</p><div id="slist"></div></div></div><div id="fragen" class="kpanel" hidden role="dialog" aria-label="Fragen"><div class="khead"><h2>Fragen</h2><span class="shint">Alles mit einem ?. Zusammen durchgehen, dann auf »Geklärt« tippen.</span><button id="qclose" aria-label="Schließen">✕</button></div><div class="kbody"><p id="qempty">Keine Fragen hier. Tippe auf ? neben einem Teil oder oben bei einer Seite.</p><div id="qlist"></div></div></div><div id="wpop" class="wpop" hidden role="dialog" aria-label="Wort"><button class="wclose" aria-label="Schließen">✕</button><div class="wtop"><span class="ww"></span><button class="pl wsay"><span class="pi">▶</span></button><button class="pl wslow" title="langsam"><span class="pi">🐢</span></button></div><div class="wipa"></div><div class="wtyp"></div><div class="wde"></div><div class="whint"></div><div class="wnote"></div><div class="wph" hidden><div class="tl">Teil des Ausdrucks</div><div class="phfr"></div><button class="pl phsay"><span class="pi">▶</span></button><div class="phde"></div><div class="phnote"></div></div><div class="wcav"></div></div>
+<main><section class="slide cover" data-key="fallen-start" data-t="Start" data-p=""><div class="zbanner">✏️ <b>Zusatzmaterial</b>: selbst geschriebene Texte zur Unité 2 <i>Lyon mystérieux</i>. <b>Nicht aus dem Buch.</b></div><div class="kick">Französisch · für alle Zusatztexte</div><h1>Fallen für Deutsche</h1><p class="lead">Typische Fehler, die Deutsche beim Lesen und Hören von Französisch machen, und warum. In den Texten führen die roten Links hierher.</p><div class="toc"><a href="#s1"><b>1</b>Buchstaben, die man nicht spricht</a><a href="#s2"><b>2</b>Laute, die anders sind als im Deutschen</a><a href="#s3"><b>3</b>Wörter, die zusammenkleben</a><a href="#s4"><b>4</b>Was beim Hören gleich klingt</a><a href="#s5"><b>5</b>Falsche Freunde</a></div><a class="backlink" href="../">← Alle Zusatztexte</a></section><section class="slide" data-key="fr-falle-stumm" data-t="Fallen für Deutsche: Buchstaben, die man nicht spricht" data-p="Fallen für Deutsche" data-n="1"><div class="tools"><button class="tdone" title="Seite erledigt">✓</button><button class="tq" title="Frage zu dieser Seite">?</button><button class="tstar" aria-pressed="false" title="Markieren">☆</button><button class="tnote" title="Notiz">✎ Notiz</button></div><div class="kick"><span class="pnum">Seite 1</span>Fallen für Deutsche <span class="badge g">Falle</span> <span class="badge zs">✏️ Zusatz</span></div><h2>Fallen für Deutsche: Buchstaben, die man nicht spricht</h2><p>Typische Fehler, die Deutsche beim Lesen und Hören von Französisch machen. In den Texten und bei den Wörtern führen rote Links hierher.</p><div class="cavbox u" id="cav-ent"><h3>-ent am Verb ist stumm</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>ils passent</i> als »pas-sent«, wie »Absender«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Bei Verben ist die Endung <b>-ent</b> komplett stumm. <i>ils passent</i> klingt genau wie <i>il passe</i>: »pass«.</div><div class="cvrow"><span class="cvl">Warum?</span>Früher hat man die Endung gesprochen. Die Aussprache hat sich geändert, die Schrift nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>-ent am Verb: Radiergummi drüber.</b> Nur bei Verben! Bei <i>souvent</i> oder <i>moment</i> hört man das -en (nasal).</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-endung"><h3>Stumme Buchstaben am Wortende</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sprechen jeden Buchstaben: <i>est</i> als »est«, <i>dit</i> als »dit«, <i>longs</i> als »longs«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Die meisten Konsonanten am Wortende sind <b>stumm</b>: s, t, d, x, p, z. <i>est</i> = »ä«, <i>dit</i> = »di«, <i>prend</i> = »prang«.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen spricht man fast alles, was man schreibt. Im Französischen speichert die Schrift oft alte Formen.</div><div class="cvrow trick"><span class="cvl">Trick</span>Merkwort <b>CaReFuL</b>: Nur <i>c, r, f, l</i> am Ende hört man meistens (<i>avec, pour, neuf, il</i>). Alles andere: lieber still.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/est.mp3"><span class="pi">▶</span>est</button> <button class="pl exw" data-a="../audio/lumieres/w/dit.mp3"><span class="pi">▶</span>dit</button> <button class="pl exw" data-a="../audio/lumieres/w/tout.mp3"><span class="pi">▶</span>tout</button> <button class="pl exw" data-a="../audio/lumieres/w/coup.mp3"><span class="pi">▶</span>coup</button></div></div><div class="cavbox u" id="cav-e-ende"><h3>Das -e am Ende ist stumm</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sagen <i>classe</i> wie »Klasse« mit e am Ende.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Ein <b>-e</b> (ohne Akzent) am Wortende ist stumm: <i>classe</i> = »klass«, <i>grille</i> = »grij«, <i>rue</i> = »rü«.</div><div class="cvrow"><span class="cvl">Warum?</span>Das -e zeigt oft nur, dass der Buchstabe davor gesprochen wird: <i>seul</i> und <i>seule</i> klingen gleich.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>-e am Ende: nicht sprechen.</b> Nur <b>é</b> (mit Akzent) spricht man: <i>organisé</i>.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/canuts/w/classe.mp3"><span class="pi">▶</span>classe</button> <button class="pl exw" data-a="../audio/canuts/w/rue.mp3"><span class="pi">▶</span>rue</button> <button class="pl exw" data-a="../audio/lumieres/w/ville.mp3"><span class="pi">▶</span>ville</button> <button class="pl exw" data-a="../audio/musee/w/homme.mp3"><span class="pi">▶</span>homme</button></div></div><div class="cavbox u" id="cav-h"><h3>Das h ist stumm</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche hauchen das h: <i>homme</i> als »Homme«, <i>hier</i> als »hier«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Das <b>h</b> spricht man <b>nie</b>. <i>homme</i> = »omm«, <i>heureuse</i> = »ö-röös«, <i>hier</i> = »jär«.</div><div class="cvrow"><span class="cvl">Warum?</span>Schon die Römer in Gallien haben das h weggelassen.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>h = unsichtbar.</b> Lies das Wort, als ob es mit dem nächsten Buchstaben anfängt.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/musee/w/homme.mp3"><span class="pi">▶</span>homme</button></div></div><div class="cavbox u" id="cav-aient"><h3>-ait / -aient: nur »ä«</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>ils vivaient</i> als »wi-wa-jent« und <i>il faisait</i> als »fai-sait«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Die Endungen des imparfait <b>-ais, -ait, -aient</b> klingen alle nur <b>»ä«</b>. <i>ils travaillaient</i> = »tra-wa-jä«.</div><div class="cvrow"><span class="cvl">Warum?</span>Wie bei <i>-ent</i>: Die Schrift zeigt, wer es tut, das Ohr hört es nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Hörst du am Verbende »ä«, ist es oft imparfait:</b> so war es früher.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/canuts/w/vivaient.mp3"><span class="pi">▶</span>vivaient</button> <button class="pl exw" data-a="../audio/canuts/w/travaillaient.mp3"><span class="pi">▶</span>travaillaient</button> <button class="pl exw" data-a="../audio/lumieres/w/faisait.mp3"><span class="pi">▶</span>faisait</button> <button class="pl exw" data-a="../audio/lumieres/w/avait.mp3"><span class="pi">▶</span>avait</button> <button class="pl exw" data-a="../audio/canuts/w/e-ataient.mp3"><span class="pi">▶</span>étaient</button></div></div><div class="note" hidden><label>Meine Notiz<textarea rows="3" placeholder="Was will ich mir merken?"></textarea></label></div><a class="nextlink" href="#s2"><span>Weiter zu Seite 2</span><b>Fallen für Deutsche: Laute, die anders sind als im Deutschen</b><span class="na">→</span></a></section><section class="slide" data-key="fr-falle-laute" data-t="Fallen für Deutsche: Laute, die anders sind als im Deutschen" data-p="Fallen für Deutsche" data-n="2"><div class="tools"><button class="tdone" title="Seite erledigt">✓</button><button class="tq" title="Frage zu dieser Seite">?</button><button class="tstar" aria-pressed="false" title="Markieren">☆</button><button class="tnote" title="Notiz">✎ Notiz</button></div><div class="kick"><span class="pnum">Seite 2</span>Fallen für Deutsche <span class="badge g">Falle</span> <span class="badge zs">✏️ Zusatz</span></div><h2>Fallen für Deutsche: Laute, die anders sind als im Deutschen</h2><p>Typische Fehler, die Deutsche beim Lesen und Hören von Französisch machen. In den Texten und bei den Wörtern führen rote Links hierher.</p><div class="cavbox u" id="cav-nasal"><h3>Nasale: on, an/en, in/ain, un</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sprechen das n: <i>font</i> als »font«, <i>Lyon</i> als »Li-on«, <i>main</i> als »Main«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Vor einem Konsonanten oder am Ende wird <b>n/m nicht gesprochen</b>. Der Vokal davor geht <b>durch die Nase</b>: <i>font</i> = »fõ«, <i>main</i> = »mä̃«.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen gibt es diese Laute nicht (nur in Fremdwörtern wie »Bonbon«, »Balkon«).</div><div class="cvrow trick"><span class="cvl">Trick</span>Sag »Bonbon« auf Französisch: so klingen <b>on/om</b>. Für <b>an/en</b> denk an »Restaurant«.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/lyon.mp3"><span class="pi">▶</span>lyon</button> <button class="pl exw" data-a="../audio/lumieres/w/enfin.mp3"><span class="pi">▶</span>enfin</button> <button class="pl exw" data-a="../audio/lumieres/w/devant.mp3"><span class="pi">▶</span>devant</button> <button class="pl exw" data-a="../audio/guignol/w/un.mp3"><span class="pi">▶</span>un</button></div></div><div class="cavbox u" id="cav-ou"><h3>ou = u und u = ü</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>tu</i> als »tu« und <i>vous</i> als »wo-us«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Französisches <b>u</b> = deutsches <b>ü</b>: <i>tu</i> = »tü«, <i>rue</i> = »rü«. Und <b>ou</b> = deutsches <b>u</b>: <i>vous</i> = »wu«, <i>tout</i> = »tu«.</div><div class="cvrow"><span class="cvl">Warum?</span>Die Römer schrieben u für den Laut u. Im Französischen hat sich der Laut zu ü verschoben, die Schrift nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>u → ü, ou → u.</b> Wenn du »u« hören willst, braucht es im Französischen zwei Buchstaben.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/guignol/w/tu.mp3"><span class="pi">▶</span>tu</button> <button class="pl exw" data-a="../audio/canuts/w/rue.mp3"><span class="pi">▶</span>rue</button> <button class="pl exw" data-a="../audio/guignol/w/une.mp3"><span class="pi">▶</span>une</button> <button class="pl exw" data-a="../audio/lumieres/w/vous.mp3"><span class="pi">▶</span>vous</button> <button class="pl exw" data-a="../audio/lumieres/w/tout.mp3"><span class="pi">▶</span>tout</button></div></div><div class="cavbox u" id="cav-eu"><h3>eu = ö</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>peur</i> als »Peu-r« wie in »Heu«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>eu</b> klingt wie deutsches <b>ö</b>: <i>peur</i> = »pör«, <i>cheveux</i> = »schö-wö«, <i>heureuse</i> = »ö-röös«.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen ist »eu« ein Doppellaut (Heu). Im Französischen ist es ein einziger Laut.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>eu → ö.</b> Nie »oi« wie in Heu.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-oi"><h3>oi = oa</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>voient</i> als »wo-i« oder »weu«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>oi</b> klingt wie »<b>oa</b>«: <i>voient</i> = »woa«, <i>endroit</i> = »ang-droa«.</div><div class="cvrow"><span class="cvl">Warum?</span>Das ist ein alter Lautwandel. <i>roi</i> (König) sagt man »roa«.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>oi → oa</b>, wie in »Toilette« auf Französisch: »toa-lett«.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-ai"><h3>ai und è/ê = ä</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>mais</i> als »Mais« (Maiskolben) und <i>fait</i> als »feit«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>ai</b> klingt wie ein offenes <b>ä</b>: <i>mais</i> = »mä«, <i>fait</i> = »fä«. Genauso <b>è</b> und <b>ê</b>: <i>très</i> = »trä«, <i>êtes</i> = »ät«.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen ist »ai« ein Doppellaut (Mai). Im Französischen ist es ein einziger Laut.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>ai → ä.</b> Nie »ei« wie in Mai.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/mais.mp3"><span class="pi">▶</span>mais</button> <button class="pl exw" data-a="../audio/guignol/w/fait.mp3"><span class="pi">▶</span>fait</button> <button class="pl exw" data-a="../audio/guignol/w/tre-gs.mp3"><span class="pi">▶</span>très</button> <button class="pl exw" data-a="../audio/guignol/w/e-ctes.mp3"><span class="pi">▶</span>êtes</button></div></div><div class="cavbox u" id="cav-e-akzent"><h3>é, è und e ohne Akzent</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sprechen alle e gleich oder ignorieren die Akzente.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>é</b> = geschlossenes e wie in »See«: <i>organisé</i>, <i>génial</i>. <b>è/ê</b> = offenes ä: <i>très</i>. <b>e</b> ohne Akzent = kurzes »ö« oder stumm: <i>le</i>, <i>je</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Die Akzente sind keine Deko: Sie sagen dir, wie das e klingt.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>é = »e« wie See, è = »ä«, e = »ö« oder nichts.</b></div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/guignol/w/re-apond.mp3"><span class="pi">▶</span>répond</button> <button class="pl exw" data-a="../audio/guignol/w/tre-gs.mp3"><span class="pi">▶</span>très</button> <button class="pl exw" data-a="../audio/lumieres/w/le.mp3"><span class="pi">▶</span>le</button> <button class="pl exw" data-a="../audio/lumieres/w/je.mp3"><span class="pi">▶</span>je</button></div></div><div class="cavbox u" id="cav-v"><h3>v = w</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sprechen v wie f: <i>voyage</i> als »Foyage«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Französisches <b>v</b> klingt wie deutsches <b>w</b>: <i>voyage</i> = »woa-jasch«, <i>vous</i> = »wu«, <i>ville</i> = »wil«.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen ist v meist f (Vater). Im Französischen nie.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>v → w</b>, wie im Englischen <i>very</i>.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/vous.mp3"><span class="pi">▶</span>vous</button> <button class="pl exw" data-a="../audio/lumieres/w/ville.mp3"><span class="pi">▶</span>ville</button> <button class="pl exw" data-a="../audio/lumieres/w/va.mp3"><span class="pi">▶</span>va</button></div></div><div class="cavbox u" id="cav-j"><h3>j und g (vor e/i) = »sch« (weich)</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sagen <i>Julien</i> mit »J« wie »Jacke« und <i>génial</i> mit hartem g.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>j</b> und <b>g vor e/i</b> klingen wie das weiche »sch« in »Journal«, »Garage«: <i>Julien</i>, <i>génial</i>, <i>voyage</i>, <i>courageuse</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Das deutsche j ist ein ganz anderer Laut (Jacke). Den französischen Laut kennst du aus »Garage«.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>j, ge, gi → wie in »Garage«.</b></div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/julien.mp3"><span class="pi">▶</span>julien</button> <button class="pl exw" data-a="../audio/lumieres/w/je.mp3"><span class="pi">▶</span>je</button></div></div><div class="cavbox u" id="cav-ch"><h3>ch = sch</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sprechen <i>ch</i> wie in »Bach« oder »ich«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Französisches <b>ch</b> = deutsches <b>sch</b>: <i>cheveux</i> = »schö-wö«, <i>poche</i> = »posch«.</div><div class="cvrow"><span class="cvl">Warum?</span>Den Laut aus »Bach« gibt es im Französischen nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>ch → sch</b>, immer.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-qu"><h3>qu = k, gu = hartes g</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche sagen <i>que</i> als »kwe« und <i>guide</i> als »gu-ide«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>qu</b> = nur <b>k</b>: <i>que</i> = »kö«, <i>qu'elle</i> = »käl«. <b>gu</b> = hartes <b>g</b>, das u ist stumm: <i>guide</i> = »gid«.</div><div class="cvrow"><span class="cvl">Warum?</span>Das u ist nur ein Zeichen: Es sagt, dass c/g hart bleiben.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>qu → k, gu → g.</b> Das u schweigt.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/canuts/w/que.mp3"><span class="pi">▶</span>que</button> <button class="pl exw" data-a="../audio/canuts/w/guide.mp3"><span class="pi">▶</span>guide</button></div></div><div class="cavbox u" id="cav-ille"><h3>ill = »ij«</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>grille</i> als »Grille« (das Insekt).</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>-ill-</b> klingt meist wie »<b>ij</b>«: <i>grille</i> = »grij«. Ausnahme: <i>ville</i> = »wil«, <i>mille</i> = »mil«.</div><div class="cvrow"><span class="cvl">Warum?</span>Ein alter Laut, der zu »j« geworden ist.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>-ille → ij</b>, außer <i>ville</i> und <i>mille</i>.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/ville.mp3"><span class="pi">▶</span>ville</button></div></div><div class="cavbox u" id="cav-au"><h3>au und eau = o</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>aux</i> und <i>l'autre</i> mit »au« wie in »Haus«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><b>au</b> und <b>eau</b> klingen wie ein <b>o</b>: <i>aux</i> = »o«, <i>l'autre</i> = »lotr«.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen ist »au« ein Doppellaut. Im Französischen ein einziges o.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>au → o.</b></div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-betonung"><h3>Betonung am Ende</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche betonen vorne: »PRO-fessor«, »DES-sinateur«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Im Französischen sind alle Silben fast gleich stark, <b>die letzte etwas mehr</b>: <i>profes-SEUR</i>, <i>dessina-TEUR</i>, <i>mystéri-EUSE</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Im Deutschen hat jedes Wort eine feste Betonung, meist vorne. Im Französischen betont man am Ende einer Wortgruppe.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Gleichmäßig sprechen, am Ende etwas höher.</b> Wie ein Maschinengewehr, das am Ende einen Knall macht.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/musee/w/myste-arieuse.mp3"><span class="pi">▶</span>mystérieuse</button></div></div><div class="note" hidden><label>Meine Notiz<textarea rows="3" placeholder="Was will ich mir merken?"></textarea></label></div><a class="nextlink" href="#s3"><span>Weiter zu Seite 3</span><b>Fallen für Deutsche: Wörter, die zusammenkleben</b><span class="na">→</span></a></section><section class="slide" data-key="fr-falle-binden" data-t="Fallen für Deutsche: Wörter, die zusammenkleben" data-p="Fallen für Deutsche" data-n="3"><div class="tools"><button class="tdone" title="Seite erledigt">✓</button><button class="tq" title="Frage zu dieser Seite">?</button><button class="tstar" aria-pressed="false" title="Markieren">☆</button><button class="tnote" title="Notiz">✎ Notiz</button></div><div class="kick"><span class="pnum">Seite 3</span>Fallen für Deutsche <span class="badge g">Falle</span> <span class="badge zs">✏️ Zusatz</span></div><h2>Fallen für Deutsche: Wörter, die zusammenkleben</h2><p>Typische Fehler, die Deutsche beim Lesen und Hören von Französisch machen. In den Texten und bei den Wörtern führen rote Links hierher.</p><div class="cavbox u" id="cav-liaison"><h3>Bindung (liaison)</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche machen zwischen den Wörtern eine Pause: »ils | arrivent«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Ein stummer Endbuchstabe wird <b>hörbar</b>, wenn das nächste Wort mit Vokal anfängt: <i>ils_arrivent</i> = »il-sa-riw«, <i>vous_êtes</i> = »wu-sät«, <i>un_homme</i> = »ä-nomm«.</div><div class="cvrow"><span class="cvl">Warum?</span>Französisch verbindet Wörter wie eine Perlenkette. Darum hört man oft keine Wortgrenzen.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Stumm + Vokal = Brücke.</b> Beim Hören: Ein »z« am Wortanfang ist oft ein s vom Wort davor.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/ils.mp3"><span class="pi">▶</span>ils</button> <button class="pl exw" data-a="../audio/lumieres/w/vous.mp3"><span class="pi">▶</span>vous</button> <button class="pl exw" data-a="../audio/guignol/w/un.mp3"><span class="pi">▶</span>un</button> <button class="pl exw" data-a="../audio/lumieres/w/on.mp3"><span class="pi">▶</span>on</button></div></div><div class="cavbox u" id="cav-elision"><h3>Apostroph: l', c', n', qu', d'</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen den Apostroph als kleine Pause: »c | est«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Vor einem Vokal fällt das e oder a weg: <i>ce + est</i> = <i>c'est</i>, <i>la + autre</i> = <i>l'autre</i>. Man spricht es <b>wie ein Wort</b>: »ßä«, »lotr«.</div><div class="cvrow"><span class="cvl">Warum?</span>Zwei Vokale hintereinander mag das Französische nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Apostroph = zusammen sprechen.</b> Und beim Hören: »däbor« sind zwei Wörter: <i>d'abord</i>.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/c_est.mp3"><span class="pi">▶</span>c&#x27;est</button> <button class="pl exw" data-a="../audio/lumieres/w/d_abord.mp3"><span class="pi">▶</span>d&#x27;abord</button> <button class="pl exw" data-a="../audio/musee/w/n_est.mp3"><span class="pi">▶</span>n&#x27;est</button> <button class="pl exw" data-a="../audio/musee/w/d_une.mp3"><span class="pi">▶</span>d&#x27;une</button></div></div><div class="note" hidden><label>Meine Notiz<textarea rows="3" placeholder="Was will ich mir merken?"></textarea></label></div><a class="nextlink" href="#s4"><span>Weiter zu Seite 4</span><b>Fallen für Deutsche: Was beim Hören gleich klingt</b><span class="na">→</span></a></section><section class="slide" data-key="fr-falle-hoeren" data-t="Fallen für Deutsche: Was beim Hören gleich klingt" data-p="Fallen für Deutsche" data-n="4"><div class="tools"><button class="tdone" title="Seite erledigt">✓</button><button class="tq" title="Frage zu dieser Seite">?</button><button class="tstar" aria-pressed="false" title="Markieren">☆</button><button class="tnote" title="Notiz">✎ Notiz</button></div><div class="kick"><span class="pnum">Seite 4</span>Fallen für Deutsche <span class="badge g">Falle</span> <span class="badge zs">✏️ Zusatz</span></div><h2>Fallen für Deutsche: Was beim Hören gleich klingt</h2><p>Typische Fehler, die Deutsche beim Lesen und Hören von Französisch machen. In den Texten und bei den Wörtern führen rote Links hierher.</p><div class="cavbox u" id="cav-gleich"><h3>Was gleich klingt: il/ils, tu penses/il pense, fermé/fermée</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche erwarten, dass verschiedene Formen verschieden klingen.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Viele Formen klingen <b>gleich</b>: <i>il passe</i> = <i>ils passent</i>, <i>tu penses</i> = <i>il pense</i>, <i>fermé</i> = <i>fermée</i>, <i>seul</i> = <i>seule</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Die Endungen sind stumm (siehe oben). Die Schrift unterscheidet, das Ohr nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Beim Hören auf das Drumherum achten:</b> Bindung (<i>ils_arrivent</i>), Begleiter (<i>le/la</i>), Sinn.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/ils.mp3"><span class="pi">▶</span>ils</button></div></div><div class="cavbox u" id="cav-nepas"><h3>ne … pas: auf »pas« hören</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche suchen das »nicht« an einer Stelle und überhören die Verneinung.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Die Verneinung hat zwei Teile um das Verb: <i>il <b>n'</b>est <b>pas</b> seul</i>. Das <i>ne/n'</i> hört man kaum, <b>pas</b> schon.</div><div class="cvrow"><span class="cvl">Warum?</span>Im gesprochenen Französisch fällt <i>ne</i> oft ganz weg. <i>pas</i> trägt die Verneinung.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Hörst du »pa«, ist es verneint.</b></div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/pas.mp3"><span class="pi">▶</span>pas</button> <button class="pl exw" data-a="../audio/musee/w/n_est.mp3"><span class="pi">▶</span>n&#x27;est</button></div></div><div class="cavbox u" id="cav-sontont"><h3>ils sont / ils ont</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche hören keinen Unterschied und verwechseln »sie sind« und »sie haben«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>ils <b>sont</b></i> = »il <b>ß</b>õ« (scharfes s) = sie <b>sind</b>. <i>ils <b>ont</b></i> = »il <b>s</b>õ« (weiches s, gebunden) = sie <b>haben</b>.</div><div class="cvrow"><span class="cvl">Warum?</span>Bei <i>ils ont</i> wird das s von <i>ils</i> an <i>ont</i> gebunden und klingt weich wie in »Sonne«.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Scharf = sein, weich = haben.</b> Im passé composé: <i>ils sont allés</i> (Bewegung), <i>ils ont vu</i> (alles andere).</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/sont.mp3"><span class="pi">▶</span>sont</button> <button class="pl exw" data-a="../audio/lumieres/w/ont.mp3"><span class="pi">▶</span>ont</button></div></div><div class="cavbox u" id="cav-partizip"><h3>allé, allée, allés: klingt alles gleich</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche versuchen beim Hören -e und -s am Partizip zu erkennen.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>allé</i>, <i>allée</i>, <i>allés</i>, <i>allées</i> klingen alle »a-le«. Das gilt auch für Adjektive: <i>fatigué / fatigués</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>-e und -s am Ende sind stumm (siehe oben).</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Beim Hören egal, beim Schreiben wichtig:</b> Wer ist gemeint? Mehrere → -s, weiblich → -e.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/alle-as.mp3"><span class="pi">▶</span>allés</button> <button class="pl exw" data-a="../audio/lumieres/w/monte-as.mp3"><span class="pi">▶</span>montés</button> <button class="pl exw" data-a="../audio/canuts/w/descendus.mp3"><span class="pi">▶</span>descendus</button> <button class="pl exw" data-a="../audio/canuts/w/fatigue-as.mp3"><span class="pi">▶</span>fatigués</button></div></div><div class="cavbox u" id="cav-zahlen"><h3>Zahlen: deux / douze, quinze / quatorze</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche hören bei Zahlen nur ungefähr hin und raten.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>deux</i> (2) = »dö«, <i>douze</i> (12) = »dus«. <i>quinze</i> (15) = »kängs«, <i>quatorze</i> (14) = »ka-tors«. <i>six</i> = »ßis«, aber <i>six ans</i> = »si-sang«.</div><div class="cvrow"><span class="cvl">Warum?</span>Viele Zahlen sind kurz und ähnlich. Im Test wird genau danach gefragt (Preise, Uhrzeit, Alter).</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Zahlen beim Hören sofort aufschreiben</b>, und am Ende nachrechnen (3 × 9 = 27).</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/guignol/w/deux.mp3"><span class="pi">▶</span>deux</button> <button class="pl exw" data-a="../audio/guignol/w/douze.mp3"><span class="pi">▶</span>douze</button> <button class="pl exw" data-a="../audio/guignol/w/quinze.mp3"><span class="pi">▶</span>quinze</button> <button class="pl exw" data-a="../audio/guignol/w/six.mp3"><span class="pi">▶</span>six</button> <button class="pl exw" data-a="../audio/guignol/w/neuf.mp3"><span class="pi">▶</span>neuf</button> <button class="pl exw" data-a="../audio/guignol/w/vingt-sept.mp3"><span class="pi">▶</span>vingt-sept</button></div></div><div class="note" hidden><label>Meine Notiz<textarea rows="3" placeholder="Was will ich mir merken?"></textarea></label></div><a class="nextlink" href="#s5"><span>Weiter zu Seite 5</span><b>Fallen für Deutsche: Falsche Freunde</b><span class="na">→</span></a></section><section class="slide" data-key="fr-falle-bedeutung" data-t="Fallen für Deutsche: Falsche Freunde" data-p="Fallen für Deutsche" data-n="5"><div class="tools"><button class="tdone" title="Seite erledigt">✓</button><button class="tq" title="Frage zu dieser Seite">?</button><button class="tstar" aria-pressed="false" title="Markieren">☆</button><button class="tnote" title="Notiz">✎ Notiz</button></div><div class="kick"><span class="pnum">Seite 5</span>Fallen für Deutsche <span class="badge g">Falle</span> <span class="badge zs">✏️ Zusatz</span></div><h2>Fallen für Deutsche: Falsche Freunde</h2><p>Typische Fehler, die Deutsche beim Lesen und Hören von Französisch machen. In den Texten und bei den Wörtern führen rote Links hierher.</p><div class="cavbox u" id="cav-hier"><h3>hier = gestern</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche verstehen <i>hier</i> als »hier«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>hier</i> heißt <b>gestern</b>. »Hier« heißt <i>ici</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Zufall: zwei Wörter, gleiche Schrift, ganz andere Bedeutung.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>hier = gestern.</b> Stell dir vor: »Gestern war ich hier.«</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-demande"><h3>demander = fragen, nicht verlangen</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Wer Englisch kann, denkt bei <i>demande</i> an <i>to demand</i> (fordern).</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>demander</i> heißt <b>fragen</b>: <i>Le dessinateur demande …</i> = Der Zeichner <b>fragt</b> …</div><div class="cvrow"><span class="cvl">Warum?</span>Englisch hat das Wort übernommen und die Bedeutung verschoben.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>demander = fragen.</b> Fordern heißt <i>exiger</i>.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/guignol/w/demande.mp3"><span class="pi">▶</span>demande</button></div></div><div class="cavbox u" id="cav-sortie"><h3>une sortie = Ausflug, nicht Sorte</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span><i>sortie</i> sieht aus wie »Sorte«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>une sortie</i> heißt <b>Ausgang</b> oder <b>Ausflug</b>. Es kommt von <i>sortir</i> (hinausgehen).</div><div class="cvrow"><span class="cvl">Warum?</span>Ähnliche Buchstaben, andere Wortfamilie.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>sortir = hinausgehen → sortie = Ausgang, Ausflug.</b></div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span></div></div><div class="cavbox u" id="cav-chaud"><h3>chaud = warm, nicht kalt</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span><i>chaud</i> klingt für Deutsche nach »kalt« (wegen »Schauder«).</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>chaud</i> heißt <b>warm, heiß</b>. Kalt heißt <i>froid</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Zufällige Klangähnlichkeit. Englisch hilft hier auch nicht.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>chaud = Schokolade heiß</b> (<i>chocolat chaud</i>).</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/lumieres/w/chauds.mp3"><span class="pi">▶</span>chauds</button></div></div><div class="cavbox u" id="cav-rester"><h3>rester = bleiben, nicht rasten</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Wer Englisch kann, denkt bei <i>rester</i> an <i>to rest</i> (sich ausruhen).</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>rester</i> heißt <b>bleiben</b>: <i>la soie restait sèche</i> = die Seide <b>blieb</b> trocken.</div><div class="cvrow"><span class="cvl">Warum?</span>Gleiche lateinische Wurzel, aber die Bedeutung hat sich anders entwickelt.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Der Rest bleibt übrig</b> → <i>rester</i> = bleiben.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/canuts/w/restait.mp3"><span class="pi">▶</span>restait</button></div></div><div class="cavbox u" id="cav-personne"><h3>personne ne … = niemand</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lesen <i>Personne ne répond</i> als »Eine Person antwortet«.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span><i>personne ne …</i> heißt <b>niemand</b>. Nur mit Artikel ist es eine Person: <i>une personne</i>.</div><div class="cvrow"><span class="cvl">Warum?</span>Wie bei <i>ne … pas</i>: Das zweite Wort der Verneinung trägt die Bedeutung.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Ohne un/une: niemand.</b></div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/musee/w/personne.mp3"><span class="pi">▶</span>personne</button></div></div><div class="cavbox u" id="cav-falsche2"><h3>montre, porte, marche: Verb oder Ding?</h3><div class="cvrow bad"><span class="cvl">Typischer Fehler</span>Deutsche lernen <i>une montre</i> (Uhr), <i>une porte</i> (Tür), <i>une marche</i> (Stufe) und erkennen das Verb nicht.</div><div class="cvrow good"><span class="cvl">So ist es auf Französisch</span>Dieselben Wörter sind auch Verbformen: <i>il <b>montre</b></i> = er zeigt, <i>il <b>porte</b></i> = er trägt, <i>elle <b>marche</b></i> = sie funktioniert.</div><div class="cvrow"><span class="cvl">Warum?</span>Viele Nomen kommen von Verben (oder umgekehrt) und sehen gleich aus.</div><div class="cvrow trick"><span class="cvl">Trick</span><b>Steht davor il/elle oder ein Name, ist es ein Verb.</b> Steht davor un/une/la, ist es ein Ding.</div><div class="cvex"><span class="cvl">Aus den Texten, zum Anhören</span><button class="pl exw" data-a="../audio/canuts/w/montre.mp3"><span class="pi">▶</span>montre</button> <button class="pl exw" data-a="../audio/musee/w/porte.mp3"><span class="pi">▶</span>porte</button> <button class="pl exw" data-a="../audio/canuts/w/marche.mp3"><span class="pi">▶</span>marche</button></div></div><div class="note" hidden><label>Meine Notiz<textarea rows="3" placeholder="Was will ich mir merken?"></textarea></label></div><a class="nextlink" href="../"><span>Fertig!</span><b>Zurück zur Übersicht aller Zusatztexte</b><span class="na">↺</span></a></section></main>
+<div class="bottom"><button id="prev">← Zurück</button><button id="next">Weiter →</button></div>
+<script>window.APP_ID = "fr-zusatz-fallen"; window.FR = {"dict": {}, "ph": {}, "cavpage": {}, "cavurl": ""};</script>
+<script>{
+/* ---------- audio: one shared player, files by fixed name, slow mode via playbackRate ---------- */
+const au = new Audio(); au.preload = 'auto';
+let slow = false; try { slow = localStorage.getItem('fr-slow-test') === '1'; } catch (e) {}
+let queue = [], playing = null, seqHost = null;
+const rate = () => slow ? 0.72 : 1;
+function mark(btn, on) { document.querySelectorAll('.pl.on, .playseq.on').forEach(b => b.classList.remove('on')); if (btn && on) btn.classList.add('on'); }
+function missing(btn, src) {
+  if (!btn) return;
+  btn.classList.add('miss'); btn.title = 'Audio fehlt: ' + src;
+  if (!btn.querySelector('.mtag')) btn.insertAdjacentHTML('beforeend', '<span class="mtag">Audio fehlt</span>');
+}
+function play(src, btn, onend) {
+  au.onended = null; au.onerror = null; au.pause();
+  au.src = src; au.playbackRate = rate(); try { au.preservesPitch = true; } catch (e) {}
+  playing = btn; mark(btn, true);
+  au.onended = () => { mark(btn, false); if (onend) onend(); };
+  au.onerror = () => { mark(btn, false); missing(btn, src); if (onend) onend(); };
+  au.play().catch(() => {});
+}
+function stopAll() { queue = []; au.onended = null; au.pause(); mark(null, false); document.querySelectorAll('.sent.now').forEach(s => s.classList.remove('now')); }
+function playSeq(nums, btn) {
+  stopAll(); queue = nums.slice(); seqHost = btn.closest('.slide');
+  const next = () => {
+    document.querySelectorAll('.sent.now').forEach(s => s.classList.remove('now'));
+    if (!queue.length) { mark(null, false); return; }
+    const n = queue.shift();
+    if (seqHost) seqHost.querySelectorAll('.sent[data-s="' + n + '"]').forEach(s => { s.classList.add('now'); });
+    const src = (window.FR.seq || 'audio/lyon/s') + String(n).padStart(2, '0') + '.mp3';
+    play(src, null, () => setTimeout(next, slow ? 450 : 250));
+    btn.classList.add('on');
+  };
+  next();
+}
+const slowbtn = document.getElementById('slowbtn');
+function paintSlow() { slowbtn.classList.toggle('on', slow); }
+slowbtn.onclick = () => { slow = !slow; au.playbackRate = rate(); try { localStorage.setItem('fr-slow-test', slow ? '1' : '0'); } catch (e) {} paintSlow(); };
+paintSlow();
+
+/* ---------- word popup ---------- */
+const pop = document.getElementById('wpop'), D = window.FR.dict, PH = window.FR.ph;
+let popWord = null;
+function openPop(el) {
+  const k = el.dataset.k, w = D[k]; if (!w) return;
+  document.querySelectorAll('.w.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel');
+  pop.querySelector('.ww').textContent = el.textContent;
+  pop.querySelector('.wsay').dataset.a = w.a; pop.querySelector('.wslow').dataset.a = w.a;
+  pop.querySelector('.wipa').textContent = w.ipa ? '[' + w.ipa + ']' : '';
+  pop.querySelector('.wtyp').textContent = w.typ || '';
+  pop.querySelector('.wde').innerHTML = w.de || '';
+  pop.querySelector('.whint').innerHTML = w.hint ? '<span class="tl">So sagt man es</span>' + w.hint : '';
+  pop.querySelector('.wnote').innerHTML = w.note ? '<span class="tl">Warum so?</span>' + w.note : '';
+  const ph = el.dataset.ph && PH[el.dataset.ph], box = pop.querySelector('.wph');
+  box.hidden = !ph;
+  if (ph) { box.querySelector('.phfr').textContent = ph.fr; box.querySelector('.phsay').dataset.a = ph.a; box.querySelector('.phde').innerHTML = ph.de; box.querySelector('.phnote').innerHTML = ph.note; }
+  pop.querySelector('.wcav').innerHTML = (w.cav || []).length ? '<span class="tl">Fallen für Deutsche</span>' + w.cav.map(c => '<a class="cav" data-cav="' + c[0] + '" href="#">' + c[1] + ' →</a>').join('') : '';
+  pop.hidden = false; popWord = el;
+  play(w.a, pop.querySelector('.wsay'));
+}
+function closePop() { pop.hidden = true; document.querySelectorAll('.w.sel').forEach(x => x.classList.remove('sel')); }
+
+function flashCav(id) { const t = document.getElementById('cav-' + id); if (t) { t.scrollIntoView({block: 'start', behavior: 'smooth'}); t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1600); } }
+try { const pend = sessionStorage.getItem('fr-cav'); if (pend && document.getElementById('cav-' + pend)) { sessionStorage.removeItem('fr-cav'); setTimeout(() => flashCav(pend), 450); } } catch (e) {}
+
+/* ---------- clicks ---------- */
+document.addEventListener('click', e => {
+  const w = e.target.closest('.w');
+  if (w && !e.target.closest('#sterne, #fragen')) { openPop(w); return; }
+  if (e.target.closest('.wclose')) { closePop(); return; }
+  const cav = e.target.closest('a.cav');
+  if (cav) {
+    e.preventDefault(); e.stopPropagation(); closePop();
+    const pg = window.FR.cavpage[cav.dataset.cav] + 1;
+    if (window.FR.cavurl) { try { sessionStorage.setItem('fr-cav', cav.dataset.cav); } catch (e) {} location.href = window.FR.cavurl + '#s' + pg; return; }
+    location.hash = '#s' + pg;
+    setTimeout(() => flashCav(cav.dataset.cav), 120);
+    return;
+  }
+  const b = e.target.closest('.pl');
+  if (b && b.dataset.a) {
+    if (b.classList.contains('wslow')) { const s = slow; slow = true; play(b.dataset.a, b, () => { slow = s; }); slow = s; au.playbackRate = 0.72; return; }
+    queue = []; play(b.dataset.a, b); return;
+  }
+  const sq = e.target.closest('.playseq');
+  if (sq) { playSeq(sq.dataset.seq.split(',').map(Number), sq); return; }
+  if (e.target.closest('.stopall')) { stopAll(); return; }
+  const rv = e.target.closest('.reveal');
+  if (rv) { const t = document.querySelector(rv.dataset.t); const on = t.classList.toggle('blurred'); rv.textContent = on ? 'Text zeigen' : 'Text verstecken'; return; }
+  const r2 = e.target.closest('.rv');
+  if (r2) { const box = r2.closest('.sbody').querySelector(r2.dataset.w === 'fr' ? '.sfr' : '.sde'); box.hidden = !box.hidden; r2.classList.toggle('on', !box.hidden); return; }
+  const db = e.target.closest('.dbtn');
+  if (db) { const box = db.parentElement.closest('.qa, .ans') && (db.dataset.d === 'qd' ? db.closest('.qa').querySelector('.qd') : db.closest('.ans').querySelector('.ade')); box.hidden = !box.hidden; db.classList.toggle('on', !box.hidden); return; }
+  const qb = e.target.closest('.qbtn');
+  if (qb) { const a = qb.parentElement.querySelector('.ans'); a.hidden = !a.hidden; qb.classList.toggle('open', !a.hidden); qb.querySelector('.qct').textContent = a.hidden ? 'Antwort zeigen' : 'Antwort verstecken'; return; }
+  const gc = e.target.closest('.gcheck, .gshow');
+  if (gc) {
+    const g = gc.closest('.gap'), inp = g.querySelector('input'), res = g.querySelector('.gres'), ans = g.dataset.ans;
+    if (gc.classList.contains('gshow')) { res.innerHTML = 'Lösung: <b>' + ans + '</b>'; res.className = 'gres show'; return; }
+    const norm = s => s.trim().toLowerCase().replace(/[’']/g, "'");
+    const bare = s => norm(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
+    if (norm(inp.value) === norm(ans)) { res.textContent = 'Richtig!'; res.className = 'gres ok'; }
+    else if (bare(inp.value) === bare(ans)) { res.innerHTML = 'Fast! Achte auf den Akzent: <b>' + ans + '</b>'; res.className = 'gres almost'; }
+    else { res.textContent = 'Noch nicht. Hör noch einmal hin.'; res.className = 'gres no'; }
+    return;
+  }
+  if (!e.target.closest('#wpop') && !pop.hidden) closePop();
+}, true);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closePop(); stopAll(); } });
+window.addEventListener('hashchange', () => { closePop(); stopAll(); });
+
+/* ---------- show / hide all answers on a page ---------- */
+window.practiceMode = (sec, show) => {
+  sec.classList.toggle('showall', show);
+  sec.querySelectorAll('.prbar button').forEach(b => b.classList.toggle('on', b.dataset.pr === (show ? 'show' : 'hide')));
+  sec.querySelectorAll('.qa').forEach(q => {
+    q.querySelector('.ans').hidden = !show; const b = q.querySelector('.qbtn'); b.classList.toggle('open', show);
+    b.querySelector('.qct').textContent = show ? 'Antwort verstecken' : 'Antwort zeigen';
+    if (!show) { q.querySelectorAll('.qd, .ade').forEach(x => x.hidden = true); q.querySelectorAll('.dbtn').forEach(x => x.classList.remove('on')); }
+  });
+  sec.querySelectorAll('.srow').forEach(r => { r.querySelectorAll('.sfr, .sde').forEach(x => x.hidden = !show); r.querySelectorAll('.rv').forEach(x => x.classList.toggle('on', show)); });
+  sec.querySelectorAll('.gap').forEach(g => { const res = g.querySelector('.gres'); if (show) { res.innerHTML = 'Lösung: <b>' + g.dataset.ans + '</b>'; res.className = 'gres show'; } else { res.textContent = ''; res.className = 'gres'; } });
+};
+/* ---------- audio file check (parents page) ---------- */
+document.addEventListener('click', e => {
+  if (!e.target.closest('#acheck')) return;
+  const cells = [...document.querySelectorAll('.ast')]; let ok = 0, miss = 0, done = 0;
+  const out = document.getElementById('acres');
+  cells.forEach(c => {
+    const a = new Audio(); a.preload = 'metadata';
+    a.onloadedmetadata = () => { c.textContent = '✓'; c.className = 'ast ok'; ok++; fin(); };
+    a.onerror = () => { c.textContent = 'fehlt'; c.className = 'ast no'; miss++; fin(); };
+    a.src = c.dataset.a;
+  });
+  function fin() { done++; out.textContent = ok + ' vorhanden, ' + miss + ' fehlen' + (done < cells.length ? ' …' : ''); }
+});
+}
+</script><script>{
+/* ---------- state: saved on this device, optionally synced to Cloudflare ---------- */
+const APP = window.APP_ID || 'terme';
+const KEY = APP + '-state-v1-test', CKEY = 'terme-cloud-v1-test';
+const now = () => Date.now();
+const blank = () => ({v: 1, pos: {i: 0, ts: 0}, stars: {}, notes: {}, ans: {}, seen: {}, traps: {}, qs: {}, done: {}});
+const readLS = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+const writeLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+let st = Object.assign(blank(), readLS(KEY) || {});
+let cloud = {user: 'default', code: 'open', url: ''};           // {user, code, url}
+let rev = '', timer = null, syncing = false, again = false;
+
+function merge(a, b) {               // per item: newest wins
+  const o = blank();
+  o.pos = ((a.pos && a.pos.ts) || 0) >= ((b.pos && b.pos.ts) || 0) ? a.pos : b.pos;
+  for (const m of ['stars', 'notes', 'ans', 'seen', 'traps', 'qs', 'done']) {
+    o[m] = Object.assign({}, a[m] || {});
+    for (const [k, v] of Object.entries(b[m] || {})) {
+      const c = o[m][k];
+      if (!c || (v && (v.ts || 0) > (c.ts || 0))) o[m][k] = v;
+    }
+  }
+  return o;
+}
+
+const cst = document.getElementById('cst'), cbtn = document.getElementById('cbtn');
+function status(s) {
+  const T = {local: 'Nur hier', busy: 'Speichert …', ok: 'Gespeichert ✓', err: 'Offline'};
+  cst.textContent = ' ' + (T[s] || s); cbtn.dataset.s = s;
+}
+function apiUrl() { return ((cloud && cloud.url) || '/tutor/2026-francais-zusatz-test/api/state') + '?user=' + encodeURIComponent(cloud.user) + (APP === 'terme' ? '' : '&app=' + encodeURIComponent(APP)); }
+async function pull() {
+  const r = await fetch(apiUrl(), {headers: {'X-Family-Code': cloud.code}, cache: 'no-store'});
+  if (r.status === 401) throw new Error('code');
+  if (!r.ok) throw new Error('http ' + r.status);
+  const j = await r.json();
+  rev = j.rev || '';
+  if (j.state) { st = merge(st, j.state); writeLS(KEY, st); applyAll(); }
+}
+async function push(tries) {
+  const r = await fetch(apiUrl(), {method: 'PUT', headers: {'Content-Type': 'application/json', 'X-Family-Code': cloud.code, 'If-Match': rev},
+    body: JSON.stringify(st)});
+  if (r.status === 409 && tries < 3) { await pull(); return push(tries + 1); }
+  if (r.status === 401) throw new Error('code');
+  if (!r.ok) throw new Error('http ' + r.status);
+  rev = (await r.json()).rev || '';
+}
+async function sync() {
+  if (!cloud) { status('local'); return; }
+  if (syncing) { again = true; return; }
+  syncing = true; status('busy');
+  try { await pull(); await push(0); status('ok'); }
+  catch (e) { status('err'); msg(e.message === 'code' ? 'Name oder Familien-Code stimmt nicht.' : 'Keine Verbindung zum Server. Alles bleibt auf diesem Gerät gespeichert.'); }
+  syncing = false;
+  if (again) { again = false; sync(); }
+}
+function changed() {
+  writeLS(KEY, st);
+  if (cloud) { clearTimeout(timer); timer = setTimeout(sync, 1500); }
+}
+window.addEventListener('online', () => cloud && sync());
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && cloud) sync(); });
+
+/* ---------- slides ---------- */
+const S = [...document.querySelectorAll('.slide')], N = S.length;
+const keyOf = i => S[i].dataset.key;
+const cnt = document.getElementById('cnt'), bar = document.getElementById('bar'), pt = document.getElementById('pt');
+let cur = 0;
+
+/* ---------- stars on any block ---------- */
+const UNIT = '.u, .aha, .when, .stack, .show, .sf2, .ex .row, .oops .w, .trap, .turn, .why, .achtung, .task, .chainmini, .slide > .blk, .slide > .steps, .slide > .nope, .slide > .w';
+S.forEach(sec => {
+  const k = sec.dataset.key; let n = 0;
+  sec.querySelectorAll(UNIT).forEach(el => {
+    if (el.parentElement.closest(UNIT)) return;          // only outermost blocks
+    el.dataset.u = k + '#' + (n++);
+    el.classList.add('unit');
+    if (sec.dataset.n) { const lab = document.createElement('span'); lab.className = 'unum'; lab.textContent = sec.dataset.n + '.' + n; el.prepend(lab); }
+    const g = document.createElement('div'); g.className = 'ubtns';
+    g.innerHTML = '<button type="button" class="ud" title="Erledigt / verstanden">✓</button><button type="button" class="uq" title="Frage dazu">?</button><button type="button" class="ustar" title="Diesen Teil markieren">☆</button>';
+    el.appendChild(g);
+  });
+});
+const isOn = k => !!(st.stars[k] && st.stars[k].on);
+const qOn = k => !!(st.qs[k] && st.qs[k].on);
+const dOn = k => !!(st.done[k] && st.done[k].on);
+const sOn = k => !!(st.seen[k] && st.seen[k].on !== false);
+const qOpen = k => qOn(k);
+const slideQ = k => Object.keys(st.qs).some(u => (u === k || u.startsWith(k + '#')) && qOpen(u));
+const openQCount = () => Object.keys(st.qs).filter(qOpen).length;
+function qbox(host, key, where) {           // the question card under a block or a page
+  let b = host.querySelector(':scope > .qbox');
+  if (!b) {
+    b = document.createElement('div'); b.className = 'qbox'; b.dataset.q = key;
+    b.innerHTML = '<label class="ql">Meine Frage<textarea rows="2" placeholder="Was verstehe ich hier nicht? (darf auch leer bleiben)"></textarea></label>'
+      + '<label class="qd"><input type="checkbox"> geklärt</label>';
+    if (where === 'after-title') host.querySelector(':scope > h2').after(b); else host.appendChild(b);
+  }
+  return b;
+}
+function paintQ(host, key, where) { const b = host.querySelector(':scope > .qbox'); if (b) b.remove(); }
+
+const slideStarred = k => isOn(k) || Object.keys(st.stars).some(u => u.startsWith(k + '#') && isOn(u));
+function starCount() { return Object.keys(st.stars).filter(isOn).length; }
+
+function show(i, fromHash) {
+  i = Math.max(0, Math.min(N - 1, i));
+  S[cur].classList.remove('on'); cur = i; S[i].classList.add('on');
+  cnt.innerHTML = i ? '<span class="cw">Seite </span>' + i + ' / ' + (N - 1) : 'Start'; bar.style.width = ((i + 1) / N * 100) + '%';
+  pt.textContent = S[i].dataset.p || '';
+  document.getElementById('prev').disabled = i === 0; document.getElementById('next').disabled = i === N - 1;
+  window.scrollTo(0, 0);
+  requestAnimationFrame(() => window.drawMoves && drawMoves(S[i]));
+  if (!fromHash && location.hash !== '#s' + i) history.replaceState(null, '', '#s' + i);
+  st.pos = {i, ts: now()};
+  if (!sOn(keyOf(i))) st.seen[keyOf(i)] = {ts: now()};
+  changed(); paintCards();
+}
+
+/* ---------- per-slide tools: star, note, answers, traps ---------- */
+function paintSlide(sec) {
+  const k = sec.dataset.key;
+  const star = sec.querySelector('.tstar');
+  if (star) { const on = !!(st.stars[k] && st.stars[k].on); star.textContent = on ? '★' : '☆'; star.setAttribute('aria-pressed', on); }
+  sec.querySelectorAll('[data-u]').forEach(u => {
+    const on = isOn(u.dataset.u); u.classList.toggle('ustarred', on);
+    const b = u.querySelector(':scope > .ubtns > .ustar'); if (b) b.textContent = on ? '★' : '☆';
+    const qo = qOn(u.dataset.u); u.classList.toggle('uqon', qo);
+    u.classList.toggle('udone', dOn(u.dataset.u));
+    paintQ(u, u.dataset.u);
+  });
+  const td = sec.querySelector('.tdone');
+  if (td) { const on = dOn(k); td.classList.toggle('on', on); td.textContent = on ? '✓ Erledigt' : '✓'; sec.classList.toggle('pdone', on); }
+  const tq = sec.querySelector('.tq');
+  if (tq) { tq.classList.toggle('on', qOn(k)); paintQ(sec, k, 'after-title'); }
+  const note = sec.querySelector('.note'), ta = note && note.querySelector('textarea');
+  if (ta) {
+    const t = (st.notes[k] && st.notes[k].t) || '';
+    if (document.activeElement !== ta) ta.value = t;
+    if (t) note.hidden = false;
+    sec.querySelector('.tnote').classList.toggle('has', !!t);
+  }
+  sec.querySelectorAll('input.blank').forEach((inp, j) => {
+    const a = st.ans[k + ':' + j];
+    if (document.activeElement !== inp) inp.value = (a && a.t) || '';
+  });
+  sec.querySelectorAll('.trap').forEach((tr, j) => {
+    const p = st.traps[k + ':' + j], opts = tr.querySelectorAll('.opt');
+    opts.forEach(o => o.classList.remove('shown', 'picked'));
+    if (p && opts[p.o]) { opts.forEach(o => o.classList.add('shown')); opts[p.o].classList.add('picked'); }
+  });
+}
+function applyAll() { S.forEach(paintSlide); paintCards(); }
+
+document.addEventListener('click', e => {
+  const sec = e.target.closest('.slide');
+  const ud = e.target.closest('.ud');
+  if (ud && sec) {
+    const u = ud.closest('[data-u]').dataset.u;
+    st.done[u] = {on: !dOn(u), ts: now()}; paintSlide(sec); changed(); return;
+  }
+  if (e.target.closest('.tdone') && sec) {
+    const k = sec.dataset.key; st.done[k] = {on: !dOn(k), ts: now()}; paintSlide(sec); changed(); paintCards(); return;
+  }
+  const uq = e.target.closest('.uq');
+  if (uq && sec) {
+    const u = uq.closest('[data-u]').dataset.u, on = !qOn(u);
+    st.qs[u] = {on, ts: now()}; paintSlide(sec); changed(); paintCards();
+    return;
+  }
+  if (e.target.closest('.tq') && sec) {
+    const k = sec.dataset.key, on = !qOn(k);
+    st.qs[k] = {on, ts: now()}; paintSlide(sec); changed(); paintCards();
+    return;
+  }
+  const us = e.target.closest('.ustar');
+  if (us && sec) {
+    const u = us.closest('[data-u]').dataset.u, on = !isOn(u);
+    st.stars[u] = {on, ts: now()}; paintSlide(sec); changed(); paintCards(); return;
+  }
+  if (us && us.closest('#sterne')) {           // unstar from the collection
+    const u = us.closest('[data-u]').dataset.u; st.stars[u] = {on: false, ts: now()};
+    const sl = S.find(x => u.startsWith(x.dataset.key + '#')); if (sl) paintSlide(sl);
+    changed(); paintCards(); renderStars(); return;
+  }
+  if (e.target.closest('.tstar')) {
+    const k = sec.dataset.key, on = !(st.stars[k] && st.stars[k].on);
+    st.stars[k] = {on, ts: now()}; paintSlide(sec); changed(); return;
+  }
+  if (e.target.closest('.tnote')) {
+    const n = sec.querySelector('.note'); n.hidden = !n.hidden; if (!n.hidden) n.querySelector('textarea').focus(); return;
+  }
+  const pr = e.target.closest('.prbar button');
+  if (pr && sec) {
+    const mode = pr.dataset.pr;
+    if (mode === 'reset') {
+      const k = sec.dataset.key, t = now();
+      sec.querySelectorAll('.trap').forEach((tr, j) => { st.traps[k + ':' + j] = {o: -1, ts: t}; });
+      sec.querySelectorAll('input.blank').forEach((inp, j) => { st.ans[k + ':' + j] = {t: '', ts: t}; inp.value = ''; });
+      changed();
+    }
+    if (window.practiceMode) window.practiceMode(sec, mode === 'show');
+    paintSlide(sec); return;
+  }
+  const o = e.target.closest('.opt');
+  if (o && sec) {
+    const tr = o.closest('.trap'), j = [...sec.querySelectorAll('.trap')].indexOf(tr), oi = [...tr.querySelectorAll('.opt')].indexOf(o);
+    st.traps[sec.dataset.key + ':' + j] = {o: oi, ts: now()}; paintSlide(sec); changed(); return;
+  }
+  const a = e.target.closest('a[href^="#s"]');
+  if (a) { e.preventDefault(); closePanels(); show(+a.getAttribute('href').slice(2)); return; }
+  const g = e.target.closest('[data-go]'); if (g) { show(+g.dataset.go); return; }
+  const op = e.target.closest('[data-open="karte"]'); if (op) { openKarte(); return; }
+});
+document.addEventListener('input', e => {
+  const qb = e.target.closest('.qbox');
+  if (qb) {
+    const key = qb.dataset.q, q = Object.assign({on: true}, st.qs[key] || {});
+    if (e.target.matches('textarea')) q.t = e.target.value; else q.done = e.target.checked;
+    q.ts = now(); st.qs[key] = q; qb.classList.toggle('done', !!q.done);
+    changed(); paintCards();
+    if (e.target.matches('input') && !fragen.hidden) renderQs();
+    const sl = S.find(x => key === x.dataset.key || key.startsWith(x.dataset.key + '#')); if (sl && !sl.contains(qb)) paintSlide(sl);
+    return;
+  }
+  const sec = e.target.closest('.slide'); if (!sec) return;
+  const k = sec.dataset.key;
+  if (e.target.matches('.note textarea')) {
+    st.notes[k] = {t: e.target.value, ts: now()};
+    sec.querySelector('.tnote').classList.toggle('has', !!e.target.value); changed(); paintCards();
+  } else if (e.target.matches('input.blank')) {
+    const j = [...sec.querySelectorAll('input.blank')].indexOf(e.target);
+    st.ans[k + ':' + j] = {t: e.target.value, ts: now()}; changed();
+  }
+});
+
+/* ---------- Karte (visual index) ---------- */
+const cdlg = document.getElementById('cloud');
+const karte = document.getElementById('karte'), ks = document.getElementById('ksearch'), kempty = document.getElementById('kempty');
+let filt = 'all';
+function paintCards() {
+  let seen = 0, fin = 0;
+  karte.querySelectorAll('[data-key]').forEach(c => {
+    const k = c.dataset.key;
+    c.classList.toggle('starred', slideStarred(k));
+    c.classList.toggle('asked', slideQ(k));
+    c.classList.toggle('isdone', dOn(k));
+    c.classList.toggle('noted', !!(st.notes[k] && st.notes[k].t));
+    c.classList.toggle('seen', sOn(k));
+    c.classList.toggle('here', S[cur] && S[cur].dataset.key === k);
+  });
+  S.forEach((s, i) => { if (!i) return; if (sOn(s.dataset.key)) seen++; if (dOn(s.dataset.key)) fin++; });
+  document.getElementById('kprog').textContent = fin + ' von ' + (N - 1) + ' Seiten erledigt · ' + seen + ' gesehen';
+  document.getElementById('scount').textContent = starCount();
+  document.getElementById('qcount').textContent = openQCount();
+  filterCards();
+}
+function filterCards() {
+  const q = ks.value.trim().toLowerCase().replace(/\s+/g, '');
+  let any = false;
+  karte.querySelectorAll('.card, .chip.step, .lrow').forEach(c => {
+    const k = c.dataset.key, kd = c.dataset.kind;
+    let ok = true;
+    if (filt === 'star') ok = slideStarred(k);
+    else if (filt === 'q') ok = slideQ(k);
+    else if (filt === 'done') ok = dOn(k);
+    else if (filt === 'todo') ok = !dOn(k);
+    else if (filt === 'note') ok = !!(st.notes[k] && st.notes[k].t);
+    else if (filt === 'new') ok = !sOn(k);
+    else if (filt === 'blatt') ok = kd === 'blatt' || kd === 'schritt';
+    else if (filt !== 'all') ok = kd === filt;
+    if (ok && q) ok = c.dataset.s.replace(/\s+/g, '').includes(q);
+    c.hidden = !ok; if (ok) any = true;
+  });
+  karte.querySelectorAll('.exrow').forEach(r => { r.hidden = ![...r.querySelectorAll('.card, .chip.step')].some(c => !c.hidden); });
+  karte.querySelectorAll('.kpart').forEach(p => { p.hidden = ![...p.querySelectorAll('.card, .chip.step')].some(c => !c.hidden); });
+  karte.querySelectorAll('.lpart').forEach(p => { p.hidden = ![...p.querySelectorAll('.lrow')].some(c => !c.hidden); });
+  kempty.hidden = any;
+}
+ks.addEventListener('input', filterCards);
+function setView(v) { karte.classList.toggle('listview', v === 'liste'); karte.querySelectorAll('.vbtn').forEach(b => b.classList.toggle('on', b.dataset.v === v)); writeLS('terme-view-test', v); }
+karte.querySelector('.kview').addEventListener('click', e => { const b = e.target.closest('.vbtn'); if (b) { setView(b.dataset.v); const h = karte.querySelector((b.dataset.v === 'liste' ? '.lrow' : '.card, .chip.step') + '.here'); if (h) h.scrollIntoView({block: 'center'}); } });
+setView(readLS('terme-view-test') || 'karte');
+karte.querySelector('.kfil').addEventListener('click', e => {
+  const b = e.target.closest('.fchip'); if (!b) return;
+  filt = b.dataset.f; karte.querySelectorAll('.fchip').forEach(x => x.classList.toggle('on', x === b)); filterCards();
+});
+function openKarte() { closePanels(); karte.hidden = false; document.body.classList.add('noscroll'); paintCards();
+  const h = karte.querySelector((karte.classList.contains('listview') ? '.lrow' : '.card, .chip.step') + '.here'); if (h) h.scrollIntoView({block: 'center'}); }
+function closePanels() { karte.hidden = true; cdlg.hidden = true; sterne.hidden = true; fragen.hidden = true; document.body.classList.remove('noscroll'); }
+document.getElementById('kbtn').onclick = () => karte.hidden ? openKarte() : closePanels();
+document.getElementById('kclose').onclick = closePanels;
+
+/* ---------- Meine Sterne ---------- */
+const sterne = document.getElementById('sterne'), slist = document.getElementById('slist');
+function renderStars() {
+  const out = [];
+  S.forEach((sec, i) => {
+    const k = sec.dataset.key, items = [];
+    if (isOn(k)) items.push('<p class="swhole">★ Die ganze Seite ist markiert.</p>');
+    sec.querySelectorAll('[data-u]').forEach(u => { if (isOn(u.dataset.u)) items.push(u.dataset.u); });
+    if (!items.length) return;
+    const box = document.createElement('section'); box.className = 'sgroup';
+    box.innerHTML = '<h3><a href="#s' + i + '"></a></h3>';
+    box.querySelector('a').textContent = (i ? 'Seite ' + i + ' · ' : '') + sec.dataset.t + ' →';
+    items.forEach(it => {
+      if (it.startsWith('<')) { box.insertAdjacentHTML('beforeend', it); return; }
+      const src = sec.querySelector('[data-u="' + CSS.escape(it) + '"]');
+      const c = src.cloneNode(true); c.querySelectorAll('.qbox,.uq,.ud').forEach(n => n.remove());
+      c.querySelectorAll('input,textarea').forEach(x => x.disabled = true);
+      box.appendChild(c);
+    });
+    out.push(box);
+  });
+  slist.replaceChildren(...out);
+  document.getElementById('sempty').hidden = out.length > 0;
+  requestAnimationFrame(() => window.drawMoves && drawMoves(sterne));
+}
+function openStars() { closePanels(); sterne.hidden = false; document.body.classList.add('noscroll'); renderStars(); }
+document.getElementById('sbtn').onclick = () => sterne.hidden ? openStars() : closePanels();
+document.getElementById('sclose').onclick = closePanels;
+
+/* ---------- Fragen ---------- */
+const fragen = document.getElementById('fragen'), qlist = document.getElementById('qlist');
+let qshow = 'open';
+function renderQs() {
+  const out = [];
+  S.forEach((sec, i) => {
+    const k = sec.dataset.key, keys = [];
+    if (qOn(k)) keys.push(k);
+    sec.querySelectorAll('[data-u]').forEach(u => { if (qOn(u.dataset.u)) keys.push(u.dataset.u); });
+    const shown = keys;
+    if (!shown.length) return;
+    const box = document.createElement('section'); box.className = 'sgroup';
+    box.innerHTML = '<h3><a href="#s' + i + '"></a></h3>'; box.querySelector('a').textContent = (i ? 'Seite ' + i + ' · ' : '') + sec.dataset.t + ' →';
+    shown.forEach(x => {
+      const item = document.createElement('div'); item.className = 'qitem';
+      if (x === k) { const p = document.createElement('p'); p.className = 'swhole'; p.textContent = '? Frage zur ganzen Seite'; item.appendChild(p); }
+      else {
+        const src = sec.querySelector('[data-u="' + CSS.escape(x) + '"]');
+        const c = src.cloneNode(true); c.querySelectorAll('.qbox,.ubtns').forEach(n => n.remove());
+        c.querySelectorAll('input,textarea').forEach(n => n.disabled = true); c.classList.remove('uqon');
+        item.appendChild(c);
+      }
+      const btn = document.createElement('button'); btn.className = 'qclear'; btn.dataset.q = x; btn.textContent = '✓ Geklärt';
+      item.appendChild(btn);
+      box.appendChild(item);
+    });
+    out.push(box);
+  });
+  qlist.replaceChildren(...out);
+  document.getElementById('qempty').hidden = out.length > 0;
+  requestAnimationFrame(() => window.drawMoves && drawMoves(fragen));
+}
+function openQs() { closePanels(); fragen.hidden = false; document.body.classList.add('noscroll'); renderQs(); }
+document.getElementById('qbtn').onclick = () => fragen.hidden ? openQs() : closePanels();
+document.getElementById('qclose').onclick = closePanels;
+fragen.addEventListener('click', e => {
+  const b = e.target.closest('.qclear'); if (!b) return;
+  const x = b.dataset.q; st.qs[x] = {on: false, ts: now()};
+  const sl = S.find(s => x === s.dataset.key || x.startsWith(s.dataset.key + '#')); if (sl) paintSlide(sl);
+  changed(); paintCards(); renderQs();
+});
+
+/* ---------- cloud dialog ---------- */
+const cmsg = document.getElementById('cmsg');
+function msg(t) { cmsg.textContent = t; }
+cbtn.onclick = () => {
+  closePanels(); cdlg.hidden = false; document.body.classList.add('noscroll');
+  document.getElementById('cuser').value = (cloud && cloud.user) || '';
+  document.getElementById('ccode').value = (cloud && cloud.code) || '';
+  document.getElementById('curl').value = (cloud && cloud.url) || '';
+  msg(cloud ? 'Verbunden als ' + cloud.user + '.' : 'Noch nicht verbunden. Alles bleibt auf diesem Gerät.');
+};
+document.getElementById('cclose').onclick = closePanels;
+document.getElementById('cgo').onclick = async () => {
+  const user = document.getElementById('cuser').value.trim().toLowerCase(), code = document.getElementById('ccode').value;
+  if (!/^[a-z0-9-]{1,32}$/.test(user)) { msg('Name: nur Kleinbuchstaben, Ziffern und Bindestrich.'); return; }
+  if (!code) { msg('Bitte den Familien-Code eingeben.'); return; }
+  cloud = {user, code, url: document.getElementById('curl').value.trim() || ''};
+  writeLS(CKEY, cloud); msg('Verbinde …'); await sync();
+  if (cbtn.dataset.s === 'ok') msg('Verbunden. Alles wird jetzt auch in der Cloud gespeichert.');
+};
+document.getElementById('coff').onclick = () => { cloud = null; try { localStorage.removeItem(CKEY); } catch (e) {} status('local'); msg('Getrennt. Alles bleibt auf diesem Gerät.'); };
+const cio = document.getElementById('cio');
+document.getElementById('cexport').onclick = async () => {
+  const s = JSON.stringify(st);
+  try { await navigator.clipboard.writeText(s); msg('Sicherung kopiert.'); } catch (e) { cio.hidden = false; cio.value = s; cio.select(); msg('Text unten markiert: kopieren und aufbewahren.'); }
+};
+document.getElementById('cimport').onclick = () => {
+  if (cio.hidden || !cio.value.trim()) { cio.hidden = false; cio.value = ''; cio.focus(); msg('Sicherung einfügen, dann noch einmal tippen.'); return; }
+  try { st = merge(st, JSON.parse(cio.value)); changed(); applyAll(); msg('Sicherung übernommen.'); cio.hidden = true; } catch (e) { msg('Das ist keine gültige Sicherung.'); }
+};
+
+/* ---------- navigation ---------- */
+document.getElementById('prev').onclick = () => show(cur - 1);
+document.getElementById('next').onclick = () => show(cur + 1);
+document.addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea')) return;
+  if (e.key === 'Escape') { closePanels(); return; }
+  if (!karte.hidden || !cdlg.hidden || !sterne.hidden || !fragen.hidden) return;
+  if (e.key === 'ArrowRight' || e.key === 'PageDown') { show(cur + 1); e.preventDefault(); }
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { show(cur - 1); e.preventDefault(); }
+});
+function fromHash() { const m = /^#s(\d+)$/.exec(location.hash); if (m) show(+m[1], true); else if (location.hash === '#karte') openKarte(); }
+window.addEventListener('hashchange', fromHash);
+
+applyAll();
+status(cloud ? 'busy' : 'local');
+if (/^#s\d+$/.test(location.hash)) fromHash(); else { const i0 = st.pos && st.pos.i ? st.pos.i : 0, k0 = keyOf(i0), s0 = st.seen[k0];
+  show(i0, true); if (s0) st.seen[k0] = s0; else delete st.seen[k0]; paintCards(); }
+karte.addEventListener('click', e => { const d = e.target.closest('.cse'); if (!d) return; const c = d.closest('[data-key]');
+  if (!c || !sOn(c.dataset.key)) return; e.preventDefault(); e.stopPropagation();
+  st.seen[c.dataset.key] = {on: false, ts: now()}; changed(); paintCards(); filterCards(); }, true);
+if (!/^#s\d+$/.test(location.hash)) { setView('liste'); openKarte(); }
+if (cloud) sync();
+}
+</script>
+<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#cf1f2c;color:#fff;font:700 13px Lexend,sans-serif;padding:4px 10px;border-radius:999px;pointer-events:none">TEST</div></body></html>
