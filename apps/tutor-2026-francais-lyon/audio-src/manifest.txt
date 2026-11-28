@@ -273,3 +273,4 @@ who/w2|WHO|C'est casse-gueule, mais c'est intéressant !|Das ist gefährlich, ab
 who/w3|WHO|Vous êtes prêts ? On y va !|Seid ihr bereit? Los geht's!
 who/w4|WHO|Qu'est-ce que tu en penses, Julien ?|Was hältst du davon, Julien?
 who/w5|WHO|Je trouve que c'est génial !|Ich finde, dass es genial ist!
+w/a-g-ce-moment-la-g|A|à ce moment-là|in diesem Augenblick

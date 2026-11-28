@@ -1626,6 +1626,12 @@
   "de": "Ich finde, dass es genial ist!"
  },
  {
+  "file": "lyon/w/a-g-ce-moment-la-g",
+  "kind": "Ausdruck",
+  "fr": "à ce moment-là",
+  "de": "in diesem Augenblick"
+ },
+ {
   "file": "lyon/title",
   "kind": "Text",
   "fr": "Une sortie à Lyon",

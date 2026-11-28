@@ -22,16 +22,22 @@ esac
 mkdir -p public/tutor/2026-francais-lyon public/tutor/2026-francais-lyon-test
 python3 -I patch_page.py "$HTML" public/tutor/2026-francais-lyon-test/index.html /tutor/2026-francais-lyon-test test
 [ "$MODE" = all ] && python3 -I patch_page.py "$HTML" public/tutor/2026-francais-lyon/index.html /tutor/2026-francais-lyon
-# the zip's audio list (the page's parent page reads it); audio files themselves come from make_audio.py
-if [ -n "$LIST" ] && [ -f "$LIST/audio-liste-lyon.json" ]; then
-  cp "$LIST"/audio-liste-lyon.json "$LIST"/audio-liste-lyon.csv public/tutor/2026-francais-lyon/audio/
-  python3 -I - "$LIST/audio-liste-lyon.json" public/tutor/2026-francais-lyon/audio <<'PY'
-import json, os, sys
-want = json.load(open(sys.argv[1], encoding="utf-8"))
-missing = [w["datei"] for w in want if not os.path.exists(os.path.join(sys.argv[2], w["datei"]))]
-print(f"audio: {len(want) - len(missing)} of {len(want)} files present" + (": MISSING " + ", ".join(missing[:10]) if missing else ""))
-PY
+# the zip's audio list (CSV, older zips also JSON); audio files themselves come from make_audio.py.
+# Also checks every audio file the page itself refers to (its word dictionary can name extra ones).
+if [ -n "$LIST" ] && [ -f "$LIST/audio-liste-lyon.csv" ]; then
+  cp "$LIST"/audio-liste-lyon.csv public/tutor/2026-francais-lyon/audio/
+  [ -f "$LIST/audio-liste-lyon.json" ] && cp "$LIST"/audio-liste-lyon.json public/tutor/2026-francais-lyon/audio/
 fi
+python3 -I - "$HTML" public/tutor/2026-francais-lyon/audio <<'PY'
+import csv, os, re, sys
+page, audio = sys.argv[1], sys.argv[2]
+want = set(re.findall(r"audio/(lyon/[^\"'\s<]+?\.mp3)", open(page, encoding="utf-8").read()))
+lst = os.path.join(audio, "audio-liste-lyon.csv")
+if os.path.exists(lst):
+    want |= {r["datei"] for r in csv.DictReader(open(lst, encoding="utf-8-sig"), delimiter=";")}
+missing = sorted(w for w in want if not os.path.exists(os.path.join(audio, w)))
+print(f"audio: {len(want) - len(missing)} of {len(want)} files present" + (": MISSING " + ", ".join(missing[:10]) + " (add to audio-src/manifest.txt, run make_audio.py)" if missing else ""))
+PY
 wrangler deploy
 echo "Test: https://jadnohra.com/tutor/2026-francais-lyon-test/"
 [ "$MODE" = all ] && echo "Live: https://jadnohra.com/tutor/2026-francais-lyon/" || echo "Live page unchanged."
