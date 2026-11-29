@@ -17,10 +17,15 @@
 .tu-other input{flex:1;min-width:0;font:18px "Atkinson Hyperlegible",system-ui,sans-serif;padding:10px 14px;border:2px solid #cbd6e4;border-radius:14px;background:transparent;color:inherit}
 .tu-other button{padding:10px 16px;font-size:1rem}
 .tu-cancel{display:block;margin:12px auto 0;padding:6px 16px;font-size:.95rem;border:0;color:#5b6575}
-#tu-chip{font:600 14px Lexend,system-ui,sans-serif;border:1.5px solid #cbd6e4;border-radius:999px;background:transparent;color:inherit;padding:2px 10px;min-height:34px;cursor:pointer;white-space:nowrap;flex:none}
-#tu-chip.tu-float{position:fixed;top:8px;right:8px;z-index:60;background:#fff;color:#1c2230}
+/* quiet name badge: colored initial + small muted name, no border; tap to switch */
+#tu-chip{display:inline-flex;align-items:center;gap:5px;flex:none;border:0;background:transparent;color:#5b6575;padding:2px 2px 2px 4px;min-height:0;min-width:0;cursor:pointer;
+  font:600 13px Lexend,system-ui,sans-serif;white-space:nowrap;opacity:.9}
+#tu-chip:hover{opacity:1;color:inherit;background:transparent}
+#tu-chip .tu-av{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font:700 12px Lexend,system-ui,sans-serif;flex:none}
+#tu-chip.tu-float{position:fixed;top:6px;right:8px;z-index:60}
+@media (max-width:480px){#tu-chip .tu-nm{display:none}}
 @media (prefers-color-scheme:dark){#tu-box{background:#1a1f28;color:#e7ecf3}#tu-box p{color:#9ba7b7}
-  .tu-names button,.tu-other input,.tu-other button,#tu-chip{border-color:#2b3340}#tu-chip.tu-float{background:#1a1f28;color:#e7ecf3}}
+  .tu-names button,.tu-other input,.tu-other button{border-color:#2b3340}#tu-chip{color:#9ba7b7}}
 </style>
 <script>
 (function () {
@@ -59,8 +64,12 @@
   }
   window.tutorPickUser = pick;
   function ready() {
-    var chip = document.createElement('button'); chip.id = 'tu-chip'; chip.type = 'button'; chip.title = 'Wer lernt hier? Antippen zum Wechseln';
-    chip.textContent = '👤 ' + (name || '?');
+    var chip = document.createElement('button'); chip.id = 'tu-chip'; chip.type = 'button';
+    chip.title = (name ? name + ' lernt hier. ' : '') + 'Antippen zum Wechseln'; chip.setAttribute('aria-label', 'Name: ' + (name || 'keiner') + ', wechseln');
+    var COLORS = {jad: '#1f4fbf', emy: '#8a3fc4', maya: '#0f7a5c', lena: '#c25a00'}, id = window.TUTOR_USER || '';
+    var hue = 0; for (var i = 0; i < id.length; i++) hue = (hue * 31 + id.charCodeAt(i)) % 360;
+    chip.innerHTML = '<span class="tu-av" style="background:' + (COLORS[id] || 'hsl(' + hue + ',55%,42%)') + '">' +
+      esc((name || '?').trim().charAt(0).toUpperCase()) + '</span><span class="tu-nm">' + esc(name || '') + '</span>';
     chip.addEventListener('click', function (e) { e.stopPropagation(); pick(true); });
     var bar = document.querySelector('.top');
     if (bar) bar.appendChild(chip); else { chip.className = 'tu-float'; document.body.appendChild(chip); }
