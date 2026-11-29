@@ -14,7 +14,7 @@ import pathlib, re, sys
 PICKER = (pathlib.Path(__file__).parent / "user_picker.html").read_text(encoding="utf-8")
 
 def add_picker(s):
-    if "tutor user picker" in s: return s
+    if "<!-- tutor profile" in s: return s
     return s.replace("<head>", "<head>\n" + PICKER, 1)
 
 if sys.argv[1] == "--picker-only":
@@ -84,11 +84,16 @@ if test:
     s = s.replace("</body>", '<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#cf1f2c;color:#fff;'
                   'font:700 13px Lexend,sans-serif;padding:4px 10px;border-radius:999px;pointer-events:none">TEST</div></body>', 1)
 # Per person: browser key gets "@<user>"; Emy also takes over what was saved on this device before names existed.
-s, k = re.subn(r"const KEY = ([^,;]+), CKEY", r"const KEY0 = \1, KEY = KEY0 + '@' + (window.TUTOR_USER || 'nobody'), CKEY", s, count=1)
+# Looking at someone else's progress (TUTOR_READONLY): start from their server record only, keep local scribbles
+# under a throwaway key, and never send anything to the server.
+s, k = re.subn(r"const KEY = ([^,;]+), CKEY",
+              r"const KEY0 = \1, KEY = KEY0 + '@' + (window.TUTOR_USER || 'nobody') + (window.TUTOR_READONLY ? '@look' : ''), CKEY", s, count=1)
 init = "let st = Object.assign(blank(), readLS(KEY) || {});"
-if not k or init not in s:
+push = "async function push(tries) {"
+if not k or init not in s or push not in s:
     print("warning: per-user storage patch did not apply")
-s = s.replace(init, "let st = Object.assign(blank(), readLS(KEY) || (window.TUTOR_USER === 'emy' ? readLS(KEY0) : null) || {});", 1)
+s = s.replace(init, "let st = Object.assign(blank(), (window.TUTOR_READONLY ? null : readLS(KEY) || (window.TUTOR_USER === 'emy' ? readLS(KEY0) : null)) || {});", 1)
+s = s.replace(push, push + " if (window.TUTOR_READONLY) return;", 1)
 s = add_picker(s)
 if n == 0: sys.exit("warning: '/api/state' not found in page; check the API URL")
 open(out, "w", encoding="utf-8").write(s)

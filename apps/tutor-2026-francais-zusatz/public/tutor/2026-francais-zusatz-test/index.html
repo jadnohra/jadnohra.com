@@ -1,84 +1,107 @@
 <!DOCTYPE html>
 <html lang="de"><head>
-<!-- tutor user picker: who is learning on this device? Inlined at the top of <head> by the build scripts.
-     Remembers the name in a cookie (path=/, two years) plus localStorage as a backup; no password.
-     Sets window.TUTOR_USER (server/storage id, e.g. "emy") and window.TUTOR_NAME (as typed, e.g. "Emy")
-     before the page's own scripts run. With no saved name it asks first and reloads after the choice. -->
+<!-- tutor profile. Inlined at the top of <head> by the build scripts; no password anywhere.
+     Who you are on this device: cookie tutor_user (two years) + localStorage backup. Asked once ("Wer bist du?").
+     Whose progress is shown: yours (✎, saved) or someone else's (👁, only looking; cookie tutor_view until the
+     browser closes). Top right shows "✎ Emy" or "👁 Maya"; tapping it opens one card with all names.
+     Sets, before the page's own scripts run:
+       window.TUTOR_ME        your id ("emy")            window.TUTOR_NAME  your name as typed ("Emy")
+       window.TUTOR_USER      whose progress is loaded   window.TUTOR_VIEW  that person's name
+       window.TUTOR_READONLY  true when looking at someone else's: the page then never saves. -->
 <style>
-#tu-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(10,14,22,.55);display:flex;align-items:center;justify-content:center;padding:16px;font:18px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
-#tu-box{background:#fff;color:#1c2230;border-radius:18px;padding:22px 22px 18px;max-width:420px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-#tu-box h2{margin:0 0 2px;font:700 1.6rem Lexend,system-ui,sans-serif}
-#tu-box p{margin:0;color:#5b6575}
-.tu-names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 14px}
-.tu-names button,.tu-other button,.tu-cancel{font:700 1.15rem Lexend,system-ui,sans-serif;padding:14px 10px;border-radius:14px;border:2px solid #cbd6e4;background:transparent;color:inherit;cursor:pointer}
+#tu-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(10,14,22,.45);display:flex;align-items:center;justify-content:center;padding:16px;font:18px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+#tu-box{background:#fff;color:#1c2230;border-radius:18px;padding:20px;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:calc(100vh - 32px);overflow:auto}
+#tu-box h2{margin:0 0 4px;font:700 1.5rem Lexend,system-ui,sans-serif}
+.tu-names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.tu-names button,.tu-other button{font:700 1.1rem Lexend,system-ui,sans-serif;padding:13px 8px;border-radius:14px;border:2px solid #cbd6e4;background:transparent;color:inherit;cursor:pointer}
 .tu-names button:hover,.tu-other button:hover{border-color:#1f4fbf;color:#1f4fbf}
-.tu-names button.cur{border-color:#1f4fbf;background:#1f4fbf;color:#fff}
+.tu-names button.cur{border-color:#1f4fbf;color:#1f4fbf;background:#eef3ff}
 .tu-other{display:flex;gap:8px}
 .tu-other input{flex:1;min-width:0;font:18px "Atkinson Hyperlegible",system-ui,sans-serif;padding:10px 14px;border:2px solid #cbd6e4;border-radius:14px;background:transparent;color:inherit}
 .tu-other button{padding:10px 16px;font-size:1rem}
-.tu-cancel{display:block;margin:12px auto 0;padding:6px 16px;font-size:.95rem;border:0;color:#5b6575}
-/* quiet name badge: colored initial + small muted name, no border; tap to switch */
-#tu-chip{display:inline-flex;align-items:center;gap:5px;flex:none;border:0;background:transparent;color:#5b6575;padding:2px 2px 2px 4px;min-height:0;min-width:0;cursor:pointer;
-  font:600 13px Lexend,system-ui,sans-serif;white-space:nowrap;opacity:.9}
-#tu-chip:hover{opacity:1;color:inherit;background:transparent}
-#tu-chip .tu-av{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font:700 12px Lexend,system-ui,sans-serif;flex:none}
-#tu-chip.tu-float{position:fixed;top:6px;right:8px;z-index:60}
-@media (max-width:480px){#tu-chip .tu-nm{display:none}}
-@media (prefers-color-scheme:dark){#tu-box{background:#1a1f28;color:#e7ecf3}#tu-box p{color:#9ba7b7}
-  .tu-names button,.tu-other input,.tu-other button{border-color:#2b3340}#tu-chip{color:#9ba7b7}}
+.tu-link{display:block;margin:4px auto 0;padding:6px 12px;font:600 14px Lexend,system-ui,sans-serif;border:0;background:transparent;color:#7a8494;cursor:pointer}
+/* the name, top right: end of the top bar, the page corner, or the list's progress line */
+#tu-chip,.tu-chip2{flex:none;border:0;background:transparent;color:#5b6575;padding:2px 4px;margin-left:auto;min-height:0;min-width:0;border-radius:6px;cursor:pointer;
+  font:600 13px Lexend,system-ui,sans-serif;white-space:nowrap;box-shadow:none}
+#tu-chip:hover,.tu-chip2:hover{color:#1c2230;background:transparent;border:0}
+#tu-chip.tu-float{position:fixed;top:6px;right:10px;z-index:60;background:rgba(255,255,255,.8)}
+@media (prefers-color-scheme:dark){#tu-box{background:#1a1f28;color:#e7ecf3}
+  .tu-names button,.tu-other input,.tu-other button{border-color:#2b3340}.tu-names button.cur{background:#1b2741;color:#8db4ff;border-color:#8db4ff}
+  #tu-chip,.tu-chip2{color:#9ba7b7}#tu-chip:hover,.tu-chip2:hover{color:#e7ecf3}#tu-chip.tu-float{background:rgba(17,21,28,.8)}}
 </style>
 <script>
 (function () {
-  var NAMES = ['Jad', 'Emy', 'Maya', 'Lena'];
+  var NAMES = ['Jad', 'Emy', 'Maya', 'Lena'], EDIT = '✎ ', LOOK = '👁 ';
   function slug(n) { return String(n).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 32); }
-  function load() {
-    var m = document.cookie.match(/(?:^|;\s*)tutor_user=([^;]*)/), v = '';
-    try { v = m ? decodeURIComponent(m[1]) : ''; } catch (e) {}
-    if (!v) { try { v = localStorage.getItem('tutor-user') || ''; } catch (e) {} }
-    return slug(v) ? v : '';
-  }
-  function save(n) {
-    document.cookie = 'tutor_user=' + encodeURIComponent(n) + '; path=/; max-age=63072000; samesite=lax';
-    try { localStorage.setItem('tutor-user', n); } catch (e) {}
-  }
-  var name = load();
-  window.TUTOR_NAME = name;
-  window.TUTOR_USER = name ? slug(name) : null;
+  function cookie(k) { var m = document.cookie.match(new RegExp('(?:^|;\\s*)' + k + '=([^;]*)')); try { return m ? decodeURIComponent(m[1]) : ''; } catch (e) { return ''; } }
+  function setCookie(k, v, maxAge) { document.cookie = k + '=' + encodeURIComponent(v) + '; path=/; samesite=lax' + (maxAge != null ? '; max-age=' + maxAge : ''); }
+  var me = cookie('tutor_user');
+  if (!me) { try { me = localStorage.getItem('tutor-user') || ''; } catch (e) {} }
+  if (!slug(me)) me = '';
+  var view = cookie('tutor_view');
+  if (!me || !slug(view) || slug(view) === slug(me)) view = '';
+
+  window.TUTOR_NAME = me; window.TUTOR_ME = me ? slug(me) : null;
+  window.TUTOR_VIEW = view || me; window.TUTOR_USER = me ? slug(view || me) : null;
+  window.TUTOR_READONLY = !!view;
+
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
-  function pick(canCancel) {
-    if (document.getElementById('tu-ov')) return;
+  function card(html, onPick) {
+    var old = document.getElementById('tu-ov'); if (old) old.remove();
     var ov = document.createElement('div'); ov.id = 'tu-ov';
-    ov.innerHTML = '<div id="tu-box" role="dialog" aria-modal="true" aria-label="Wer bist du?"><h2>Wer bist du?</h2>' +
-      '<p>Dann wird alles für dich gespeichert.</p><div class="tu-names">' +
-      NAMES.map(function (n) { return '<button data-n="' + n + '"' + (slug(n) === window.TUTOR_USER ? ' class="cur"' : '') + '>' + n + '</button>'; }).join('') +
-      '</div><form class="tu-other"><input name="n" maxlength="32" placeholder="Anderer Name" autocomplete="off" aria-label="Anderer Name"' +
-      (name && NAMES.indexOf(name) < 0 ? ' value="' + esc(name) + '"' : '') + '><button>OK</button></form>' +
-      (canCancel ? '<button class="tu-cancel">Abbrechen</button>' : '') + '</div>';
-    function choose(n) { n = String(n || '').trim(); if (!slug(n)) return; save(n); location.reload(); }
+    ov.innerHTML = '<div id="tu-box" role="dialog" aria-modal="true">' + html + '</div>';
     ov.addEventListener('click', function (e) {
-      var b = e.target.closest('button[data-n]'); if (b) { choose(b.dataset.n); return; }
-      if (e.target.closest('.tu-cancel')) ov.remove();
+      var b = e.target.closest('button[data-n]'); if (b) { onPick(b.dataset.n); return; }
+      if (e.target.closest('.tu-who')) { askWho(true); return; }
+      if (e.target === ov) ov.remove();                       // tap outside: close
     });
-    ov.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); choose(this.n.value); });
+    var f = ov.querySelector('form'); if (f) f.addEventListener('submit', function (e) { e.preventDefault(); onPick(this.n.value); });
     document.body.appendChild(ov);
   }
-  window.tutorPickUser = pick;
+  // first visit, or "Ich bin nicht …": who are you on this device?
+  function askWho(canClose) {
+    card('<h2>Wer bist du?</h2><div class="tu-names">' + NAMES.map(function (n) { return '<button data-n="' + n + '">' + n + '</button>'; }).join('') +
+      '</div><form class="tu-other"><input name="n" maxlength="32" placeholder="Anderer Name" autocomplete="off" aria-label="Anderer Name"><button>OK</button></form>',
+      function (n) {
+        n = String(n || '').trim(); if (!slug(n)) return;
+        setCookie('tutor_user', n, 63072000); try { localStorage.setItem('tutor-user', n); } catch (e) {}
+        setCookie('tutor_view', '', 0); location.reload();
+      });
+    if (!canClose) document.getElementById('tu-ov').style.background = 'rgba(10,14,22,.55)';
+  }
+  // the card behind the name: ✎ yourself, 👁 the others
+  function askView() {
+    var list = NAMES.slice(); if (list.indexOf(me) < 0) list.unshift(me);
+    card('<div class="tu-names">' + list.map(function (n) {
+      var mine = slug(n) === slug(me), cur = slug(n) === window.TUTOR_USER;
+      return '<button data-n="' + esc(n) + '"' + (cur ? ' class="cur"' : '') + '>' + (mine ? EDIT : LOOK) + esc(n) + '</button>';
+    }).join('') + '</div><button class="tu-link tu-who">Ich bin nicht ' + esc(me) + '</button>',
+      function (n) {
+        if (slug(n) === window.TUTOR_USER) { document.getElementById('tu-ov').remove(); return; }
+        if (slug(n) === slug(me)) setCookie('tutor_view', '', 0); else setCookie('tutor_view', n);
+        location.reload();
+      });
+  }
+  window.tutorPickUser = function () { if (me) askView(); else askWho(false); };
+
   function ready() {
-    var chip = document.createElement('button'); chip.id = 'tu-chip'; chip.type = 'button';
-    chip.title = (name ? name + ' lernt hier. ' : '') + 'Antippen zum Wechseln'; chip.setAttribute('aria-label', 'Name: ' + (name || 'keiner') + ', wechseln');
-    var COLORS = {jad: '#1f4fbf', emy: '#8a3fc4', maya: '#0f7a5c', lena: '#c25a00'}, id = window.TUTOR_USER || '';
-    var hue = 0; for (var i = 0; i < id.length; i++) hue = (hue * 31 + id.charCodeAt(i)) % 360;
-    chip.innerHTML = '<span class="tu-av" style="background:' + (COLORS[id] || 'hsl(' + hue + ',55%,42%)') + '">' +
-      esc((name || '?').trim().charAt(0).toUpperCase()) + '</span><span class="tu-nm">' + esc(name || '') + '</span>';
-    chip.addEventListener('click', function (e) { e.stopPropagation(); pick(true); });
+    if (!me) { askWho(false); return; }
+    var label = view ? LOOK + view : EDIT + me;
+    var title = view ? 'Du schaust ' + view + 's Stand an, es wird nichts geändert. Antippen zum Wechseln' : 'Dein Stand, wird gespeichert. Antippen zum Wechseln';
+    function open(e) { e.stopPropagation(); askView(); }
+    var chip = document.createElement('button'); chip.id = 'tu-chip'; chip.type = 'button'; chip.textContent = label; chip.title = title;
+    chip.addEventListener('click', open);
     var bar = document.querySelector('.top');
     if (bar) bar.appendChild(chip); else { chip.className = 'tu-float'; document.body.appendChild(chip); }
-    if (!window.TUTOR_USER) pick(false);
+    // the overview list covers the top bar: show the name there too, on the right of its progress line
+    var pr = document.getElementById('kprog');
+    if (pr) { var c2 = chip.cloneNode(true); c2.id = ''; c2.className = 'tu-chip2'; c2.style.cssText = 'float:right;margin:0 0 0 8px';
+      c2.addEventListener('click', open); pr.parentNode.insertBefore(c2, pr); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
 })();
 </script>
-<!-- /tutor user picker -->
+<!-- /tutor profile -->
 <meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TEST · Lyon mystérieux · Zusatztexte</title>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@700&family=Literata:opsz,wght@7..72,500&display=swap" rel="stylesheet">
