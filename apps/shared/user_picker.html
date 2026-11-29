@@ -22,8 +22,7 @@
 #tu-chip,.tu-chip2{flex:none;border:0;background:transparent;color:#5b6575;padding:2px 4px;margin-left:auto;min-height:0;min-width:0;border-radius:6px;cursor:pointer;
   font:600 13px Lexend,system-ui,sans-serif;white-space:nowrap;box-shadow:none}
 #tu-chip:hover,.tu-chip2:hover{color:#1c2230;background:transparent;border:0}
-#tu-chip.tu-float{position:fixed;top:6px;right:10px;z-index:60;background:rgba(255,255,255,.8)}
-@media (prefers-color-scheme:dark){#tu-box{background:#1a1f28;color:#e7ecf3}
+#tu-chip.tu-float{position:fixed;top:6px;right:10px;z-index:60;background:rgba(255,255,255,.8)}@media (prefers-color-scheme:dark){#tu-box{background:#1a1f28;color:#e7ecf3}
   .tu-names button,.tu-other input,.tu-other button{border-color:#2b3340}.tu-names button.cur{background:#1b2741;color:#8db4ff;border-color:#8db4ff}
   #tu-chip,.tu-chip2{color:#9ba7b7}#tu-chip:hover,.tu-chip2:hover{color:#e7ecf3}#tu-chip.tu-float{background:rgba(17,21,28,.8)}}
 </style>
@@ -91,10 +90,10 @@
     chip.addEventListener('click', open);
     var bar = document.querySelector('.top');
     if (bar) bar.appendChild(chip); else { chip.className = 'tu-float'; document.body.appendChild(chip); }
-    // the overview list covers the top bar: show the name there too, on the right of its progress line
-    var pr = document.getElementById('kprog');
-    if (pr) { var c2 = chip.cloneNode(true); c2.id = ''; c2.className = 'tu-chip2'; c2.style.cssText = 'float:right;margin:0 0 0 8px';
-      c2.addEventListener('click', open); pr.parentNode.insertBefore(c2, pr); }
+    // the overview list covers the top bar: show the name there too, top right, left of its ✕
+    var x = document.querySelector('#liste .ph .pclose, #kclose');
+    if (x) { var c2 = chip.cloneNode(true); c2.id = ''; c2.className = 'tu-chip2'; c2.style.margin = '0 2px 0 4px';
+      c2.addEventListener('click', open); x.parentNode.insertBefore(c2, x); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
 })();
