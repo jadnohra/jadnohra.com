@@ -43,6 +43,8 @@ if problems: sys.exit("build failed:\n  " + "\n  ".join(problems[:30]))
 
 data = {"pages": pages, "clips": {k: clips[k] for k in sorted(used)}, "dict": dic, "phrases": phrases}
 tpl = (ROOT / "v2/app.html").read_text(encoding="utf-8")
+# "Wer bist du?" name picker shared by all tutor sites
+tpl = tpl.replace("<head>", "<head>\n" + (ROOT.parent / "shared/user_picker.html").read_text(encoding="utf-8"), 1)
 for name, test in (("2026-francais-lyon-v2", False), ("2026-francais-lyon-v2-test", True)):
     cfg = {"base": f"/tutor/{name}", "audio": "/tutor/2026-francais-lyon/audio/",
            "key": "fr-v2-test-state" if test else "fr-v2-state", "test": test}

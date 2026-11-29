@@ -20,8 +20,8 @@ case "$SRC" in
 esac
 [ -f "${HTML:-}" ] || { echo "No public/francais/index.html found in $SRC"; exit 1; }
 mkdir -p public/tutor/2026-francais-lyon public/tutor/2026-francais-lyon-test
-python3 -I patch_page.py "$HTML" public/tutor/2026-francais-lyon-test/index.html /tutor/2026-francais-lyon-test test
-[ "$MODE" = all ] && python3 -I patch_page.py "$HTML" public/tutor/2026-francais-lyon/index.html /tutor/2026-francais-lyon
+python3 -I ../shared/patch_page.py "$HTML" public/tutor/2026-francais-lyon-test/index.html /tutor/2026-francais-lyon-test test
+[ "$MODE" = all ] && python3 -I ../shared/patch_page.py "$HTML" public/tutor/2026-francais-lyon/index.html /tutor/2026-francais-lyon
 # the zip's audio list (CSV, older zips also JSON); audio files themselves come from make_audio.py.
 # Also checks every audio file the page itself refers to (its word dictionary can name extra ones).
 if [ -n "$LIST" ] && [ -f "$LIST/audio-liste-lyon.csv" ]; then

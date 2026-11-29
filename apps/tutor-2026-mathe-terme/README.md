@@ -10,7 +10,7 @@ Update:
 - `./update.sh --test ~/Downloads/terme-site.zip`  try a new version on the test copy only
 - `./update.sh ~/Downloads/terme-site.zip`         put it live (rebuilds real page and test copy)
 
-`patch_page.py` adapts the page from the zip (API path, auto-save, hidden settings, start on the list,
+`../shared/patch_page.py` adapts the page from the zip (API path, auto-save, hidden settings, start on the list,
 tap-to-remove "gesehen" dot, test isolation). Original setup notes below.
 
 ---

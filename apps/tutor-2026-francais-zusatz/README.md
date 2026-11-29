@@ -6,7 +6,7 @@ Unlisted, from `francais-zusatz.zip` (the other conversation). Progress saves au
 - Test copy: https://jadnohra.com/tutor/2026-francais-zusatz-test/ (TEST badge, its own progress)
 
 Start page plus lumieres/, guignol/, canuts/, musee/, fallen/, eltern/. Each text page gets the same patches as the
-math workbook (patch_page.py: auto-save, no settings, start on the list, tap-to-unsee, test isolation).
+math workbook (../shared/patch_page.py: auto-save, no settings, start on the list, tap-to-unsee, test isolation).
 
 Audio: 827 clips, voice Denise (edge-tts), normal speed only (the pages slow playback down themselves).
 `python3 make_audio.py` reads `audio-src/audio-liste-zusatz.csv` and only regenerates what changed.

@@ -1,5 +1,76 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="de"><head>
+<!-- tutor user picker: who is learning on this device? Inlined at the top of <head> by the build scripts.
+     Remembers the name in a cookie (path=/, two years) plus localStorage as a backup; no password.
+     Sets window.TUTOR_USER (server/storage id, e.g. "emy") and window.TUTOR_NAME (as typed, e.g. "Emy")
+     before the page's own scripts run. With no saved name it asks first and reloads after the choice. -->
+<style>
+#tu-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(10,14,22,.55);display:flex;align-items:center;justify-content:center;padding:16px;font:18px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+#tu-box{background:#fff;color:#1c2230;border-radius:18px;padding:22px 22px 18px;max-width:420px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#tu-box h2{margin:0 0 2px;font:700 1.6rem Lexend,system-ui,sans-serif}
+#tu-box p{margin:0;color:#5b6575}
+.tu-names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 14px}
+.tu-names button,.tu-other button,.tu-cancel{font:700 1.15rem Lexend,system-ui,sans-serif;padding:14px 10px;border-radius:14px;border:2px solid #cbd6e4;background:transparent;color:inherit;cursor:pointer}
+.tu-names button:hover,.tu-other button:hover{border-color:#1f4fbf;color:#1f4fbf}
+.tu-names button.cur{border-color:#1f4fbf;background:#1f4fbf;color:#fff}
+.tu-other{display:flex;gap:8px}
+.tu-other input{flex:1;min-width:0;font:18px "Atkinson Hyperlegible",system-ui,sans-serif;padding:10px 14px;border:2px solid #cbd6e4;border-radius:14px;background:transparent;color:inherit}
+.tu-other button{padding:10px 16px;font-size:1rem}
+.tu-cancel{display:block;margin:12px auto 0;padding:6px 16px;font-size:.95rem;border:0;color:#5b6575}
+#tu-chip{font:600 14px Lexend,system-ui,sans-serif;border:1.5px solid #cbd6e4;border-radius:999px;background:transparent;color:inherit;padding:2px 10px;min-height:34px;cursor:pointer;white-space:nowrap;flex:none}
+#tu-chip.tu-float{position:fixed;top:8px;right:8px;z-index:60;background:#fff;color:#1c2230}
+@media (prefers-color-scheme:dark){#tu-box{background:#1a1f28;color:#e7ecf3}#tu-box p{color:#9ba7b7}
+  .tu-names button,.tu-other input,.tu-other button,#tu-chip{border-color:#2b3340}#tu-chip.tu-float{background:#1a1f28;color:#e7ecf3}}
+</style>
+<script>
+(function () {
+  var NAMES = ['Jad', 'Emy', 'Maya', 'Lena'];
+  function slug(n) { return String(n).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 32); }
+  function load() {
+    var m = document.cookie.match(/(?:^|;\s*)tutor_user=([^;]*)/), v = '';
+    try { v = m ? decodeURIComponent(m[1]) : ''; } catch (e) {}
+    if (!v) { try { v = localStorage.getItem('tutor-user') || ''; } catch (e) {} }
+    return slug(v) ? v : '';
+  }
+  function save(n) {
+    document.cookie = 'tutor_user=' + encodeURIComponent(n) + '; path=/; max-age=63072000; samesite=lax';
+    try { localStorage.setItem('tutor-user', n); } catch (e) {}
+  }
+  var name = load();
+  window.TUTOR_NAME = name;
+  window.TUTOR_USER = name ? slug(name) : null;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
+  function pick(canCancel) {
+    if (document.getElementById('tu-ov')) return;
+    var ov = document.createElement('div'); ov.id = 'tu-ov';
+    ov.innerHTML = '<div id="tu-box" role="dialog" aria-modal="true" aria-label="Wer bist du?"><h2>Wer bist du?</h2>' +
+      '<p>Dann wird alles für dich gespeichert.</p><div class="tu-names">' +
+      NAMES.map(function (n) { return '<button data-n="' + n + '"' + (slug(n) === window.TUTOR_USER ? ' class="cur"' : '') + '>' + n + '</button>'; }).join('') +
+      '</div><form class="tu-other"><input name="n" maxlength="32" placeholder="Anderer Name" autocomplete="off" aria-label="Anderer Name"' +
+      (name && NAMES.indexOf(name) < 0 ? ' value="' + esc(name) + '"' : '') + '><button>OK</button></form>' +
+      (canCancel ? '<button class="tu-cancel">Abbrechen</button>' : '') + '</div>';
+    function choose(n) { n = String(n || '').trim(); if (!slug(n)) return; save(n); location.reload(); }
+    ov.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-n]'); if (b) { choose(b.dataset.n); return; }
+      if (e.target.closest('.tu-cancel')) ov.remove();
+    });
+    ov.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); choose(this.n.value); });
+    document.body.appendChild(ov);
+  }
+  window.tutorPickUser = pick;
+  function ready() {
+    var chip = document.createElement('button'); chip.id = 'tu-chip'; chip.type = 'button'; chip.title = 'Wer lernt hier? Antippen zum Wechseln';
+    chip.textContent = '👤 ' + (name || '?');
+    chip.addEventListener('click', function (e) { e.stopPropagation(); pick(true); });
+    var bar = document.querySelector('.top');
+    if (bar) bar.appendChild(chip); else { chip.className = 'tu-float'; document.body.appendChild(chip); }
+    if (!window.TUTOR_USER) pick(false);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
+})();
+</script>
+<!-- /tutor user picker -->
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zusatztext 4: Le mystère du musée Lumière</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;700&family=Lexend:wght@700&family=Literata:ital,opsz,wght@0,7..72,500;1,7..72,500&display=swap" rel="stylesheet">
@@ -704,13 +775,13 @@ document.addEventListener('click', e => {
 </script><script>{
 /* ---------- state: saved on this device, optionally synced to Cloudflare ---------- */
 const APP = window.APP_ID || 'terme';
-const KEY = APP + '-state-v1', CKEY = 'terme-cloud-v1';
+const KEY0 = APP + '-state-v1', KEY = KEY0 + '@' + (window.TUTOR_USER || 'nobody'), CKEY = 'terme-cloud-v1';
 const now = () => Date.now();
 const blank = () => ({v: 1, pos: {i: 0, ts: 0}, stars: {}, notes: {}, ans: {}, seen: {}, traps: {}, qs: {}, done: {}});
 const readLS = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
 const writeLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-let st = Object.assign(blank(), readLS(KEY) || {});
-let cloud = {user: 'default', code: 'open', url: ''};           // {user, code, url}
+let st = Object.assign(blank(), readLS(KEY) || (window.TUTOR_USER === 'emy' ? readLS(KEY0) : null) || {});
+let cloud = window.TUTOR_USER ? {user: window.TUTOR_USER, code: 'open', url: ''} : null;           // {user, code, url}
 let rev = '', timer = null, syncing = false, again = false;
 
 function merge(a, b) {               // per item: newest wins

@@ -19,10 +19,10 @@ cp "$PUB/audio/audio-liste-zusatz.csv" audio-src/
 build() {  # $1 = folder name under /tutor/, $2 = test flag
   local base="/tutor/$1" out="public/tutor/$1"
   mkdir -p "$out"
-  sed 's|<head>|<head><meta name="robots" content="noindex, nofollow">|' "$PUB/index.html" > "$out/index.html"
+  python3 -I ../shared/patch_page.py --picker-only "$PUB/index.html" "$out/index.html"
   [ -n "$2" ] && sed -i '' -e 's|<title>|<title>TEST · |' -e 's|</body>|<div style="position:fixed;left:8px;bottom:8px;background:#cf1f2c;color:#fff;font:700 13px sans-serif;padding:4px 10px;border-radius:999px">TEST</div></body>|' "$out/index.html"
   for t in lumieres guignol canuts musee fallen eltern; do
-    mkdir -p "$out/$t"; python3 -I patch_page.py "$PUB/$t/index.html" "$out/$t/index.html" "$base" $2
+    mkdir -p "$out/$t"; python3 -I ../shared/patch_page.py "$PUB/$t/index.html" "$out/$t/index.html" "$base" $2
   done
 }
 build 2026-francais-zusatz-test test

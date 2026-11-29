@@ -1,11 +1,29 @@
 """Patch the workbook page from terme-site.zip for jadnohra.com.
 
 usage: patch_page.py <source index.html> <output index.html> <base path> [test]
-  base path: e.g. /tutor/2026-francais-lyon  or  /tutor/2026-francais-lyon-test
+       patch_page.py --picker-only <source.html> <output.html>   (start pages: only the name picker)
+  base path: e.g. /tutor/2026-mathe-terme  or  /tutor/2026-francais-lyon-test
+
+Shared by all tutor sites (math, French, Zusatz). Each person's progress is stored apart: the page asks
+"Wer bist du?" once per device (shared/user_picker.html, cookie) and saves as that user on the server and
+under its own browser key. Progress saved before names existed (user "default") belongs to Emy.
   test:      give the page its own browser storage and a TEST badge, so trying it
              never touches the real progress.
 """
-import sys
+import pathlib, re, sys
+PICKER = (pathlib.Path(__file__).parent / "user_picker.html").read_text(encoding="utf-8")
+
+def add_picker(s):
+    if "tutor user picker" in s: return s
+    return s.replace("<head>", "<head>\n" + PICKER, 1)
+
+if sys.argv[1] == "--picker-only":
+    page = open(sys.argv[2], encoding="utf-8").read()
+    if '<meta name="robots"' not in page:
+        page = page.replace("<head>", '<head><meta name="robots" content="noindex, nofollow">', 1)
+    open(sys.argv[3], "w", encoding="utf-8").write(add_picker(page))
+    sys.exit(0)
+
 src, out, base = sys.argv[1], sys.argv[2], sys.argv[3]
 test = len(sys.argv) > 4 and sys.argv[4] == "test"
 s = open(src, encoding="utf-8").read()
@@ -14,9 +32,9 @@ s = s.replace("'/api/state'", "'" + base + "/api/state'")
 s = s.replace("placeholder=\"/api/state\"", "placeholder=\"" + base + "/api/state\"")
 if '<meta name="robots"' not in s:
     s = s.replace("<head>", '<head><meta name="robots" content="noindex, nofollow">', 1)
-# No settings: always save to the server as learner "default" (the browser keeps a local copy too),
+# No settings: always save to the server as the person chosen in the name picker (the browser keeps a local copy too),
 # and hide the cloud button and its dialog.
-auto = "let cloud = {user: 'default', code: 'open', url: ''};"
+auto = "let cloud = window.TUTOR_USER ? {user: window.TUTOR_USER, code: 'open', url: ''} : null;"
 s = s.replace("</style></head>", "#cbtn,#cloud{display:none!important}</style></head>", 1)
 if "let cloud = readLS(CKEY);" in s:
     s = s.replace("let cloud = readLS(CKEY);", auto, 1)
@@ -65,6 +83,13 @@ if test:
     s = s.replace("<title>", "<title>TEST · ", 1)
     s = s.replace("</body>", '<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#cf1f2c;color:#fff;'
                   'font:700 13px Lexend,sans-serif;padding:4px 10px;border-radius:999px;pointer-events:none">TEST</div></body>', 1)
+# Per person: browser key gets "@<user>"; Emy also takes over what was saved on this device before names existed.
+s, k = re.subn(r"const KEY = ([^,;]+), CKEY", r"const KEY0 = \1, KEY = KEY0 + '@' + (window.TUTOR_USER || 'nobody'), CKEY", s, count=1)
+init = "let st = Object.assign(blank(), readLS(KEY) || {});"
+if not k or init not in s:
+    print("warning: per-user storage patch did not apply")
+s = s.replace(init, "let st = Object.assign(blank(), readLS(KEY) || (window.TUTOR_USER === 'emy' ? readLS(KEY0) : null) || {});", 1)
+s = add_picker(s)
 if n == 0: sys.exit("warning: '/api/state' not found in page; check the API URL")
 open(out, "w", encoding="utf-8").write(s)
 print(f"built {out} ({'test' if test else 'live'}, {n} API URL)")

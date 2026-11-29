@@ -19,8 +19,8 @@ case "$SRC" in
 esac
 [ -f "${HTML:-}" ] || { echo "No public/index.html found in $SRC"; exit 1; }
 mkdir -p public/tutor/2026-mathe-terme public/tutor/2026-mathe-terme-test
-python3 -I patch_page.py "$HTML" public/tutor/2026-mathe-terme-test/index.html /tutor/2026-mathe-terme-test test
-[ "$MODE" = all ] && python3 -I patch_page.py "$HTML" public/tutor/2026-mathe-terme/index.html /tutor/2026-mathe-terme
+python3 -I ../shared/patch_page.py "$HTML" public/tutor/2026-mathe-terme-test/index.html /tutor/2026-mathe-terme-test test
+[ "$MODE" = all ] && python3 -I ../shared/patch_page.py "$HTML" public/tutor/2026-mathe-terme/index.html /tutor/2026-mathe-terme
 wrangler deploy
 echo "Test: https://jadnohra.com/tutor/2026-mathe-terme-test/"
 [ "$MODE" = all ] && echo "Live: https://jadnohra.com/tutor/2026-mathe-terme/" || echo "Live page unchanged."

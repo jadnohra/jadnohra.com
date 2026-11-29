@@ -141,10 +141,12 @@ const now = () => Date.now();
 const sid = n => 'lyon/s' + String(n).padStart(2, '0');
 
 /* ---------- state: this device + server, merged per item (newest wins) ---------- */
-const KEY = C.key, blank = () => ({stars: {}, qs: {}, done: {}, seen: {}, pos: {i: 0, ts: 0}});
+// one learner per browser key and server record: USER comes from the name picker (shared/user_picker.html)
+const USER = window.TUTOR_USER, KEY = C.key + '@' + (USER || 'nobody'), blank = () => ({stars: {}, qs: {}, done: {}, seen: {}, pos: {i: 0, ts: 0}});
 const readLS = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
 const writeLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-let st = Object.assign(blank(), readLS(KEY) || {}), rev = '', timer = null, syncing = false, again = false;
+// progress saved before names existed belongs to Emy
+let st = Object.assign(blank(), readLS(KEY) || (USER === 'emy' ? readLS(C.key) : null) || {}), rev = '', timer = null, syncing = false, again = false;
 function merge(a, b) {
   const o = blank();
   o.pos = ((a.pos && a.pos.ts) || 0) >= ((b.pos && b.pos.ts) || 0) ? a.pos : b.pos;
@@ -156,7 +158,7 @@ function merge(a, b) {
 }
 const on = (m, k) => !!(st[m][k] && st[m][k].on);
 const seenOn = k => !!(st.seen[k] && st.seen[k].on !== false);
-const api = () => C.base + '/api/state?user=default';
+const api = () => C.base + '/api/state?user=' + encodeURIComponent(USER);
 async function pull() {
   const r = await fetch(api(), {cache: 'no-store'}); if (!r.ok) throw new Error('http ' + r.status);
   const j = await r.json(); rev = j.rev || '';
@@ -169,6 +171,7 @@ async function push(tries) {
   rev = (await r.json()).rev || '';
 }
 async function sync() {
+  if (!USER) return;                       // nobody chosen yet: the name picker is showing
   if (syncing) { again = true; return; } syncing = true;
   try { await pull(); await push(0); } catch (e) {}
   syncing = false; if (again) { again = false; sync(); }
