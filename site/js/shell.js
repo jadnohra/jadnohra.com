@@ -85,4 +85,27 @@
       }
     }
   }
+
+  // Neon touches (styles in editor.css): cursor after the page title, a bar before list labels
+  // like "Posts:", and dates at the start of list lines ("* 2026-03-08 ...") in the second accent.
+  var main = document.querySelector('.content, .content-wide');
+  if (main) {
+    var title = main.querySelector('h1, h2');
+    if (title) title.classList.add('tt');
+    var ps = main.querySelectorAll('p');
+    for (var n = 0; n < ps.length; n++) {
+      var p = ps[n], txt = p.textContent.trim();
+      if (!p.className && txt.length < 40 && /:$/.test(txt) && p.children.length === 0) p.classList.add('lab');
+      if (/\bsub\b/.test(p.className) && p.firstChild && p.firstChild.nodeType === 3) {
+        var m = /^(\s*\*\s*)(\d{4}-\d{2}-\d{2})(\s)/.exec(p.firstChild.nodeValue);
+        if (m) {
+          p.firstChild.nodeValue = p.firstChild.nodeValue.slice(m[0].length);
+          var d = document.createElement('span'); d.className = 'date'; d.textContent = m[2];
+          p.insertBefore(document.createTextNode(m[3]), p.firstChild);
+          p.insertBefore(d, p.firstChild);
+          p.insertBefore(document.createTextNode(m[1]), p.firstChild);
+        }
+      }
+    }
+  }
 })();
