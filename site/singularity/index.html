@@ -20,10 +20,9 @@
 /* compact: "* " hangs, title and detail lines start 2ch in (under the date) */
 .content p.item { margin-bottom: 0.8rem; padding-left: 2ch; text-indent: -2ch; }
 .item .m { display: block; text-indent: 0; color: #888; font-size: 11px; line-height: 1.6; }
-.item .post { display: block; text-indent: 0; margin-top: 4px; padding-left: 2ch; }
-.item .post a { color: #111; font-size: 13px; }
-.item .post .m { padding-left: 2ch; }
-.item .post .q { color: #555; font-size: 12px; font-style: italic; }
+/* the LinkedIn post about a preprint: its own row, indented under it, so it highlights and clicks on its own */
+.content p.item.postrow { margin-top: -0.4rem; padding-left: 4ch; text-indent: -2ch; }
+.postrow .q { color: #555; font-size: 12px; font-style: italic; }
 </style>
 </head>
 <body data-page="singularity">
@@ -38,7 +37,8 @@
 <p class="sub item">* 2016-10-08 <a href="/singularity/simple-brutal-definition-of-intelligence/">A Simple (and Brutal) Definition of Intelligence</a><span class="m">95 reactions · 140 comments</span></p>
 
 <p>Preprints:</p>
-<p class="sub item">* 2026-11-25 <a href="https://ai.vixra.org/abs/2611.0062" title="Measuring Science in Bits, Watts and Lifetimes: The Universal Genius Is Back, and It Is Not Human">Measuring Science in Bits, Watts and Lifetimes</a><span class="m">ai.viXra · 371 downloads</span><span class="post"><span class="arrow">↳</span> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531200898220437504/">LinkedIn post</a> <span class="q">“no human has been a universal genius since 1750”</span><span class="m">11,674 impressions · 43 reactions · 33 comments · 4 reposts · 24 saves</span></span></p>
+<p class="sub item">* 2026-11-25 <a href="https://ai.vixra.org/abs/2611.0062" title="Measuring Science in Bits, Watts and Lifetimes: The Universal Genius Is Back, and It Is Not Human">Measuring Science in Bits, Watts and Lifetimes</a><span class="m">ai.viXra · 371 downloads</span></p>
+<p class="sub item postrow"><span class="arrow">↳</span> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531200898220437504/">LinkedIn post</a> <span class="q">“no human has been a universal genius since 1750”</span><span class="m">11,674 impressions · 43 reactions · 33 comments · 4 reposts · 24 saves</span></p>
 <p class="sub item">* 2026-11-06 <a href="https://ai.vixra.org/abs/2611.0015" title="Black Magic as the Measure of the Singularity, and Its Resource-Bounded Limits">Black Magic as the Measure of the Singularity</a><span class="m">ai.viXra · 64 downloads</span></p>
 <p class="sub item">* 2026-06-30 <a href="https://ai.vixra.org/abs/2606.0081" title="Learned Control as the Next PID, and Its Information-Theoretic Limits">Learned Control as the Next PID</a><span class="m">ai.viXra · 171 downloads</span></p>
 <p class="sub">* <a href="https://ai.vixra.org/author/jad_nohra">All preprints on ai.viXra</a></p>
