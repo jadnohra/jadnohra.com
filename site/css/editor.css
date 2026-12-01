@@ -133,7 +133,7 @@ blockquote {
 }
 
 /* ---------- neon touches (accent colors are set once here) ---------- */
-:root { --accent: #e0559b; --accent-2: #8a6676; }
+:root { --accent: #4f86e8; --accent-2: #62748c; }
 .tab.active { border-bottom-color: var(--accent); }
 /* blinking cursor after each page's title (shell.js marks the heading) */
 .tt::after { content: ""; display: inline-block; width: 0.6em; height: 1em; margin-left: 6px; vertical-align: -2px;
