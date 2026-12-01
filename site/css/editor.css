@@ -146,11 +146,12 @@ blockquote {
 .arrow { color: #111; font-weight: 700; }
 /* hover / selection look like a terminal: terminal-black rectangle, terminal-green text, square corners */
 .content a { border-radius: 0; }
-.content a:hover { background: var(--term-bg); color: var(--accent); text-decoration-color: var(--accent); }
-.content a:has(img):hover { background: none; }
+.content a:hover, .content a:hover * { background: var(--term-bg); color: var(--accent) !important; text-decoration-color: var(--accent); }
+.content a:has(img):hover, .content a:has(img):hover * { background: none; }
 ::selection { background: var(--term-bg); color: var(--accent); }
 /* whole list rows are clickable (shell.js): hovering a row turns its whole rectangle into terminal text */
 .rowlink { cursor: pointer; border-radius: 0; }
-.rowlink:hover { background: var(--term-bg); box-shadow: 0 0 0 5px var(--term-bg); color: var(--accent); }
-.rowlink:hover a, .rowlink:hover .date, .rowlink:hover .m, .rowlink:hover .q, .rowlink:hover .arrow { color: var(--accent); text-decoration-color: var(--accent); }
-.rowlink:hover a:hover { background: none; }
+/* the box extends sideways only, so it never covers the line above or below */
+.rowlink:hover { background: var(--term-bg); box-shadow: 6px 0 0 var(--term-bg), -6px 0 0 var(--term-bg); color: var(--accent); }
+.rowlink:hover * { color: var(--accent) !important; text-decoration-color: var(--accent); }
+.rowlink:hover a:hover, .rowlink:hover a:hover * { background: none; }
