@@ -133,11 +133,11 @@ blockquote {
 }
 
 /* ---------- neon touches (accent colors are set once here) ---------- */
-:root { --accent: #e0559b; --accent-2: #a8195c; }
+:root { --accent: #e0559b; --accent-2: #8a6676; }
 .tab.active { border-bottom-color: var(--accent); }
 /* blinking cursor after each page's title (shell.js marks the heading) */
 .tt::after { content: ""; display: inline-block; width: 0.6em; height: 1em; margin-left: 6px; vertical-align: -2px;
-  background: var(--accent); animation: tt-blink 1.1s steps(1) infinite; }
+  background: #111; animation: tt-blink 1.1s steps(1) infinite; }
 @keyframes tt-blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .tt::after { animation: none; } }
 /* short bar before list labels like "Posts:" / "Preprints:" (shell.js marks them) */
