@@ -10,11 +10,15 @@ import html, json, pathlib, re, shutil
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent / "site" / "singularity"
 
+# reactions/comments as shown on LinkedIn on STATS_AS_OF (LinkedIn shows no view counts for articles this old;
+# its comment count includes deleted or hidden comments, so it is higher than the comments copied here)
+STATS_AS_OF = "December 2026"
+
 ARTICLES = [
     {"src": "linkedin-intelligence-2016.json", "cover": "intelligence-cover.jpg", "page": "simple-brutal-definition-of-intelligence",
-     "credit": "https://pixabay.com/en/users/stevepb-282134/"},
+     "credit": "https://pixabay.com/en/users/stevepb-282134/", "reactions": 95, "comments": 140},
     {"src": "linkedin-self-consciousness-2017.json", "cover": "self-consciousness-cover.jpg", "page": "self-consciousness-is-a-wild-goose-chase",
-     "credit": "https://pixabay.com/en/black-and-white-ball-mirroring-1260282/"},
+     "credit": "https://pixabay.com/en/black-and-white-ball-mirroring-1260282/", "reactions": 44, "comments": 36},
 ]
 
 STYLE = """<style>
@@ -104,6 +108,7 @@ def page(a, d):
 <div class="content">
 <h1>{html.escape(title)}</h1>
 <p class="article-date">{d['published']} · Originally published on <a href="{url}">LinkedIn</a> ↗ · Part of <a href="/singularity/">Singularity Watch</a></p>
+<p class="article-date">On LinkedIn: {a['reactions']} reactions · {a['comments']} comments (as of {STATS_AS_OF})</p>
 <div class="article-img">
 <img src="cover.jpg" alt="{html.escape(title)}">
 <div class="credit">Photo: <a href="{a['credit']}">Pixabay</a></div>
