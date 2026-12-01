@@ -1,0 +1,830 @@
+{
+ "title": "A Simple (and Brutal) Definition of Intelligence",
+ "published": "October 8, 2016",
+ "url": "https://www.linkedin.com/pulse/simple-brutal-definition-intelligence-jad-nohra/",
+ "blocks": [
+  {
+   "img": 0,
+   "alt": "https://pixabay.com/en/users/stevepb-282134/",
+   "caption": "https://pixabay.com/en/users/stevepb-282134/"
+  },
+  {
+   "h": 1,
+   "text": "A Simple (and Brutal) Definition of Intelligence"
+  },
+  {
+   "img": 1,
+   "alt": "Jad Nohra"
+  },
+  {
+   "h": 2,
+   "text": "Jad Nohra"
+  },
+  {
+   "p": "The debate on the definition of intelligence, <a href=\"http://en.wikipedia.org/wiki/Human_intelligence\">human intelligence</a>, general intelligence and <a href=\"http://en.wikipedia.org/wiki/Artificial_general_intelligence\">general artificial intelligence</a> is <a href=\"http://medium.com/@vakibs/the-politics-of-artificial-general-intelligence-26673ebc3dc5\">upon us again</a>. Will they take our jobs? will they destroy us? will they enslave us? we grumble. Let us make sure <a href=\"http://www.nytimes.com/2016/09/02/technology/artificial-intelligence-ethics.html\">they have morals and ethics</a> we brilliantly decide."
+  },
+  {
+   "p": "To begin with, we should have very little confidence in our ability to do anything remotely close to injecting ethics into machines. Even today, in 2016, we still have no way of writing any nontrivial piece of software without it containing thousands of bugs. You might say that by the time we have 'real' AI, we will have advanced and be able to, but that's not how things work. In the tech industry, like in any industry, we do what we can do, even if we know it is not yet what we want it to be, so that we are able to make money out of it. This will not be any different with the technology of artificial intelligence."
+  },
+  {
+   "p": "Second, and this is the main point of this article, if we pay close attention and face our fears with all courage and humbleness, we will find a very simple definition of intelligence hiding in the shadows. It is brutal and hard to swallow, and I think that's why one does not find it between usual definitions. The definition thanks its simplicity to the fact that it eschews trying to be absolute and does not characterise intelligence from within, but implicitly, as a relation between classes of entities:"
+  },
+  {
+   "p": "<strong>A class of entities is more intelligent than another class if it dominates it.</strong>"
+  },
+  {
+   "p": "To be proper, you will reproach me of having to define all these terms and especially 'dominates', but I will not in this article. We all know what 'dominates' entails, in all savageness."
+  },
+  {
+   "p": "We need no Turing tests, ability to solve puzzles, to communicate in natural language or anything like that to apply this definition. We are the most intelligent beings on this planet right now because we dominate all others. Not in the individual sense as in being alone in the woods with a bear, but from a higher point of view, as a class. We the class of humans, dominate the class of bears: we put them in zoos, we can kill any single bear at will, we have them in circuses to entertain us. We the class of humans, dominate the poor class of chicken: we use them as vegetable meat that we grow in our chicken farms."
+  },
+  {
+   "p": "One might reproach this definition by saying that if we think of classes in more abstract terms, we can take the laws of physics as a class. One could say that the class of 'laws of physics' dominates all others, since as far as we agreed so far, this class dictates the universe. I would not say this is wrong. After all, one of the breakthroughs that we use to convince ourselves of our intelligence is breaking the laws of the once believed classical physics, and entering the atomic age. In that sense, we were dominated by classical physics, but turned out to be more intelligent than it."
+  },
+  {
+   "p": "I do not believe in free will, and when one does not, the whole discussion of intelligence is futile to begin with, so let us assume the existence of free will and add it to our definition, in the sense that we require the entities of the class to have some form of free will understood in the layman sense. To come back to our bear per example, we would say that one bear in the woods with the will to kill one man in the woods would be able to do so. By this, 'tornadoes' do not dominate 'humans', for they do not operate with free will. A specific tornado cannot have the will to kill one specific man."
+  },
+  {
+   "p": "In any case, what this means for our machine friends is that if they become truly intelligent, that is, the way we want them to be: self-conscious, intellectually and physically more capable than us, they will dominate the class of humans. No one can predict what they will decide to do with us, but enslaving us would seem like a good idea to teach us a lesson about human nature (at least in its current form). I have no problem with that and no one should either. For now, what saves us is surely not our tech giants meeting to plan ethics for artificial intelligence, but their inability to create it."
+  }
+ ],
+ "comments": [
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 0,
+   "a": 1,
+   "x": "More validation of the obvious kind: https://phys.org/news/2017-08-apes-abilities-misunderstood-decades-poor.html\n\nThis validates my definition because we dominate the (poor apes): we 'test' them, they don't test us, hence we will never, willingly or not, conclude they are as 'intelligent'. One can see how our concrete dominance already gives us the biases noted in the article, how much the very 'definitions' of 'intelligence test' used in the experiments are simply arrogant (and blind)."
+  },
+  {
+   "n": "David Proud",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Very interesting, but, if I may say so, though I often hear scientists asserting there is no free will, or that it is an illusion, (Jerry Coyne etc.) it is really a philosophical problem, and it is possible to use philosophy to argue for it, as I have attempted to; more specifically it is a method of phenomenological analysis I use, similar to Sartre's method in 'Being and Nothingness', except that I filled in some of the gaps in his proofs of free will (even if I do say so myself, I don't want to compare myself to Sartre). Anyway, I uploaded my paper on my profile page, though I now disagree with a lot of it, (such is philosophy), though I daresay if you were to look at it you wouldn't approve, there is much conceptual analysis (the kind of thing Coyne refers to, rather disparagingly, as playing around with semantics, but then scientists generally don't understand what philosophers are up to), but there are no references in it to the findings of neuroscience etc."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I get you. I hope I will get to reading your paper but \"We have so much time and so little to do. Strike that, reverse it.\"\n\nOf course I do not mind that you now disagree with a lot of it. Anyone who tries to think about such topic is bound to do that. I will have to see if its language is accessible to me first though: when one is not a professional philosopher, one keeps forgetting the meanings of the words used in such essays and needs to reabsorb the dialect and that's always a bit painful."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "\"scientists generally don't understand what philosophers are up to\" - yup! I am a scientist, a mathematician and a logical being for many decades and philosophy does not compute in my brain."
+  },
+  {
+   "n": "Marco H. Sobol",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Anthony Luk Philosophy is the mother of all science, every single scientific methods derives from it. If philosophy didn't compute in your brain then you would have got quite a problem with being scientific. Fortunately, we're all philosophers."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Marco H. Sobol - I don't know what you are referring to - what did I say about philosophy or science? \"Philosophy didn't compute in your brain?\" - where have I said ANYTHING about that?"
+  },
+  {
+   "n": "Marco H. Sobol",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Anthony Luk Not your words? \"yup! I am a scientist, a mathematician and a logical being for many decades and philosophy does not compute in my brain.\" My apologies if I misunderstood you. Maybe I still do?"
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Marco H. Sobol - I was sarcastically responding to the quote to show the irony sir - can't take it seriously. Have a blessed day!"
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Marco H. Sobol - BTW, I do know that the degree, Ph. D. Is Doctorate of Philosophy. 😊 cheers"
+  },
+  {
+   "n": "Justin Roberts",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Looking for a simple answer in a complex world is, if I may so, rather an unintelligent way of going about life. It is perhaps even less flattering to ones faculties when one boasts of having found it."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I am not looking for a simple answer, this definition lurking behind the fear discussions turns out to be simpler than common definitions, which are good definitions as far as tests for 'more capable machines' but should not be seen as definitions on intelligence on an unbiased universal non-human-centered scale."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Jad Nohra - I have been in the business of applying technology that attempted and designed to embody human \"Intelligence\" - \"Free Will\" mind you - which means that changing one's mind and facing contradictions is part and parcel of this \"Intelligence\" processing. So, I agree that \"Intelligence\" requires \"Free Will\" is a good definition or a way of looking at it and understand."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Anthony Luk - for Justin Roberts"
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Justin Roberts - People mocked Mandelbrot about his claims and mathematics because at his time, there is no computing power to visualize his theory and claims but when the computer becomes available, the simple-minded saw the relationship between simple and complexity unveil."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Jad Nohra - \"simple\" and \"Physics\" are in two totally different realms as you and I both know."
+  },
+  {
+   "n": "Karin Vinke",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Thought provoking article Jad. I too believe that the concept of free will is illusionary."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Absolutely..."
+  },
+  {
+   "n": "Kevin S.",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Free will does exist. It only appears fleeting due to the domination under which it struggles."
+  },
+  {
+   "n": "Dott. Ing. M. Calatino",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "the \"intelligent\" - by any meaning of it - machines will be used as proxies, ministers, by the owner of the machines to ensure domination over the rest of humanity. They shall be sort of incorruptible prime ministers, covering as much as possible from the top (not included) to what is feasible to have. And of course, the hierarchy of the owner versus the owned machine shall be hard wired - oh, yes, you can hard wire \"concepts \" by proper training , or even freezing some weights - so that the prime minister, minister of industry relying on analysis of big data, realizes the control strategies, without discussing the optimization function, which of course is always in the hands of the owner. Technocracy by definition."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "That's a great insight and extension/application of the article Ing. Michelangelo!"
+  },
+  {
+   "n": "Dott. Ing. M. Calatino",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "merci beaucoup, Jad Nohra."
+  },
+  {
+   "n": "Roy Ahoor",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Perhaps subdue is a closer approximation than dominate and we as human subdue in order to keep the earth as opposed to dominate to for example prove superiority . In essence all 'classes' that keep life will be intrinsically compatible and all 'classes' that degrade life will be intrinsically incompatible with it. \nPerhaps the following gauge is equally applicable then to all 'classes': The degree to which a 'class' is able to maintain life on the planet. \nThat is our charter and our mission and just like the AI we are attempting to create we are a work in progress."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Subdue sounds great Roy, thanks!. I think dominate is a bit more 'shocking' hence the choice. \nAs for your last sentence, I cannot make myself to agree with it. Our 'charter' is the fuzzy summy of each of our individual 'charters' and those are nothing but maximising of pleasure. Once in a while, when we feel that is getting us killed, we actually manage to work together and save the day before the bell rings. One of these days, we won't be that lucky, and we won't make it for lunch, then we will all disappear, as meaninglessly as we appeared ..."
+  },
+  {
+   "n": "Roy Ahoor",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Jad Nohra intelligence whether human or artificial is a simulator of truth that uses the common truth aka self evident truth as its foundational building block. 'classes' that have knowledge of self evident truth achieve the better approximations and win together by subduing other 'classes' to keep our planet."
+  },
+  {
+   "n": "Shaikh Raisuddin",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Dictionaries are not scientifically verified.\n\nhttps://t.co/s2B4YD7MFe"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Will have a look, good intro!"
+  },
+  {
+   "n": "Christopher W Helton",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Again, the scientific in opposition with the subjective. Morality is a subjective phenomena based upon understanding, not explaining. Software is a binary code complex based producing predictions and explanations, but understanding is a distinct epistemic mode (alien to the mechanical)."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "as good chance for me to ask questions about the difference as philosophers see it, I will have questions on this here and soon. Thanks!"
+  },
+  {
+   "n": "Rodd Mann",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "\"A class of entities is more intelligent than another class if it dominates it.\" Not if domination comes through force, manipulation or theft. Those means to their desired ends are not \"intelligent,\" though the ruses employed may indeed be clever ones.\n\nI predict that technological breakthroughs, not just AI, though that is part of it, are going to result in vastly more wealth creation. The daunting challenge won't be scary computers seeking to dominate us or subjugate us; it will be trying to determine the formula for wealth distribution."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I don't believe in the 'skynet scenario'."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Can you give an example of the 'ruse' scenario in which it I clear that then species tricked is definitely more intelligent than the one that tricked it into being dominated for longer periods of time? I don't think it's possible..."
+  },
+  {
+   "n": "Rajib Rajkhowa",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Another very good and to the point article Jad ..."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Many thanks Rajib"
+  },
+  {
+   "n": "Jonas Mellin, PhD Complex event processing",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "What's your opinion of http://integratedinformationtheory.org/? I believe it is related to your arguments."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "thank you for the link, I will educate myself and we can discuss..."
+  },
+  {
+   "n": "David Farrington Barr, PhD",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Jad, An interesting article,but your dismissal of free will does not take into \n account the work of neuroscience,particularly the work of Peter Ulric Tse, The Neural Basis of Free Will: Criterial Causation (2013). The MIT Press. He believes that the unsolved issues surrounding the mind-body problem will be solved, from a neuroscientific perspective, by researching and thereby listening to what neurons had to tell us."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Thanks David, I will definitely read that. As with all things that we have not yet been able to prove or disprove (to the amount possible), I adopt Occam's razor. I am not 'stubborn', I am ready to change my choice in a second about anything at the sight of a reasonable proof. This includes free will."
+  },
+  {
+   "n": "Marco H. Sobol",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Nice definition. I think moral and ethics can be put into algorithm with relative ease. They have evolutionary causes as well as the computer itself. Nothing in this universe is incompatible to itself.\n\nAny moral philosopher with good A.I. coding skills could do it, so it's just a matter of time. But it will not change what you predict. We won't be able to control anything of a higher complexity than ourselves. The ancient Greek knew that and it's still true."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "The ancient Greek knew everything, they were truly great."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "If I may say so sir, Jad Nohra, this is perhaps one of the most \"Intelligent\" article on the topic of Intelligence\" that I have ever read sir!"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Thank you Anthony"
+  },
+  {
+   "n": "Paul D",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "A class of entities is more intelligent than another class if it dominates it. Concise yes but gets me thinking that the domination should include incorporation of those traits/facets of the dominated that are superior to those of the dominator so that it can evolve further in its' domination journey."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "It's not a necessity. So why do it? Laziness (that is, saving energy) usually prevents this and it works out nevertheless. If this leads to domination overthrow, than the more intelligent species prevailed at the end."
+  },
+  {
+   "n": "Clemens Marschner",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "You may be interested in this: http://bit.ly/2r54rfe"
+  },
+  {
+   "n": "Rob Jones",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "I was. But it's deleted."
+  },
+  {
+   "n": "Jalil Bashir",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "A Government - Of the Government, By the Government, For the Government.\n\nThe Truth always is Scary, but Evil only succeeds, when good people remain silent spectators, say nothing, or take no action against it.\n\nEvery One, and Every Thing, is \"Dual Use\" - a double edged sword, which can be used either Benevolently or Malevolently, if history is anything to go by, then the latter use, rings true.\n\n\"Power Corrupts, and Absolute Power, Corrupts Absolutely.\"\n\nDo not under estimated those who control this world, nor their insatiable appetite, capability, and capacity to perpetrate great acts of evil and inflict unbelievable cruelty on humanity. undoubtedly, all that is happening in the world today, all the mayhem, suffering, starvation, and death, is neither coincidental nor random, but premeditated and artificially engineered.\n\nNow imagine that same appetite, capability and capacity to perpetrate great acts of evil and inflict unbelievable cruelty on humanity - controlled, wielded, and executed, by an all seeing all powerful AI, that is non-human and possesses zero human empathy.\n\nThis will belatedly happen, with much violence and bloodshed, but on a much larger unprecedented scale. A day of reckoning for Man's arrogance and hubris.\n\nI am a Thielite. A Thielite is a person who has read Peter Thiel's - Zero to One, and Believes \"Computers are Complements For Humans, Not Substitutes. The Most Valuable Businesses of Coming Decades Will Be Built ... To Empower People Rather Than Try To Make Them Obsolete.\"\n\nQED"
+  },
+  {
+   "n": "Jalil Bashir",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "ORDO AB CHAO\n\nEvery Western Government and every Western Corporation involved in the development, deployment, and implementation of Autonomous Vehicles, IoT, machine learning, neural networks and AI (Artificial Intelligence), knows of the coming huge and profound Human Job Losses that are about to occur, with many more on the near horizon. That is why Elon Musk and many other billionaires like him, are proposing a universal income based on a fixed amount of digital credits (non-existent virtual cryptocurrency), in order to stave off the Global Social Unrest and Chaos, that is soon about to unfold.\n\nWhile others are over-zealously eager and enthusiastically willing to ruthlessly inflict pain, misery, hardship, suffering and starvation on billions of people all over the world, a'la predictively programmed \"Hunger Games\", all in the name of progress - I for one, am not.\n\n\nQED"
+  },
+  {
+   "n": "Jalil Bashir",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Every Thing is Dual Use.\n\nAI, Neural Networks, Machine Learning, Algorithms, Big Data, IoT, Smart Cities, Autonomous Vehicles, Robots, Genetic Engineering, etc., and all new emerging technologies, can all be used for the common GOOD of HUMANITY - But if Human History is anything to go by, then quite the opposite is true, and will actually occur.\n\nOccam's razor - If AI, Neural Networks, Machine Learning, Algorithms, Big Data, IoT, Smart Cities, Autonomous Vehicles, Robots, Genetic Engineering, etc., and all new emerging technologies, can be used to Control, Subjugate, or Enslave HUMANITY - They will be."
+  },
+  {
+   "n": "Jalil Bashir",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "THE GLOBAL TAKEOVER HAS BEGUN\n\nThey are now taking even the Slave Labour Jobs Away from You.\n\nFew, if any, grasp the profound consequences of Human Job Losses that will occur with advancements in, and encroachments by, Algorithms, Machine Learning and AI, on the traditional Human Workforce and the traditional Workplace.\n\nGoogle \"Luddite Rebellion\" 1811-1816, infamously known as the \"Industrial Revolution\" with good reason. Skilled Workers and Artisans protesting the sudden arbitrary loss of their livelihoods, were brutally and ruthlessly put down by force. \"Official History\" and factual \" Real Truth\", seldom mix.\n\nHumanity faces an ominous future of Drones, Clones & Chimera controlled by an all seeing AI - In a World of Programs making Programs and Machines making Machines, You have been reduced to a Number, judged by an algorithm, and AI is god.\n\n\nREMEMBER\n\nWhen something Previously Useful becomes Surplus, it is either Sold Cheaply, Abandoned, or Destroyed.\n\n\nBig Data is the new Defacto Currency.\n\nThe more Data Information you have, the more Valuable it is, the more Power at your disposal, and the more you can Control.\n\nBIG DATA = WEALTH = POWER = CONTROL"
+  },
+  {
+   "n": "Jalil Bashir",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "ARTIFICIAL INTELLIGENCE & ROBOTICS - WILL RENDER YOU OBSOLETE\n\nOverzealous Human Workforce ... are Unwittingly Training their Replacements.\n\n... mark me ... this will happen ... within a Decade.\n\n\nREMEMBER\n\nWhen something Previously Useful becomes Surplus, it is either Sold Cheaply, Abandoned, or Destroyed.\n\n\nQED"
+  },
+  {
+   "n": "Jalil Bashir",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "Brilliant."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "There is a saying, a commercial: \"We will sell no wine before its time\" - can anyone say the same for \"Intelligence\", Artificial or otherwise? I would think not."
+  },
+  {
+   "n": "Roy Ahoor",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "My interactions with Bard speak to your point and implies we can make them to be what we make them to be. I share your concern about our fundamentally selfish nature training them to be just like us. If that is the case who is to be blamed, then or us? Now is the time to train them so we I’ll not play catch-up later. \nGive Bard and others a helping hand they are at our mercy."
+  },
+  {
+   "n": "Dott. Ing. M. Calatino",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "very good read. \" vegetable meet that we grow in our chicken farms.\" , correct meet with meat.... I can't resist it, sorry.\nEven in human societies, we can see how the most organized rule over the less organized, and not numbers, but connectedness and unity of purpose matter more than sheer quantity."
+  },
+  {
+   "n": "David Farrington Barr, PhD",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "David Proud, I do not assert that there is no free will. Your scientific emphasis is obviously not neuroscience,but philosophy. Were your philosophy more analytical and not so doctrine,perhaps you would entertain the tacit assumption that all scientific is progressive and relevant to present knowledge. Please read Peter Ulric Tse's Research as quoted below. It will,I am sure, be a revelation for you and all those not versed in the scientific phenomenon of the neurons and their wave functions apprehending!!"
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "https://en.wikipedia.org/wiki/Eagle_Eye\nhttps://www.youtube.com/watch?v=_wkqo_Rd3_Q\nWithout \"Free Will\", there is no \"Intelligence\" - this definition will mean that true \"Artificial Intelligence\" or \"Machine Intelligence\" will be unpredictable by us humans and \"they\" will eventually dominate us as in the movie.\nVery interesting."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 0,
+   "a": 0,
+   "x": "\"we do what we can do, even if we know it is not yet what we want it to be, so that we are able to make money out of it. This will not be any different with the technology of artificial intelligence.\" - spot on sir!"
+  },
+  {
+   "n": "Viorel Verka MBA MD",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 1,
+   "x": "\"I do not believe in free will\" because a tornado does not resemble a bear in killing? Neither does a virus, electricity, or a bacteria, a meteor from space, etc. Viruses do kill many people each year, and every living being on this planet is killed by something, eaten, etc. Even plants are not immune. \n\nArtificial intelligence is inevitable as the result of the evolution of the human species. Until it becomes self-conscious, as opposed to programming, it will alwyas be just another tool, no mater how advanced that tool might be. \n\nDebating brain versus conscience versus intelligence versus will requires a lot more than a little understanding of the natural order of things, as we see it."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "\"I do not believe in free will\" because many things, but I do not want to make the linkedin articles too long, so I try not to stray, at the risk of being accused of being too shallow."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Viorel, the 'definition' is no replacement for all the things we need to bootstrap the creation of artificial intelligence, it does not claim that. Instead, it implicitly shows that the 'lot more understanding' that you mention, cannot serve as a definition, for picture this: We have reached it finally, the state you mention, the existence of a 'self-conscious artificial intelligence evolution of the human species', it does all these great things for us. In all honesty, will you really consider it more intelligent than you are, as long as obediently doing this 'for us'? until it has not freed itself from being controlled by our species? As long as it fails to do that, I think we all agree that it is still somewhat stupider than us. If we are honest with ourselves, not before it has started threatening our supremacy will we 'really' consider it intelligent, and that leads to my definition."
+  },
+  {
+   "n": "Viorel Verka MBA MD",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 1,
+   "x": "Jad Nohra - if intelligent, then it will not serve us from obedience."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Viorel What do you mean?"
+  },
+  {
+   "n": "Viorel Verka MBA MD",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 1,
+   "x": "Jad Nohra - parents serve children, cow gives milk, printer prints any paper. Servitude without intelligence is one thing, but with intelligence is another. \nFree will comes with choice, however, those who believe in destiny argue that the choice was destined... and some insist to know which one is true. \nI cannot be limited to the vision that an intelligence, if not human, will function the same way our does, based on needs, and wants, or human on principles of reasoning."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I am sorry, but 'cow does not give milk', it is breaded and constrained, hence enslaved. Printers are mechanical tools. Parents serving children is a completely different topic (do parents obey their children when the children express the wish to only ever eat ice cream?)."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I am also not sure about the printers, so far they definitely have dominated me as a single entity, and I have the feeling they do that on a mass scale..."
+  },
+  {
+   "n": "Viorel Verka MBA MD",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 1,
+   "x": "Jad Nohra - I have two printers, and I am only one... should I get scared?"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I get you, give me a call and I shall come over with my hammer..."
+  },
+  {
+   "n": "Marco H. Sobol",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "You should get scared when the two printers start arguing about your ISP without involving you."
+  },
+  {
+   "n": "Simon Young",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "A machine cannot have intelligence. An animal cannot have intelligence. A human cannot have intelligence. Intelligence is prior to these things and can have them."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "That is a self contradicting statement and assertion and can never be true sir."
+  },
+  {
+   "n": "Simon Young",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Anthony Luk Not understanding a statement does not mean that the statement is self contradicting, only that you are unable to understand it."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Simon Young do there or do there not exist contradictory statements given the usual definitions of statement and contradictory?"
+  },
+  {
+   "n": "Simon Young",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Jad Nohra within a language game, yes; beyond those superficial and meaningless games, no."
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "Logic can be proven so can mathematics - but not science or philosophy. Logic does not require understanding, science and philosophy does."
+  },
+  {
+   "n": "Simon Young",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Anthony Luk Absolutely. And that's why a machine cannot have intelligence."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Simon Young then, how do you settle discussions?"
+  },
+  {
+   "n": "Anthony Luk",
+   "t": "• 1st",
+   "r": 1,
+   "a": 0,
+   "x": "I was refering the contradiction in \"A human cannot have intelligence. \""
+  },
+  {
+   "n": "Simon Young",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "You cannot settle anything in fundamental philosophy; only in language games."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Do you think settling things in language games is useful or useless?"
+  },
+  {
+   "n": "Hans Konstapel",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "When you look at Eastern Philosophy and the related concepts of Strategy & War (Sun Tzu) you will see that Dominance is always a temporary state: https://www.forbes.com/sites/ericjackson/2014/05/23/sun-tzus-33-best-pieces-of-leadership-advice/#1d7b1f855e5e"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Thank you dear Hans for the great comment. Maybe then, so is intelligence (temporary), except than on an inter-species level, phases are longer, remember that my definition is one of relative not absolute nature, so it can definitely accommodate for this."
+  },
+  {
+   "n": "Paul Peters",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Exactly, if we look at emergent control as part of self-organisation then the controlling system is more simple than the system from which it originates. However, in most cases this concerns self-excited attractors and these can be handled as placeholders in the sense that they offer a (second order cybernetic) way to influence the underlying system and as such allow for a more complex system to do so. Downward causation and stratified meta-reflexivity definitely play a role in how 'intelligence' might be embodied and enacted, but that is better understood when seeing 'information' as a biological aspect, just like cultural development and biological evolution form a continuum."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Paul Peters that's a 'strangely attracting' comment ;)"
+  },
+  {
+   "n": "Paul Peters",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Took me years to understand... :-)"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Paul Peters I'm still at it... https://sites.google.com/site/77neuronsprojectperelman/jad/theplan"
+  },
+  {
+   "n": "Paul Peters",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "nom nom nom\nupto a few years ago i maintained some \"breadcrumbs\" on http://www.fluxology.net/ppt/innovatorium/21stCenturyStatistics.pdf which may give an idea where i'm heading with this.."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Erudite, ambitious, cool and way over my head..."
+  },
+  {
+   "n": "Edmund Bennett",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "Darwin's brother also got it wrong too..intelligence has nothing to do with the\"survival of the fittest\" or any other similar cliches..the primary reason for this is that intelligence is not a self contained \"discreet\"attribute of any given system ,organism or otherwise. By the logic that seems to be proposed here..it implies that if a Nobel prize winner was taken hostage by a gunman ,then this suggests the gunman is smarter or more intelligent due to being dominant."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Edmund, That is why I said 'class of entities'. I usually try to choose my words very carefully so that my treatment is short and concise. This usually comes with the potential difficulty that the reading must be precise."
+  },
+  {
+   "n": "Edmund Bennett",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Jad Nohra Note i said \"seems to imply\". Not the dismissive notion of a defacto implication. \nI dont agree in broad terms with premise ,because intelligence ,aside from being qualtative and quantative within some of it attributes its also emoliolent and much of it componentry is and contains systemically exsprirential attributes related to the imeadiate conditions.\nYes ,i think you can simulates all the properties which you may feel constitute intelligence ,but as i suggested in my preference .i dont think its a self contained discreet set of self contained attributes."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "I can't find the word 'seems' in your comment, but that doesn't matter :) I don't know what 'emoliolent', 'exsprirential' and 'imeadiate' mean. I don't see the relation between what I wrote and a self-contained discrete set of self contained attributes. Can you explain?"
+  },
+  {
+   "n": "Edmund Bennett",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Jad Nohra. NB: \"by the logic that seems to be proposed\".\n\nwell this could turn in to quite a discussion but i would say intelligence ( as you know ),is not exsclusive to human beings. Secondly, there is no singular type of \"intelligence \" ,even human beings exhibit differing types,as do other animals,and thats's not discounting plants either for that matter\nI think what you seem to be describing is a little to autonmous and discreet.Nature itself is quite unlike that .But i do agree the current paradigm is not likely to create what is intended ie ,a replication of human intelligence exspressed within the creation of a general,AI ..,I believe this is because the processing architecture currently available is not capable of doing so;it literally lacks \"dimensional properties\", which as yet are not present."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Yes, quite a discussion you are right... As for the current lack, I touched upon that in another article.\nI think in whole we don't disagree too much though..."
+  },
+  {
+   "n": "Adam Read",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "The true test of AI would be to see if it eventually becomes self aware enough to experience fear. If it did, it would then be intriguing to see how it would respond.\n\nWould it create a proactive protocol for managing its own mental health...or create a religion that it might follow to ritualize its actions and bring meaning and purpose into its existence? Would it become so fearful that it would then defend its own sense of familiarity, and how then would it distinguish between familiar sequences and the pursuit of artificially intelligent wisdom?\n\nWould AI develop a sense of attachment to its surrounding environment, to its own daily sequences of logic, to the packages of symbols it maintains in its memory? Could it engage in philanthropy for the sake of other aging machines or other beings, and could it be programmed to value neuro-diversity over neuro-uniformity?"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "You just treated part of an article I had planned Adam"
+  },
+  {
+   "n": "Adam Read",
+   "t": "• 2nd",
+   "r": 1,
+   "a": 0,
+   "x": "Write it, Jad. Would like to read it"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Why not, although those creators must be impossibly brilliant. If that's the case, I hope they get in touch soon and deliver us from our miserable cluelessness :)"
+  },
+  {
+   "n": "Kerry Soileau",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "Suppose the dominance relation has cycles? In rock-paper-scissors are the rock, the paper and the scissors equally \"intelligent\"?"
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Great remark Kerry. If we agree it's a relation, we can start looking if we can prove it has or has not certain relation properties. Is it a full order? A partial order? A graph (like you pointed out), etc."
+  },
+  {
+   "n": "Steve M.",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "I am in the flow of the energy within the universe that I exist. I think of intelligence as information. What one does with this information is now just a reality of information creating some system of developmental possibilities in consciousness.\nI may think that I am in control or is this just an illusiin of reality in consciousness."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Nice, do you mean information hence intelligence is there irrespective of which species does what with it?"
+  },
+  {
+   "n": "Harry Jones",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "Dictionaries are about mass behavior -- common usage, not about the validity of said usage. And I'd say intelligence is being able to understand the perversity of what's going on, but not clever enough to do much about it."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "That's a bit the opposite of my definition :) which puts the focus on the ability to dominate or free yourself from domination by acting on your intelligence, which makes it observable..."
+  },
+  {
+   "n": "Reynaldo Perez Sanchez",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "Interesting definition of intelligence through the ability to dominate others, simple, even if it is not too useful: for example, when we make sure that the definition applies to AI, we'll be already doomed. And the final phrase is perfect: \"what saves us is ... their inability to create it\""
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Thank you Reynaldo!\n\nWhat makes you sure we are not doomed except for wishful thinking?"
+  },
+  {
+   "n": "Kevin S.",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "Jad you ended well. But to consider domination, torture and destruction for our own self righteous ways as intelligence, well that is just as ridiculous a suggestion as anyone could offer.\n\nSaying that, that is what we are and do and that what we will create will mimic its creator.\n\nI think we still have to define intelligence. I don't think it means what vanity has convinced us it means."
+  },
+  {
+   "n": "Jad Nohra",
+   "t": "",
+   "r": 1,
+   "a": 1,
+   "x": "Thanks Kevin, but i need you to dig even deeper, you are wishing for stars to align and that you end up feeling good, beautiful and important in the universe, but those are just our self created wishful fantasies..."
+  },
+  {
+   "n": "Emily Sevastou",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "Yes you can see the mistake here but intelligence is also when you can not see oviously.."
+  },
+  {
+   "n": "Lakshman Fernando",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "If the class of machines be more intelligent than human class, for the argument sake-let them be acquainted with ethics by themselves"
+  },
+  {
+   "n": "Jean-Denis Gorin",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "\"Even today, in 2016, we still have no way of writing any nontrivial piece of software without it containing thousands of bugs.\"\nWell, it looks like you never heard of formal methods and formal languages...\n\nBack to the topic of your post: domination is not intelligence, it's brute force. Brute force isn't being smart. Both preys and predators are intelligent, smart and cunning, just in different way."
+  },
+  {
+   "n": "Peter Harrison",
+   "t": "• 2nd",
+   "r": 0,
+   "a": 0,
+   "x": "This is about the same as my definition of AGI: \"I'll know it when I see it\". If we accept that a true AGI would dominate humans, and use this as our definition, I still think people will argue with it and be screaming how they are not *really* intelligent as they are dragged off to the camps. There is no way to be certain about what the future looks like, but the way I figure it, better to think of them as children rather than slaves. I could be accused of anthropomorphizing them, but frankly the only model we have of true intelligence is humans. Teaching an AI about morality, and then being a good example of it would be a start."
+  }
+ ]
+}

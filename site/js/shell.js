@@ -6,6 +6,7 @@
     { name: 'index', href: '/' },
     { name: 'tech', href: '/tech/' },
     { name: 'writing', href: '/writing/' },
+    { name: 'singularity', href: '/singularity/' },
     { name: 'math-quotes', href: '/quotes/' },
     { name: 'learn-rust', href: '/learn-rust/' },
     { name: 'music', href: '/music/' },
