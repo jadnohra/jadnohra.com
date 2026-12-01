@@ -132,8 +132,9 @@ blockquote {
   z-index: 100;
 }
 
-/* ---------- neon touches (accent colors are set once here) ---------- */
-:root { --accent: #4f86e8; --accent-2: #62748c; --accent-soft: #dbe7fb; }
+/* ---------- accent touches (colors set once here) ---------- */
+/* hacker green: bright for thin marks, deeper for text so it stays readable on white */
+:root { --accent: #00e03c; --accent-text: #00a335; --accent-soft: #d6f8df; }
 .tab.active { border-bottom-color: var(--accent); }
 /* blinking cursor after each page's title (shell.js marks the heading) */
 .tt::after { content: ""; display: inline-block; width: 0.6em; height: 1em; margin-left: 6px; vertical-align: -2px;
@@ -142,13 +143,14 @@ blockquote {
 @media (prefers-reduced-motion: reduce) { .tt::after { animation: none; } }
 /* short bar before list labels like "Posts:" / "Preprints:" (shell.js marks them) */
 .lab::before { content: ""; display: inline-block; width: 3px; height: 0.95em; margin-right: 7px; vertical-align: -1px; background: var(--accent); }
-.date { color: var(--accent-2); }
-.arrow { color: var(--accent); font-weight: 700; }
-.content a { transition: background-color 0.15s; }
-.content a:hover { background: var(--accent-soft); color: #111; text-decoration-color: var(--accent); }
-.content a:has(img):hover { background: none; }
+.date { color: #777; }
+.arrow { color: var(--accent-text); font-weight: 700; }
+/* highlights change the text, never the background */
+.content a { transition: color 0.12s, text-decoration-color 0.12s; }
+.content a:hover { color: var(--accent-text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 ::selection { background: var(--accent-soft); color: #111; }
-/* whole list rows are clickable (shell.js): a soft tint on hover, without shifting the layout */
-.rowlink { cursor: pointer; border-radius: 3px; transition: background-color 0.15s, box-shadow 0.15s; }
-.rowlink:hover { background: var(--accent-soft); box-shadow: 0 0 0 4px var(--accent-soft); }
-.rowlink:hover a:hover { background: none; }
+/* whole list rows are clickable (shell.js): hovering a row lights up its title and date */
+.rowlink { cursor: pointer; }
+.rowlink:hover > a:first-of-type, .rowlink:hover > .date { color: var(--accent-text); }
+.rowlink:hover > a:first-of-type { text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+.rowlink .post:hover a { color: var(--accent-text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
