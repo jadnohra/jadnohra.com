@@ -133,7 +133,7 @@ blockquote {
 }
 
 /* ---------- accent touches (colors set once here) ---------- */
-/* hacker green #00ff41 only as a hover outline rectangle (and text selection); nothing else changes */
+/* hacker green #00ff41 only as a hover highlight: the row rectangle fills green, text stays black */
 :root { --accent: #00ff41; }
 /* blinking cursor after each page's title (shell.js marks the heading) */
 .tt::after { content: ""; display: inline-block; width: 0.6em; height: 1em; margin-left: 6px; vertical-align: -2px;
@@ -144,12 +144,12 @@ blockquote {
 .lab::before { content: ""; display: inline-block; width: 3px; height: 0.95em; margin-right: 7px; vertical-align: -1px; background: #111; }
 .date { color: #777; }
 .arrow { color: #111; font-weight: 700; }
-/* hover: a thin hacker-green outline box; fill and text stay as they are */
+/* hover: hacker-green fill behind the text; the text itself does not change */
 .content a { border-radius: 2px; }
-.content a:hover { outline: 1.5px solid var(--accent); outline-offset: 2px; }
-.content a:has(img):hover { outline-offset: 0; }
+.content a:hover { background: var(--accent); }
+.content a:has(img):hover { background: none; }
 ::selection { background: var(--accent); color: inherit; }
-/* whole list rows are clickable (shell.js): hovering a row outlines the whole row */
+/* whole list rows are clickable (shell.js): hovering a row fills its rectangle green (box-shadow extends it without moving layout) */
 .rowlink { cursor: pointer; border-radius: 3px; }
-.rowlink:hover { outline: 1.5px solid var(--accent); outline-offset: 4px; }
-.rowlink a:hover { outline: none; }
+.rowlink:hover { background: var(--accent); box-shadow: 0 0 0 4px var(--accent); }
+.rowlink:hover .m, .rowlink:hover .q { color: #111; }
