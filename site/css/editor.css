@@ -133,8 +133,9 @@ blockquote {
 }
 
 /* ---------- accent touches (colors set once here) ---------- */
-/* hacker green #00ff41 only on hover / selection, as terminal text on terminal black; at rest the pages stay black and white */
-:root { --accent: #00ff41; --term-bg: #0c0c0c; }
+/* terminal green only on hover / selection, as a lo-fi CRT terminal line; at rest the pages stay black and white */
+:root { --accent: #33ff66; --accent-strong: #00c832; --glow: rgba(51, 255, 102, 0.6); --term-bg: #071009;
+  --scanlines: repeating-linear-gradient(0deg, rgba(51, 255, 102, 0.07) 0 1px, transparent 1px 3px); }
 /* blinking cursor after each page's title (shell.js marks the heading) */
 .tt::after { content: ""; display: inline-block; width: 0.6em; height: 1em; margin-left: 6px; vertical-align: -2px;
   background: #111; animation: tt-blink 1.1s steps(1) infinite; }
@@ -144,14 +145,20 @@ blockquote {
 .lab::before { content: ""; display: inline-block; width: 3px; height: 0.95em; margin-right: 7px; vertical-align: -1px; background: #111; }
 .date { color: #777; }
 .arrow { color: #111; font-weight: 700; }
-/* hover / selection look like a terminal: terminal-black rectangle, terminal-green text, square corners */
+/* hover / selection look like an old terminal: greenish-black CRT with faint scanlines, glowing green text, square corners */
 .content a { border-radius: 0; }
-.content a:hover, .content a:hover * { background: var(--term-bg); color: var(--accent) !important; text-decoration-color: var(--accent); }
-.content a:has(img):hover, .content a:has(img):hover * { background: none; }
+.content a:hover, .content a:hover * {
+  background: var(--term-bg) var(--scanlines); color: var(--accent) !important; text-decoration-color: var(--accent);
+  text-shadow: 0 0 4px var(--glow); }
+.content a:has(img):hover, .content a:has(img):hover * { background: none; text-shadow: none; }
 ::selection { background: var(--term-bg); color: var(--accent); }
-/* whole list rows are clickable (shell.js): hovering a row turns its whole rectangle into terminal text */
-.rowlink { cursor: pointer; border-radius: 0; }
+/* whole list rows are clickable (shell.js): hovering a row turns it into a terminal line with a ">" prompt and a cursor */
+.rowlink { cursor: pointer; border-radius: 0; position: relative; }
 /* the box extends sideways only, so it never covers the line above or below */
-.rowlink:hover { background: var(--term-bg); box-shadow: 6px 0 0 var(--term-bg), -6px 0 0 var(--term-bg); color: var(--accent); }
-.rowlink:hover * { color: var(--accent) !important; text-decoration-color: var(--accent); }
+.rowlink:hover { background: var(--term-bg) var(--scanlines); box-shadow: 6px 0 0 var(--term-bg), -6px 0 0 var(--term-bg); color: var(--accent); }
+.rowlink:hover * { color: var(--accent) !important; text-decoration-color: var(--accent); text-shadow: 0 0 4px var(--glow); }
 .rowlink:hover a:hover, .rowlink:hover a:hover * { background: none; }
+.rowlink:hover::before { content: ">"; position: absolute; left: -2.4ch; text-indent: 0; color: var(--accent-strong); font-weight: 700; }
+.rowlink:hover > a:first-of-type::after { content: ""; display: inline-block; width: 0.55em; height: 1em; margin-left: 5px; vertical-align: -2px;
+  background: var(--accent); box-shadow: 0 0 4px var(--glow); animation: tt-blink 1s steps(1) infinite; }
+@media (prefers-reduced-motion: reduce) { .rowlink:hover > a:first-of-type::after { animation: none; } }
