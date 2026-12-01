@@ -107,5 +107,22 @@
         }
       }
     }
+
+    // Whole list rows are clickable (easier on phones): a click anywhere on a "* ..." row opens its
+    // main link; inside a nested part like "↳ LinkedIn post" it opens that part's link instead.
+    var rows = main.querySelectorAll('p.sub');
+    for (var r = 0; r < rows.length; r++) {
+      if (rows[r].querySelector('a[href]')) rows[r].classList.add('rowlink');
+    }
+    main.addEventListener('click', function (e) {
+      var row = e.target.closest && e.target.closest('.rowlink');
+      if (!row || e.target.closest('a')) return;                 // real links work as usual
+      var sel = window.getSelection && String(window.getSelection());
+      if (sel) return;                                            // selecting text, not clicking
+      var part = e.target.closest('.post');
+      var link = (part && part.querySelector('a[href]')) || row.querySelector('a[href]');
+      if (!link) return;
+      if (e.metaKey || e.ctrlKey) window.open(link.href, '_blank'); else window.location.href = link.href;
+    });
   }
 })();
